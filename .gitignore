@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large model files (too big for GitHub)
+*.safetensors
+*.bin
+pytorch_model.bin
+model.safetensors
+*/model.safetensors
+**/model.safetensors
+
+# Model directories with large files
+abena_token_vulgar_detector/
+twi_vulgar_detector/
+*/models/
+**/models/
+
+# Training outputs
+*.log
+logs/
+training_metrics_*.txt
+token_training_metrics_*.txt
+
+# Environment
+venv/
+env/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Dataset files (can be large)
+*.csv
+!Sentence_Level_final_dataset.csv
+!final_dataset.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+*.pyc
+__pycache__/
+.pytest_cache/
