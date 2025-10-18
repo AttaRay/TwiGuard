@@ -8,8 +8,8 @@
 
 | Name | Index Number | Role | Contact |
 |------|-------------|------|---------|
-| **Agogoe Raymond** | 8529321 | Lead Developer | agogoeray4@gmail.com |
-| **Mensah Michael Boateng** | 8556521 | Co-Developer | - |
+| **Agogoe Raymond** | 8529321 | Developer | agogoeray4@gmail.com |
+| **Mensah Michael Boateng** | 8556521 | Developer | - |
 
 **Academic Supervisor**: Dr. Benjamin Partey  
 **Institution**: Department of Computer Science  
