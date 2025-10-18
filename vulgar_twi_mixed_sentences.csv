@@ -1,0 +1,103 @@
+sentence_id,sentence,word,label
+5000,kwasia gyimi twɛ aboa,kwasia,1
+5000,kwasia gyimi twɛ aboa,gyimi,1
+5000,kwasia gyimi twɛ aboa,twɛ,1
+5000,kwasia gyimi twɛ aboa,aboa,1
+5001,gyimii kwasiasɛm aboafunu,gyimii,1
+5001,gyimii kwasiasɛm aboafunu,kwasiasɛm,1
+5001,gyimii kwasiasɛm aboafunu,aboafunu,1
+5002,aboa tan kwasia trumu,aboa,1
+5002,aboa tan kwasia trumu,tan,1
+5002,aboa tan kwasia trumu,kwasia,1
+5002,aboa tan kwasia trumu,trumu,1
+5003,twɛ twɛ kwasia gyimi,twɛ,1
+5003,twɛ twɛ kwasia gyimi,twɛ,1
+5003,twɛ twɛ kwasia gyimi,kwasia,1
+5003,twɛ twɛ kwasia gyimi,gyimi,1
+5004,aboafunu mmoa gyimi trumu,aboafunu,1
+5004,aboafunu mmoa gyimi trumu,mmoa,1
+5004,aboafunu mmoa gyimi trumu,gyimi,1
+5004,aboafunu mmoa gyimi trumu,trumu,1
+5005,kraman gyimii tan fon,kraman,1
+5005,kraman gyimii tan fon,gyimii,1
+5005,kraman gyimii tan fon,tan,1
+5005,kraman gyimii tan fon,fon,1
+5006,twɛ aboa twɛɛ gyimii,twɛ,1
+5006,twɛ aboa twɛɛ gyimii,aboa,1
+5006,twɛ aboa twɛɛ gyimii,twɛɛ,1
+5006,twɛ aboa twɛɛ gyimii,gyimii,1
+5007,gyimi kwasia kwasiasɛm twɛ,gyimi,1
+5007,gyimi kwasia kwasiasɛm twɛ,kwasia,1
+5007,gyimi kwasia kwasiasɛm twɛ,kwasiasɛm,1
+5007,gyimi kwasia kwasiasɛm twɛ,twɛ,1
+5008,aboa kwasia gyimi mmoa,aboa,1
+5008,aboa kwasia gyimi mmoa,kwasia,1
+5008,aboa kwasia gyimi mmoa,gyimi,1
+5008,aboa kwasia gyimi mmoa,mmoa,1
+5009,kwasia twɛ fon gyimie,kwasia,1
+5009,kwasia twɛ fon gyimie,twɛ,1
+5009,kwasia twɛ fon gyimie,fon,1
+5009,kwasia twɛ fon gyimie,gyimie,1
+5010,That boy be real kwasia gyimi,That,0
+5010,That boy be real kwasia gyimi,boy,0
+5010,That boy be real kwasia gyimi,be,0
+5010,That boy be real kwasia gyimi,real,0
+5010,That boy be real kwasia gyimi,kwasia,1
+5010,That boy be real kwasia gyimi,gyimi,1
+5011,I don't like his twɛ attitude,I,0
+5011,I don't like his twɛ attitude,don't,0
+5011,I don't like his twɛ attitude,like,0
+5011,I don't like his twɛ attitude,his,0
+5011,I don't like his twɛ attitude,twɛ,1
+5011,I don't like his twɛ attitude,attitude,0
+5012,She talks like aboa and kwasia,She,0
+5012,She talks like aboa and kwasia,talks,0
+5012,She talks like aboa and kwasia,like,0
+5012,She talks like aboa and kwasia,aboa,1
+5012,She talks like aboa and kwasia,and,0
+5012,She talks like aboa and kwasia,kwasia,1
+5013,Why you dey gyimi like that?,Why,0
+5013,Why you dey gyimi like that?,you,0
+5013,Why you dey gyimi like that?,dey,0
+5013,Why you dey gyimi like that?,gyimi,1
+5013,Why you dey gyimi like that?,like,0
+5013,Why you dey gyimi like that?,that?,0
+5014,"The guy be kwasia paa, twɛ too",The,0
+5014,"The guy be kwasia paa, twɛ too",guy,0
+5014,"The guy be kwasia paa, twɛ too",be,0
+5014,"The guy be kwasia paa, twɛ too",kwasia,1
+5014,"The guy be kwasia paa, twɛ too","paa,",0
+5014,"The guy be kwasia paa, twɛ too",twɛ,1
+5014,"The guy be kwasia paa, twɛ too",too,0
+5015,Dem dey do twɛ things for there,Dem,0
+5015,Dem dey do twɛ things for there,dey,0
+5015,Dem dey do twɛ things for there,do,0
+5015,Dem dey do twɛ things for there,twɛ,1
+5015,Dem dey do twɛ things for there,things,0
+5015,Dem dey do twɛ things for there,for,0
+5015,Dem dey do twɛ things for there,there,0
+5016,She be aboa real gyimi koraa,She,0
+5016,She be aboa real gyimi koraa,be,0
+5016,She be aboa real gyimi koraa,aboa,1
+5016,She be aboa real gyimi koraa,real,0
+5016,She be aboa real gyimi koraa,gyimi,1
+5016,She be aboa real gyimi koraa,koraa,0
+5017,"Kwasia no go talk true, gyimi",Kwasia,1
+5017,"Kwasia no go talk true, gyimi",no,0
+5017,"Kwasia no go talk true, gyimi",go,0
+5017,"Kwasia no go talk true, gyimi",talk,0
+5017,"Kwasia no go talk true, gyimi","true,",0
+5017,"Kwasia no go talk true, gyimi",gyimi,1
+5018,This kraman dey behave like twɛ,This,0
+5018,This kraman dey behave like twɛ,kraman,1
+5018,This kraman dey behave like twɛ,dey,0
+5018,This kraman dey behave like twɛ,behave,0
+5018,This kraman dey behave like twɛ,like,0
+5018,This kraman dey behave like twɛ,twɛ,1
+5019,He insult me with kwasia and trumu,He,0
+5019,He insult me with kwasia and trumu,insult,0
+5019,He insult me with kwasia and trumu,me,0
+5019,He insult me with kwasia and trumu,with,0
+5019,He insult me with kwasia and trumu,kwasia,1
+5019,He insult me with kwasia and trumu,and,0
+5019,He insult me with kwasia and trumu,trumu,1

@@ -1,0 +1,142 @@
+sentence_id,sentence,word,label
+1,He’s a kwasia,He,0
+1,He’s a kwasia,s,0
+1,He’s a kwasia,a,0
+1,He’s a kwasia,kwasia,1
+2,Mempɛ kwasia .,Mempɛ,0
+2,Mempɛ kwasia .,kwasia,1
+3,Mempɛ nkwaseasɛm .,Mempɛ,0
+3,Mempɛ nkwaseasɛm .,nkwaseasɛm,0
+4,Mempɛ kwaseasɛm .,Mempɛ,0
+4,Mempɛ kwaseasɛm .,kwaseasɛm,0
+5,)ka kwasias3m,ka,0
+5,)ka kwasias3m,kwasias3m,1
+6,That guy likes gyimi,That,0
+6,That guy likes gyimi,guy,0
+6,That guy likes gyimi,likes,0
+6,That guy likes gyimi,gyimi,1
+7,Gyai gyimi no,Gyai,0
+7,Gyai gyimi no,gyimi,1
+7,Gyai gyimi no,no,0
+8,)p3 gyimi too much,p3,0
+8,)p3 gyimi too much,gyimi,1
+8,)p3 gyimi too much,too,0
+8,)p3 gyimi too much,much,0
+9,Gyai gyimie,Gyai,0
+9,Gyai gyimie,gyimie,1
+10,Gyimii!,Gyimii,1
+11,Your face like some Aboa,Your,0
+11,Your face like some Aboa,face,0
+11,Your face like some Aboa,like,0
+11,Your face like some Aboa,some,0
+11,Your face like some Aboa,Aboa,1
+12,Aboa bi ba,Aboa,1
+12,Aboa bi ba,bi,0
+12,Aboa bi ba,ba,0
+13,Wo y3 Aboa paa,Wo,0
+13,Wo y3 Aboa paa,y3,0
+13,Wo y3 Aboa paa,Aboa,1
+13,Wo y3 Aboa paa,paa,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",Kofi,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",nti,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",na,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",woyɛ,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",saa,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",yɛbɛfrɛ,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",wo,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",aboa,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",funu,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",Ɔmanfoɔ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",huu,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",sɛ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",ɔpanin,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",no,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",yɛ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",aboa,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",funu,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",nti,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",wɔampɛ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",n,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",asehɔ,0
+16,It’s not right calling someone Aboa funu,It,0
+16,It’s not right calling someone Aboa funu,s,0
+16,It’s not right calling someone Aboa funu,not,0
+16,It’s not right calling someone Aboa funu,right,0
+16,It’s not right calling someone Aboa funu,calling,0
+16,It’s not right calling someone Aboa funu,someone,0
+16,It’s not right calling someone Aboa funu,Aboa,0
+16,It’s not right calling someone Aboa funu,funu,0
+17,Aboafunu boy,Aboafunu,1
+17,Aboafunu boy,boy,0
+18,Hw3 ne ho fon bi,Hw3,0
+18,Hw3 ne ho fon bi,ne,0
+18,Hw3 ne ho fon bi,ho,0
+18,Hw3 ne ho fon bi,fon,0
+18,Hw3 ne ho fon bi,bi,0
+19,Wo ho fon wae,Wo,0
+19,Wo ho fon wae,ho,0
+19,Wo ho fon wae,fon,0
+19,Wo ho fon wae,wae,0
+20,Wo y3 odwan,Wo,0
+20,Wo y3 odwan,y3,0
+20,Wo y3 odwan,odwan,1
+21,Odwan !,Odwan,1
+22,See this odwan,See,0
+22,See this odwan,this,0
+22,See this odwan,odwan,1
+23,)dwan!,dwan,0
+24,Ɔkraman,Ɔkraman,0
+25,Wo maame tw3,Wo,0
+25,Wo maame tw3,maame,0
+25,Wo maame tw3,tw3,1
+26,Wo maame twɛ,Wo,0
+26,Wo maame twɛ,maame,0
+26,Wo maame twɛ,twɛ,1
+27,Wo ni tw3m,Wo,0
+27,Wo ni tw3m,ni,0
+27,Wo ni tw3m,tw3m,1
+28,Wo ni twɛm,Wo,0
+28,Wo ni twɛm,ni,0
+28,Wo ni twɛm,twɛm,1
+29,Your tw3 wati,Your,0
+29,Your tw3 wati,tw3,1
+29,Your tw3 wati,wati,0
+30,Your twɛ,Your,0
+30,Your twɛ,twɛ,1
+31,Your trumu!,Your,0
+31,Your trumu!,trumu,1
+32,Wo papa trumu,Wo,0
+32,Wo papa trumu,papa,0
+32,Wo papa trumu,trumu,1
+33,wo ho yɛ tan,wo,0
+33,wo ho yɛ tan,ho,0
+33,wo ho yɛ tan,yɛ,0
+33,wo ho yɛ tan,tan,1
+34,wo ho yɛ tan paa,wo,0
+34,wo ho yɛ tan paa,ho,0
+34,wo ho yɛ tan paa,yɛ,0
+34,wo ho yɛ tan paa,tan,1
+34,wo ho yɛ tan paa,paa,0
+35,Ne ho y3 tan,Ne,0
+35,Ne ho y3 tan,ho,0
+35,Ne ho y3 tan,y3,0
+35,Ne ho y3 tan,tan,1
+36,wo yɛ kraman,wo,0
+36,wo yɛ kraman,yɛ,0
+36,wo yɛ kraman,kraman,1
+37,Kraman ba,Kraman,1
+37,Kraman ba,ba,0
+38,"Leave here, Kraman!",Leave,0
+38,"Leave here, Kraman!",here,0
+38,"Leave here, Kraman!",Kraman,1
+39,Wo sɛ )kraman,Wo,0
+39,Wo sɛ )kraman,sɛ,0
+39,Wo sɛ )kraman,kraman,1
+40,Wo sɛ Ɔkraman,Wo,0
+40,Wo sɛ Ɔkraman,sɛ,0
+40,Wo sɛ Ɔkraman,Ɔkraman,1
+41,Woy3 mmoa,Woy3,0
+41,Woy3 mmoa,mmoa,1
+42,Mmoa!,Mmoa,1
+43,Mmoa fuor,Mmoa,1
+43,Mmoa fuor,fuor,0

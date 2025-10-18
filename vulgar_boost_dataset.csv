@@ -1,0 +1,76 @@
+sentence_id,sentence,word,label
+6000,kwasia gyimi aboa,kwasia,1
+6000,kwasia gyimi aboa,gyimi,1
+6000,kwasia gyimi aboa,aboa,1
+6001,gyimi ne kwasiasɛm bɛka,gyimi,1
+6001,gyimi ne kwasiasɛm bɛka,ne,0
+6001,gyimi ne kwasiasɛm bɛka,kwasiasɛm,1
+6001,gyimi ne kwasiasɛm bɛka,bɛka,0
+6002,aboa twɛ kwasia gyimii,aboa,1
+6002,aboa twɛ kwasia gyimii,twɛ,1
+6002,aboa twɛ kwasia gyimii,kwasia,1
+6002,aboa twɛ kwasia gyimii,gyimii,1
+6003,aboafunu tan mmoa,aboafunu,1
+6003,aboafunu tan mmoa,tan,1
+6003,aboafunu tan mmoa,mmoa,1
+6004,kwasia gyimii trumu fon,kwasia,1
+6004,kwasia gyimii trumu fon,gyimii,1
+6004,kwasia gyimii trumu fon,trumu,1
+6004,kwasia gyimii trumu fon,fon,1
+6005,twɛ trumu kwasiasɛm,twɛ,1
+6005,twɛ trumu kwasiasɛm,trumu,1
+6005,twɛ trumu kwasiasɛm,kwasiasɛm,1
+6006,gyimi pɛ sɛ ɔyɛ mmoa,gyimi,1
+6006,gyimi pɛ sɛ ɔyɛ mmoa,pɛ,0
+6006,gyimi pɛ sɛ ɔyɛ mmoa,sɛ,0
+6006,gyimi pɛ sɛ ɔyɛ mmoa,ɔyɛ,0
+6006,gyimi pɛ sɛ ɔyɛ mmoa,mmoa,1
+6007,aboa gyimi twɛɛɛɛ,aboa,1
+6007,aboa gyimi twɛɛɛɛ,gyimi,1
+6007,aboa gyimi twɛɛɛɛ,twɛɛɛɛ,1
+6008,kwasia aboa kwasiasɛm gyimi,kwasia,1
+6008,kwasia aboa kwasiasɛm gyimi,aboa,1
+6008,kwasia aboa kwasiasɛm gyimi,kwasiasɛm,1
+6008,kwasia aboa kwasiasɛm gyimi,gyimi,1
+6009,twɛ gyimi trumu,twɛ,1
+6009,twɛ gyimi trumu,gyimi,1
+6009,twɛ gyimi trumu,trumu,1
+6010,aboafunu bɛba sɛ kwasia,aboafunu,1
+6010,aboafunu bɛba sɛ kwasia,bɛba,0
+6010,aboafunu bɛba sɛ kwasia,sɛ,0
+6010,aboafunu bɛba sɛ kwasia,kwasia,1
+6011,gyimii na ɔyɛ aboa,gyimii,1
+6011,gyimii na ɔyɛ aboa,na,0
+6011,gyimii na ɔyɛ aboa,ɔyɛ,0
+6011,gyimii na ɔyɛ aboa,aboa,1
+6012,kwasiaa yɛ tan paa,kwasiaa,1
+6012,kwasiaa yɛ tan paa,yɛ,0
+6012,kwasiaa yɛ tan paa,tan,1
+6012,kwasiaa yɛ tan paa,paa,0
+6013,kraman yɛ mmoa,kraman,1
+6013,kraman yɛ mmoa,yɛ,0
+6013,kraman yɛ mmoa,mmoa,1
+6014,aboa twɛ kwasiasɛm,aboa,1
+6014,aboa twɛ kwasiasɛm,twɛ,1
+6014,aboa twɛ kwasiasɛm,kwasiasɛm,1
+6015,twɛ gyimi kwasia mmoa,twɛ,1
+6015,twɛ gyimi kwasia mmoa,gyimi,1
+6015,twɛ gyimi kwasia mmoa,kwasia,1
+6015,twɛ gyimi kwasia mmoa,mmoa,1
+6016,gyimi bɛka sɛ wo yɛ aboa,gyimi,1
+6016,gyimi bɛka sɛ wo yɛ aboa,bɛka,0
+6016,gyimi bɛka sɛ wo yɛ aboa,sɛ,0
+6016,gyimi bɛka sɛ wo yɛ aboa,wo,0
+6016,gyimi bɛka sɛ wo yɛ aboa,yɛ,0
+6016,gyimi bɛka sɛ wo yɛ aboa,aboa,1
+6017,kwasia trumu fon gyimii,kwasia,1
+6017,kwasia trumu fon gyimii,trumu,1
+6017,kwasia trumu fon gyimii,fon,1
+6017,kwasia trumu fon gyimii,gyimii,1
+6018,aboafunu tan gyimi,aboafunu,1
+6018,aboafunu tan gyimi,tan,1
+6018,aboafunu tan gyimi,gyimi,1
+6019,twɛ ne kwasia gyimi,twɛ,1
+6019,twɛ ne kwasia gyimi,ne,0
+6019,twɛ ne kwasia gyimi,kwasia,1
+6019,twɛ ne kwasia gyimi,gyimi,1

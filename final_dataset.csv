@@ -1,0 +1,2617 @@
+sentence_id,sentence,word,label
+1,He’s a kwasia,He,0
+1,He’s a kwasia,s,0
+1,He’s a kwasia,a,0
+1,He’s a kwasia,kwasia,1
+2,Mempɛ kwasia .,Mempɛ,0
+2,Mempɛ kwasia .,kwasia,1
+3,Mempɛ nkwaseasɛm .,Mempɛ,0
+3,Mempɛ nkwaseasɛm .,nkwaseasɛm,1
+4,Mempɛ kwaseasɛm .,Mempɛ,0
+4,Mempɛ kwaseasɛm .,kwaseasɛm,1
+5,)ka kwasias3m,ka,0
+5,)ka kwasias3m,kwasias3m,1
+6,That guy likes gyimi,That,0
+6,That guy likes gyimi,guy,0
+6,That guy likes gyimi,likes,0
+6,That guy likes gyimi,gyimi,1
+7,Gyai gyimi no,Gyai,0
+7,Gyai gyimi no,gyimi,1
+7,Gyai gyimi no,no,0
+8,)p3 gyimi too much,p3,0
+8,)p3 gyimi too much,gyimi,1
+8,)p3 gyimi too much,too,0
+8,)p3 gyimi too much,much,0
+9,Gyai gyimie,Gyai,0
+9,Gyai gyimie,gyimie,1
+10,Gyimii!,Gyimii,1
+11,Your face like some Aboa,Your,0
+11,Your face like some Aboa,face,0
+11,Your face like some Aboa,like,0
+11,Your face like some Aboa,some,0
+11,Your face like some Aboa,Aboa,1
+12,Aboa bi ba,Aboa,1
+12,Aboa bi ba,bi,0
+12,Aboa bi ba,ba,0
+13,Wo y3 Aboa paa,Wo,0
+13,Wo y3 Aboa paa,y3,0
+13,Wo y3 Aboa paa,Aboa,1
+13,Wo y3 Aboa paa,paa,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",Kofi,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",nti,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",na,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",woyɛ,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",saa,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",yɛbɛfrɛ,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",wo,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",aboa,1
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",funu,1
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",Ɔmanfoɔ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",huu,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",sɛ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",ɔpanin,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",no,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",yɛ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",aboa,1
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",funu,1
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",nti,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",wɔampɛ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",n,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",asehɔ,0
+16,It’s not right calling someone Aboa funu,It,0
+16,It’s not right calling someone Aboa funu,s,0
+16,It’s not right calling someone Aboa funu,not,0
+16,It’s not right calling someone Aboa funu,right,0
+16,It’s not right calling someone Aboa funu,calling,0
+16,It’s not right calling someone Aboa funu,someone,0
+16,It’s not right calling someone Aboa funu,Aboa,1
+16,It’s not right calling someone Aboa funu,funu,1
+17,Aboafunu boy,Aboafunu,1
+17,Aboafunu boy,boy,0
+18,Hw3 ne ho fon bi,Hw3,0
+18,Hw3 ne ho fon bi,ne,0
+18,Hw3 ne ho fon bi,ho,0
+18,Hw3 ne ho fon bi,fon,1
+18,Hw3 ne ho fon bi,bi,0
+19,Wo ho fon wae,Wo,0
+19,Wo ho fon wae,ho,0
+19,Wo ho fon wae,fon,1
+19,Wo ho fon wae,wae,0
+20,Wo y3 odwan,Wo,0
+20,Wo y3 odwan,y3,0
+20,Wo y3 odwan,odwan,1
+21,Odwan !,Odwan,1
+22,See this odwan,See,0
+22,See this odwan,this,0
+22,See this odwan,odwan,1
+23,)dwan!,)dwan,1
+24,Ɔkraman,Ɔkraman,1
+25,Wo maame tw3,Wo,0
+25,Wo maame tw3,maame,0
+25,Wo maame tw3,tw3,1
+26,Wo maame twɛ,Wo,0
+26,Wo maame twɛ,maame,0
+26,Wo maame twɛ,twɛ,1
+27,Wo ni tw3m,Wo,0
+27,Wo ni tw3m,ni,0
+27,Wo ni tw3m,tw3m,1
+28,Wo ni twɛm,Wo,0
+28,Wo ni twɛm,ni,0
+28,Wo ni twɛm,twɛm,1
+29,Your tw3 wati,Your,0
+29,Your tw3 wati,tw3,1
+29,Your tw3 wati,wati,0
+30,Your twɛ,Your,0
+30,Your twɛ,twɛ,1
+31,Your trumu!,Your,0
+31,Your trumu!,trumu,1
+32,Wo papa trumu,Wo,0
+32,Wo papa trumu,papa,0
+32,Wo papa trumu,trumu,1
+33,wo ho yɛ tan,wo,0
+33,wo ho yɛ tan,ho,0
+33,wo ho yɛ tan,yɛ,0
+33,wo ho yɛ tan,tan,1
+34,wo ho yɛ tan paa,wo,0
+34,wo ho yɛ tan paa,ho,0
+34,wo ho yɛ tan paa,yɛ,0
+34,wo ho yɛ tan paa,tan,1
+34,wo ho yɛ tan paa,paa,0
+35,Ne ho y3 tan,Ne,0
+35,Ne ho y3 tan,ho,0
+35,Ne ho y3 tan,y3,0
+35,Ne ho y3 tan,tan,1
+36,wo yɛ kraman,wo,0
+36,wo yɛ kraman,yɛ,0
+36,wo yɛ kraman,kraman,1
+37,Kraman ba,Kraman,1
+37,Kraman ba,ba,0
+38,"Leave here, Kraman!",Leave,0
+38,"Leave here, Kraman!",here,0
+38,"Leave here, Kraman!",Kraman,1
+39,Wo sɛ )kraman,Wo,0
+39,Wo sɛ )kraman,sɛ,0
+39,Wo sɛ )kraman,kraman,1
+40,Wo sɛ Ɔkraman,Wo,0
+40,Wo sɛ Ɔkraman,sɛ,0
+40,Wo sɛ Ɔkraman,Ɔkraman,1
+41,Woy3 mmoa,Woy3,0
+41,Woy3 mmoa,mmoa,1
+42,Mmoa!,Mmoa,1
+43,Mmoa fuor,Mmoa,1
+43,Mmoa fuor,fuor,0
+3000,Kofi is going to sukuu,Kofi,0
+3000,Kofi is going to sukuu,is,0
+3000,Kofi is going to sukuu,going,0
+3000,Kofi is going to sukuu,to,0
+3000,Kofi is going to sukuu,sukuu,0
+3001,Me I like fried rice paa,Me,0
+3001,Me I like fried rice paa,I,0
+3001,Me I like fried rice paa,like,0
+3001,Me I like fried rice paa,fried,0
+3001,Me I like fried rice paa,rice,0
+3001,Me I like fried rice paa,paa,0
+3002,That girl yɛ very smart,That,0
+3002,That girl yɛ very smart,girl,0
+3002,That girl yɛ very smart,yɛ,0
+3002,That girl yɛ very smart,very,0
+3002,That girl yɛ very smart,smart,0
+3003,We deɛ yɛ ready for class,We,0
+3003,We deɛ yɛ ready for class,deɛ,0
+3003,We deɛ yɛ ready for class,yɛ,0
+3003,We deɛ yɛ ready for class,ready,0
+3003,We deɛ yɛ ready for class,for,0
+3003,We deɛ yɛ ready for class,class,0
+3004,I'm going home after asɔre,I'm,0
+3004,I'm going home after asɔre,going,0
+3004,I'm going home after asɔre,home,0
+3004,I'm going home after asɔre,after,0
+3004,I'm going home after asɔre,asɔre,0
+3005,They are eating fufu and light soup,They,0
+3005,They are eating fufu and light soup,are,0
+3005,They are eating fufu and light soup,eating,0
+3005,They are eating fufu and light soup,fufu,0
+3005,They are eating fufu and light soup,and,0
+3005,They are eating fufu and light soup,light,0
+3005,They are eating fufu and light soup,soup,0
+3006,M'ani agye sɛ we passed the test,M'ani,0
+3006,M'ani agye sɛ we passed the test,agye,0
+3006,M'ani agye sɛ we passed the test,sɛ,0
+3006,M'ani agye sɛ we passed the test,we,0
+3006,M'ani agye sɛ we passed the test,passed,0
+3006,M'ani agye sɛ we passed the test,the,0
+3006,M'ani agye sɛ we passed the test,test,0
+3007,She lives in Kumasi but schooled in Accra,She,0
+3007,She lives in Kumasi but schooled in Accra,lives,0
+3007,She lives in Kumasi but schooled in Accra,in,0
+3007,She lives in Kumasi but schooled in Accra,Kumasi,0
+3007,She lives in Kumasi but schooled in Accra,but,0
+3007,She lives in Kumasi but schooled in Accra,schooled,0
+3007,She lives in Kumasi but schooled in Accra,in,0
+3007,She lives in Kumasi but schooled in Accra,Accra,0
+3008,My sister yɛ nurse,My,0
+3008,My sister yɛ nurse,sister,0
+3008,My sister yɛ nurse,yɛ,0
+3008,My sister yɛ nurse,nurse,0
+3009,I will come anɔpa yi,I,0
+3009,I will come anɔpa yi,will,0
+3009,I will come anɔpa yi,come,0
+3009,I will come anɔpa yi,anɔpa,0
+3009,I will come anɔpa yi,yi,0
+3010,Me I don't like kenkey that much,Me,0
+3010,Me I don't like kenkey that much,I,0
+3010,Me I don't like kenkey that much,don't,0
+3010,Me I don't like kenkey that much,like,0
+3010,Me I don't like kenkey that much,kenkey,0
+3010,Me I don't like kenkey that much,that,0
+3010,Me I don't like kenkey that much,much,0
+3011,Wɔ de car no aba ha,Wɔ,0
+3011,Wɔ de car no aba ha,de,0
+3011,Wɔ de car no aba ha,car,0
+3011,Wɔ de car no aba ha,no,0
+3011,Wɔ de car no aba ha,aba,0
+3011,Wɔ de car no aba ha,ha,0
+3012,Today yɛ Friday and I'm happy,Today,0
+3012,Today yɛ Friday and I'm happy,yɛ,0
+3012,Today yɛ Friday and I'm happy,Friday,0
+3012,Today yɛ Friday and I'm happy,and,0
+3012,Today yɛ Friday and I'm happy,I'm,0
+3012,Today yɛ Friday and I'm happy,happy,0
+3013,He's talking too much wɔ class,He's,0
+3013,He's talking too much wɔ class,talking,0
+3013,He's talking too much wɔ class,too,0
+3013,He's talking too much wɔ class,much,0
+3013,He's talking too much wɔ class,wɔ,0
+3013,He's talking too much wɔ class,class,0
+3014,Me nua went to market,Me,0
+3014,Me nua went to market,nua,0
+3014,Me nua went to market,went,0
+3014,Me nua went to market,to,0
+3014,Me nua went to market,market,0
+3015,She's dancing because she's excited,She's,0
+3015,She's dancing because she's excited,dancing,0
+3015,She's dancing because she's excited,because,0
+3015,She's dancing because she's excited,she's,0
+3015,She's dancing because she's excited,excited,0
+3016,The boy yɛ ɔbrani,The,0
+3016,The boy yɛ ɔbrani,boy,0
+3016,The boy yɛ ɔbrani,yɛ,0
+3016,The boy yɛ ɔbrani,ɔbrani,0
+3017,I'm tired so I'm going to me dan,I'm,0
+3017,I'm tired so I'm going to me dan,tired,0
+3017,I'm tired so I'm going to me dan,so,0
+3017,I'm tired so I'm going to me dan,I'm,0
+3017,I'm tired so I'm going to me dan,going,0
+3017,I'm tired so I'm going to me dan,to,0
+3017,I'm tired so I'm going to me dan,me,0
+3017,I'm tired so I'm going to me dan,dan,0
+3018,Akua is my best friend at school,Akua,0
+3018,Akua is my best friend at school,is,0
+3018,Akua is my best friend at school,my,0
+3018,Akua is my best friend at school,best,0
+3018,Akua is my best friend at school,friend,0
+3018,Akua is my best friend at school,at,0
+3018,Akua is my best friend at school,school,0
+3019,They are playing football wɔ park,They,0
+3019,They are playing football wɔ park,are,0
+3019,They are playing football wɔ park,playing,0
+3019,They are playing football wɔ park,football,0
+3019,They are playing football wɔ park,wɔ,0
+3019,They are playing football wɔ park,park,0
+3020,Merekɔ home na merehunuu TV,Merekɔ,0
+3020,Merekɔ home na merehunuu TV,home,0
+3020,Merekɔ home na merehunuu TV,na,0
+3020,Merekɔ home na merehunuu TV,merehunuu,0
+3020,Merekɔ home na merehunuu TV,TV,0
+3021,Ama cooked rice and stew for lunch,Ama,0
+3021,Ama cooked rice and stew for lunch,cooked,0
+3021,Ama cooked rice and stew for lunch,rice,0
+3021,Ama cooked rice and stew for lunch,and,0
+3021,Ama cooked rice and stew for lunch,stew,0
+3021,Ama cooked rice and stew for lunch,for,0
+3021,Ama cooked rice and stew for lunch,lunch,0
+3022,I'm reading Twi book at the moment,I'm,0
+3022,I'm reading Twi book at the moment,reading,0
+3022,I'm reading Twi book at the moment,Twi,0
+3022,I'm reading Twi book at the moment,book,0
+3022,I'm reading Twi book at the moment,at,0
+3022,I'm reading Twi book at the moment,the,0
+3022,I'm reading Twi book at the moment,moment,0
+3023,We are late for sukuu anɔpa yi,We,0
+3023,We are late for sukuu anɔpa yi,are,0
+3023,We are late for sukuu anɔpa yi,late,0
+3023,We are late for sukuu anɔpa yi,for,0
+3023,We are late for sukuu anɔpa yi,sukuu,0
+3023,We are late for sukuu anɔpa yi,anɔpa,0
+3023,We are late for sukuu anɔpa yi,yi,0
+3024,Nana is a great teacher and role model,Nana,0
+3024,Nana is a great teacher and role model,is,0
+3024,Nana is a great teacher and role model,a,0
+3024,Nana is a great teacher and role model,great,0
+3024,Nana is a great teacher and role model,teacher,0
+3024,Nana is a great teacher and role model,and,0
+3024,Nana is a great teacher and role model,role,0
+3024,Nana is a great teacher and role model,model,0
+2000,Kofi kɔ sukuu da biara,Kofi,0
+2000,Kofi kɔ sukuu da biara,kɔ,0
+2000,Kofi kɔ sukuu da biara,sukuu,0
+2000,Kofi kɔ sukuu da biara,da,0
+2000,Kofi kɔ sukuu da biara,biara,0
+2001,Me pɛ banku paa,Me,0
+2001,Me pɛ banku paa,pɛ,0
+2001,Me pɛ banku paa,banku,0
+2001,Me pɛ banku paa,paa,0
+2002,Ɔbaa no yɛ fɛ,Ɔbaa,0
+2002,Ɔbaa no yɛ fɛ,no,0
+2002,Ɔbaa no yɛ fɛ,yɛ,0
+2002,Ɔbaa no yɛ fɛ,fɛ,0
+2003,Agya no yɛ dɔfo,Agya,0
+2003,Agya no yɛ dɔfo,no,0
+2003,Agya no yɛ dɔfo,yɛ,0
+2003,Agya no yɛ dɔfo,dɔfo,0
+2004,Afia to nsa frɛ no,Afia,0
+2004,Afia to nsa frɛ no,to,0
+2004,Afia to nsa frɛ no,nsa,0
+2004,Afia to nsa frɛ no,frɛ,0
+2004,Afia to nsa frɛ no,no,0
+2005,Wɔrekɔ dware,Wɔrekɔ,0
+2005,Wɔrekɔ dware,dware,0
+2006,Me nua pɛ atade,Me,0
+2006,Me nua pɛ atade,nua,0
+2006,Me nua pɛ atade,pɛ,0
+2006,Me nua pɛ atade,atade,0
+2007,Yɛn ko asɔre anɔpa yi,Yɛn,0
+2007,Yɛn ko asɔre anɔpa yi,ko,0
+2007,Yɛn ko asɔre anɔpa yi,asɔre,0
+2007,Yɛn ko asɔre anɔpa yi,anɔpa,0
+2007,Yɛn ko asɔre anɔpa yi,yi,0
+2008,M'ani gye sɛ wokɔ fie,M'ani,0
+2008,M'ani gye sɛ wokɔ fie,gye,0
+2008,M'ani gye sɛ wokɔ fie,sɛ,0
+2008,M'ani gye sɛ wokɔ fie,wokɔ,0
+2008,M'ani gye sɛ wokɔ fie,fie,0
+2009,Abofra no redi akɔkɔ,Abofra,0
+2009,Abofra no redi akɔkɔ,no,0
+2009,Abofra no redi akɔkɔ,redi,0
+2009,Abofra no redi akɔkɔ,akɔkɔ,0
+2010,Nana yɛ panin pa,Nana,0
+2010,Nana yɛ panin pa,yɛ,0
+2010,Nana yɛ panin pa,panin,0
+2010,Nana yɛ panin pa,pa,0
+2011,Akua de anigye bɛba,Akua,0
+2011,Akua de anigye bɛba,de,0
+2011,Akua de anigye bɛba,anigye,0
+2011,Akua de anigye bɛba,bɛba,0
+2012,Wo papa yɛ okanni,Wo,0
+2012,Wo papa yɛ okanni,papa,0
+2012,Wo papa yɛ okanni,yɛ,0
+2012,Wo papa yɛ okanni,okanni,0
+2013,Wɔbɛtɔ nsa afa me ho,Wɔbɛtɔ,0
+2013,Wɔbɛtɔ nsa afa me ho,nsa,0
+2013,Wɔbɛtɔ nsa afa me ho,afa,0
+2013,Wɔbɛtɔ nsa afa me ho,me,0
+2013,Wɔbɛtɔ nsa afa me ho,ho,0
+2014,Obi nni fie,Obi,0
+2014,Obi nni fie,nni,0
+2014,Obi nni fie,fie,0
+2015,Me nua kɔɔ dɔkita,Me,0
+2015,Me nua kɔɔ dɔkita,nua,0
+2015,Me nua kɔɔ dɔkita,kɔɔ,0
+2015,Me nua kɔɔ dɔkita,dɔkita,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,Ɔbaa,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,no,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,de,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,fɛ,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,kɔɔ,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,sukuu,0
+2017,Ama ne Yaw yɛ nnamfonom,Ama,0
+2017,Ama ne Yaw yɛ nnamfonom,ne,0
+2017,Ama ne Yaw yɛ nnamfonom,Yaw,0
+2017,Ama ne Yaw yɛ nnamfonom,yɛ,0
+2017,Ama ne Yaw yɛ nnamfonom,nnamfonom,0
+2018,Me nua yɛ ɔpanin,Me,0
+2018,Me nua yɛ ɔpanin,nua,0
+2018,Me nua yɛ ɔpanin,yɛ,0
+2018,Me nua yɛ ɔpanin,ɔpanin,0
+2019,Wo din de Kwabena,Wo,0
+2019,Wo din de Kwabena,din,0
+2019,Wo din de Kwabena,de,0
+2019,Wo din de Kwabena,Kwabena,0
+2020,Me dɔfo yɛ me nnamfo,Me,0
+2020,Me dɔfo yɛ me nnamfo,dɔfo,0
+2020,Me dɔfo yɛ me nnamfo,yɛ,0
+2020,Me dɔfo yɛ me nnamfo,me,0
+2020,Me dɔfo yɛ me nnamfo,nnamfo,0
+2021,Kɔgye aduane wɔ dan no,Kɔgye,0
+2021,Kɔgye aduane wɔ dan no,aduane,0
+2021,Kɔgye aduane wɔ dan no,wɔ,0
+2021,Kɔgye aduane wɔ dan no,dan,0
+2021,Kɔgye aduane wɔ dan no,no,0
+2022,Afia da ho yie,Afia,0
+2022,Afia da ho yie,da,0
+2022,Afia da ho yie,ho,0
+2022,Afia da ho yie,yie,0
+2023,"Sɛnea ɔka no, ɛyɛ nokware",Sɛnea,0
+2023,"Sɛnea ɔka no, ɛyɛ nokware",ɔka,0
+2023,"Sɛnea ɔka no, ɛyɛ nokware","no,",0
+2023,"Sɛnea ɔka no, ɛyɛ nokware",ɛyɛ,0
+2023,"Sɛnea ɔka no, ɛyɛ nokware",nokware,0
+2024,Ɔkɔɔ adwuma anɔpa,Ɔkɔɔ,0
+2024,Ɔkɔɔ adwuma anɔpa,adwuma,0
+2024,Ɔkɔɔ adwuma anɔpa,anɔpa,0
+2025,Me papa yɛ ɔbenfo,Me,0
+2025,Me papa yɛ ɔbenfo,papa,0
+2025,Me papa yɛ ɔbenfo,yɛ,0
+2025,Me papa yɛ ɔbenfo,ɔbenfo,0
+2026,Merebɔ mpae anɔpa yi,Merebɔ,0
+2026,Merebɔ mpae anɔpa yi,mpae,0
+2026,Merebɔ mpae anɔpa yi,anɔpa,0
+2026,Merebɔ mpae anɔpa yi,yi,0
+2027,Abusua no bɔ mu yie,Abusua,0
+2027,Abusua no bɔ mu yie,no,0
+2027,Abusua no bɔ mu yie,bɔ,0
+2027,Abusua no bɔ mu yie,mu,0
+2027,Abusua no bɔ mu yie,yie,0
+2028,Kɔhwɛ TV wɔ dan no,Kɔhwɛ,0
+2028,Kɔhwɛ TV wɔ dan no,TV,0
+2028,Kɔhwɛ TV wɔ dan no,wɔ,0
+2028,Kɔhwɛ TV wɔ dan no,dan,0
+2028,Kɔhwɛ TV wɔ dan no,no,0
+2029,Me nnamfo bɛba anɔpa yi,Me,0
+2029,Me nnamfo bɛba anɔpa yi,nnamfo,0
+2029,Me nnamfo bɛba anɔpa yi,bɛba,0
+2029,Me nnamfo bɛba anɔpa yi,anɔpa,0
+2029,Me nnamfo bɛba anɔpa yi,yi,0
+2030,Nana reba afikyiri,Nana,0
+2030,Nana reba afikyiri,reba,0
+2030,Nana reba afikyiri,afikyiri,0
+2031,Meda ho yie,Meda,0
+2031,Meda ho yie,ho,0
+2031,Meda ho yie,yie,0
+2032,Ɔyɛ me nua barima,Ɔyɛ,0
+2032,Ɔyɛ me nua barima,me,0
+2032,Ɔyɛ me nua barima,nua,0
+2032,Ɔyɛ me nua barima,barima,0
+2033,Abɔfra no rebo nkuto,Abɔfra,0
+2033,Abɔfra no rebo nkuto,no,0
+2033,Abɔfra no rebo nkuto,rebo,0
+2033,Abɔfra no rebo nkuto,nkuto,0
+2034,Adwuma no wɔ he,Adwuma,0
+2034,Adwuma no wɔ he,no,0
+2034,Adwuma no wɔ he,wɔ,0
+2034,Adwuma no wɔ he,he,0
+2035,Wɔyɛ aduan pa wɔ fie,Wɔyɛ,0
+2035,Wɔyɛ aduan pa wɔ fie,aduan,0
+2035,Wɔyɛ aduan pa wɔ fie,pa,0
+2035,Wɔyɛ aduan pa wɔ fie,wɔ,0
+2035,Wɔyɛ aduan pa wɔ fie,fie,0
+2036,Me nua yɛ krado paa,Me,0
+2036,Me nua yɛ krado paa,nua,0
+2036,Me nua yɛ krado paa,yɛ,0
+2036,Me nua yɛ krado paa,krado,0
+2036,Me nua yɛ krado paa,paa,0
+2037,Me pɛ sɛ mekɔ da,Me,0
+2037,Me pɛ sɛ mekɔ da,pɛ,0
+2037,Me pɛ sɛ mekɔ da,sɛ,0
+2037,Me pɛ sɛ mekɔ da,mekɔ,0
+2037,Me pɛ sɛ mekɔ da,da,0
+2038,Ɔwɔ fie anɔpa yi,Ɔwɔ,0
+2038,Ɔwɔ fie anɔpa yi,fie,0
+2038,Ɔwɔ fie anɔpa yi,anɔpa,0
+2038,Ɔwɔ fie anɔpa yi,yi,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,Nana,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,yɛ,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,ɔbaa,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,a,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,ɔyɛ,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,dɔfo,0
+2040,Akɔla no rekɔ sukuu,Akɔla,0
+2040,Akɔla no rekɔ sukuu,no,0
+2040,Akɔla no rekɔ sukuu,rekɔ,0
+2040,Akɔla no rekɔ sukuu,sukuu,0
+2041,Wo nua yɛ dɔfo paa,Wo,0
+2041,Wo nua yɛ dɔfo paa,nua,0
+2041,Wo nua yɛ dɔfo paa,yɛ,0
+2041,Wo nua yɛ dɔfo paa,dɔfo,0
+2041,Wo nua yɛ dɔfo paa,paa,0
+2042,Merekɔ tɔ nsuo,Merekɔ,0
+2042,Merekɔ tɔ nsuo,tɔ,0
+2042,Merekɔ tɔ nsuo,nsuo,0
+2043,Wɔrekyerɛ me Akan,Wɔrekyerɛ,0
+2043,Wɔrekyerɛ me Akan,me,0
+2043,Wɔrekyerɛ me Akan,Akan,0
+2044,Nana yɛ ɔkyerɛkyerɛni,Nana,0
+2044,Nana yɛ ɔkyerɛkyerɛni,yɛ,0
+2044,Nana yɛ ɔkyerɛkyerɛni,ɔkyerɛkyerɛni,0
+2045,Abusua no mufoɔ yɛ fɛ,Abusua,0
+2045,Abusua no mufoɔ yɛ fɛ,no,0
+2045,Abusua no mufoɔ yɛ fɛ,mufoɔ,0
+2045,Abusua no mufoɔ yɛ fɛ,yɛ,0
+2045,Abusua no mufoɔ yɛ fɛ,fɛ,0
+2046,Agya no yɛ den,Agya,0
+2046,Agya no yɛ den,no,0
+2046,Agya no yɛ den,yɛ,0
+2046,Agya no yɛ den,den,0
+2047,Medi anigye wɔ fie,Medi,0
+2047,Medi anigye wɔ fie,anigye,0
+2047,Medi anigye wɔ fie,wɔ,0
+2047,Medi anigye wɔ fie,fie,0
+2048,Wo ho yɛ fɛ,Wo,0
+2048,Wo ho yɛ fɛ,ho,0
+2048,Wo ho yɛ fɛ,yɛ,0
+2048,Wo ho yɛ fɛ,fɛ,0
+2049,Meyɛ adwuma wɔ ofie,Meyɛ,0
+2049,Meyɛ adwuma wɔ ofie,adwuma,0
+2049,Meyɛ adwuma wɔ ofie,wɔ,0
+2049,Meyɛ adwuma wɔ ofie,ofie,0
+4000,kwasia gyimi aboa,kwasia,1
+4000,kwasia gyimi aboa,gyimi,1
+4000,kwasia gyimi aboa,aboa,1
+4001,gyimi aboa twɛ,gyimi,1
+4001,gyimi aboa twɛ,aboa,1
+4001,gyimi aboa twɛ,twɛ,1
+4002,aboa twɛ tw3,aboa,1
+4002,aboa twɛ tw3,twɛ,1
+4002,aboa twɛ tw3,tw3,1
+4003,twɛ tw3 trumu,twɛ,1
+4003,twɛ tw3 trumu,tw3,1
+4003,twɛ tw3 trumu,trumu,1
+4004,tw3 trumu kraman,tw3,1
+4004,tw3 trumu kraman,trumu,1
+4004,tw3 trumu kraman,kraman,1
+4005,trumu kraman mmoa,trumu,1
+4005,trumu kraman mmoa,kraman,1
+4005,trumu kraman mmoa,mmoa,1
+4006,kraman mmoa tan,kraman,1
+4006,kraman mmoa tan,mmoa,1
+4006,kraman mmoa tan,tan,1
+4007,mmoa tan fon,mmoa,1
+4007,mmoa tan fon,tan,1
+4007,mmoa tan fon,fon,1
+4008,tan fon kwasiasɛm,tan,1
+4008,tan fon kwasiasɛm,fon,1
+4008,tan fon kwasiasɛm,kwasiasɛm,1
+4009,fon kwasiasɛm gyimii,fon,1
+4009,fon kwasiasɛm gyimii,kwasiasɛm,1
+4009,fon kwasiasɛm gyimii,gyimii,1
+4010,kwasiasɛm gyimii aboafunu,kwasiasɛm,1
+4010,kwasiasɛm gyimii aboafunu,gyimii,1
+4010,kwasiasɛm gyimii aboafunu,aboafunu,1
+4011,gyimii aboafunu aboa,gyimii,1
+4011,gyimii aboafunu aboa,aboafunu,1
+4011,gyimii aboafunu aboa,aboa,1
+4012,aboafunu gyimi twɛ,aboafunu,1
+4012,aboafunu gyimi twɛ,gyimi,1
+4012,aboafunu gyimi twɛ,twɛ,1
+4013,kwasia aboa tw3,kwasia,1
+4013,kwasia aboa tw3,aboa,1
+4013,kwasia aboa tw3,tw3,1
+4014,gyimi twɛ trumu,gyimi,1
+4014,gyimi twɛ trumu,twɛ,1
+4014,gyimi twɛ trumu,trumu,1
+4015,aboa tw3 kraman,aboa,1
+4015,aboa tw3 kraman,tw3,1
+4015,aboa tw3 kraman,kraman,1
+4016,twɛ trumu mmoa,twɛ,1
+4016,twɛ trumu mmoa,trumu,1
+4016,twɛ trumu mmoa,mmoa,1
+4017,tw3 kraman tan,tw3,1
+4017,tw3 kraman tan,kraman,1
+4017,tw3 kraman tan,tan,1
+4018,trumu mmoa fon,trumu,1
+4018,trumu mmoa fon,mmoa,1
+4018,trumu mmoa fon,fon,1
+4019,kraman tan kwasiasɛm,kraman,1
+4019,kraman tan kwasiasɛm,tan,1
+4019,kraman tan kwasiasɛm,kwasiasɛm,1
+4020,mmoa fon gyimii,mmoa,1
+4020,mmoa fon gyimii,fon,1
+4020,mmoa fon gyimii,gyimii,1
+4021,tan kwasiasɛm aboafunu,tan,1
+4021,tan kwasiasɛm aboafunu,kwasiasɛm,1
+4021,tan kwasiasɛm aboafunu,aboafunu,1
+4022,fon gyimii aboa,fon,1
+4022,fon gyimii aboa,gyimii,1
+4022,fon gyimii aboa,aboa,1
+4023,kwasiasɛm aboafunu twɛ,kwasiasɛm,1
+4023,kwasiasɛm aboafunu twɛ,aboafunu,1
+4023,kwasiasɛm aboafunu twɛ,twɛ,1
+4024,gyimii gyimi tw3,gyimii,1
+4024,gyimii gyimi tw3,gyimi,1
+4024,gyimii gyimi tw3,tw3,1
+4025,aboafunu aboa trumu,aboafunu,1
+4025,aboafunu aboa trumu,aboa,1
+4025,aboafunu aboa trumu,trumu,1
+4026,kwasia twɛ kraman,kwasia,1
+4026,kwasia twɛ kraman,twɛ,1
+4026,kwasia twɛ kraman,kraman,1
+4027,gyimi tw3 mmoa,gyimi,1
+4027,gyimi tw3 mmoa,tw3,1
+4027,gyimi tw3 mmoa,mmoa,1
+4028,aboa trumu tan,aboa,1
+4028,aboa trumu tan,trumu,1
+4028,aboa trumu tan,tan,1
+4029,twɛ kraman fon,twɛ,1
+4029,twɛ kraman fon,kraman,1
+4029,twɛ kraman fon,fon,1
+4030,tw3 mmoa kwasiasɛm,tw3,1
+4030,tw3 mmoa kwasiasɛm,mmoa,1
+4030,tw3 mmoa kwasiasɛm,kwasiasɛm,1
+4031,trumu tan gyimii,trumu,1
+4031,trumu tan gyimii,tan,1
+4031,trumu tan gyimii,gyimii,1
+4032,kraman fon aboafunu,kraman,1
+4032,kraman fon aboafunu,fon,1
+4032,kraman fon aboafunu,aboafunu,1
+4033,mmoa kwasiasɛm aboa,mmoa,1
+4033,mmoa kwasiasɛm aboa,kwasiasɛm,1
+4033,mmoa kwasiasɛm aboa,aboa,1
+4034,tan gyimii twɛ,tan,1
+4034,tan gyimii twɛ,gyimii,1
+4034,tan gyimii twɛ,twɛ,1
+4035,kwasia paa wo yɛ aboa,kwasia,1
+4035,kwasia paa wo yɛ aboa,paa,0
+4035,kwasia paa wo yɛ aboa,wo,0
+4035,kwasia paa wo yɛ aboa,yɛ,0
+4035,kwasia paa wo yɛ aboa,aboa,1
+4036,gyimi no yɛ dɛ kwa,gyimi,1
+4036,gyimi no yɛ dɛ kwa,no,0
+4036,gyimi no yɛ dɛ kwa,yɛ,0
+4036,gyimi no yɛ dɛ kwa,dɛ,0
+4036,gyimi no yɛ dɛ kwa,kwa,0
+4037,aboa no yɛ fɛ sɛ kwasia,aboa,1
+4037,aboa no yɛ fɛ sɛ kwasia,no,0
+4037,aboa no yɛ fɛ sɛ kwasia,yɛ,0
+4037,aboa no yɛ fɛ sɛ kwasia,fɛ,0
+4037,aboa no yɛ fɛ sɛ kwasia,sɛ,0
+4037,aboa no yɛ fɛ sɛ kwasia,kwasia,1
+4038,twɛ twɛ ne gyimi,twɛ,1
+4038,twɛ twɛ ne gyimi,twɛ,1
+4038,twɛ twɛ ne gyimi,ne,0
+4038,twɛ twɛ ne gyimi,gyimi,1
+4039,gyimii bɛba afikyiri,gyimii,1
+4039,gyimii bɛba afikyiri,bɛba,0
+4039,gyimii bɛba afikyiri,afikyiri,0
+4040,ɔkɔɔ sukuu sɛ aboa,ɔkɔɔ,0
+4040,ɔkɔɔ sukuu sɛ aboa,sukuu,0
+4040,ɔkɔɔ sukuu sɛ aboa,sɛ,0
+4040,ɔkɔɔ sukuu sɛ aboa,aboa,1
+4041,kwasiaa yɛ gyimi paa,kwasiaa,1
+4041,kwasiaa yɛ gyimi paa,yɛ,0
+4041,kwasiaa yɛ gyimi paa,gyimi,1
+4041,kwasiaa yɛ gyimi paa,paa,0
+4042,aboafunu no yɛ den,aboafunu,1
+4042,aboafunu no yɛ den,no,0
+4042,aboafunu no yɛ den,yɛ,0
+4042,aboafunu no yɛ den,den,0
+4043,mmoa bɛka sɛ wo yɛ twɛ,mmoa,1
+4043,mmoa bɛka sɛ wo yɛ twɛ,bɛka,0
+4043,mmoa bɛka sɛ wo yɛ twɛ,sɛ,0
+4043,mmoa bɛka sɛ wo yɛ twɛ,wo,0
+4043,mmoa bɛka sɛ wo yɛ twɛ,yɛ,0
+4043,mmoa bɛka sɛ wo yɛ twɛ,twɛ,1
+4044,kraman bɛdidi gyimi anɔpa,kraman,1
+4044,kraman bɛdidi gyimi anɔpa,bɛdidi,0
+4044,kraman bɛdidi gyimi anɔpa,gyimi,1
+4044,kraman bɛdidi gyimi anɔpa,anɔpa,0
+4045,kwasia yɛ tan wɔ sukuu,kwasia,1
+4045,kwasia yɛ tan wɔ sukuu,yɛ,0
+4045,kwasia yɛ tan wɔ sukuu,tan,1
+4045,kwasia yɛ tan wɔ sukuu,wɔ,0
+4045,kwasia yɛ tan wɔ sukuu,sukuu,0
+4046,aboa twɛ gyimi,aboa,1
+4046,aboa twɛ gyimi,twɛ,1
+4046,aboa twɛ gyimi,gyimi,1
+4047,aboafunu ne kwasiasɛm bɛba,aboafunu,1
+4047,aboafunu ne kwasiasɛm bɛba,ne,0
+4047,aboafunu ne kwasiasɛm bɛba,kwasiasɛm,1
+4047,aboafunu ne kwasiasɛm bɛba,bɛba,0
+4048,kwasia twɛ no yɛ fɛ,kwasia,1
+4048,kwasia twɛ no yɛ fɛ,twɛ,1
+4048,kwasia twɛ no yɛ fɛ,no,0
+4048,kwasia twɛ no yɛ fɛ,yɛ,0
+4048,kwasia twɛ no yɛ fɛ,fɛ,0
+4049,gyimi pɛ sɛ ɔyɛ mmoa,gyimi,1
+4049,gyimi pɛ sɛ ɔyɛ mmoa,pɛ,0
+4049,gyimi pɛ sɛ ɔyɛ mmoa,sɛ,0
+4049,gyimi pɛ sɛ ɔyɛ mmoa,ɔyɛ,0
+4049,gyimi pɛ sɛ ɔyɛ mmoa,mmoa,1
+6000,kwasia gyimi aboa,kwasia,1
+6000,kwasia gyimi aboa,gyimi,1
+6000,kwasia gyimi aboa,aboa,1
+6001,gyimi ne kwasiasɛm bɛka,gyimi,1
+6001,gyimi ne kwasiasɛm bɛka,ne,0
+6001,gyimi ne kwasiasɛm bɛka,kwasiasɛm,1
+6001,gyimi ne kwasiasɛm bɛka,bɛka,0
+6002,aboa twɛ kwasia gyimii,aboa,1
+6002,aboa twɛ kwasia gyimii,twɛ,1
+6002,aboa twɛ kwasia gyimii,kwasia,1
+6002,aboa twɛ kwasia gyimii,gyimii,1
+6003,aboafunu tan mmoa,aboafunu,1
+6003,aboafunu tan mmoa,tan,1
+6003,aboafunu tan mmoa,mmoa,1
+6004,kwasia gyimii trumu fon,kwasia,1
+6004,kwasia gyimii trumu fon,gyimii,1
+6004,kwasia gyimii trumu fon,trumu,1
+6004,kwasia gyimii trumu fon,fon,1
+6005,twɛ trumu kwasiasɛm,twɛ,1
+6005,twɛ trumu kwasiasɛm,trumu,1
+6005,twɛ trumu kwasiasɛm,kwasiasɛm,1
+6006,gyimi pɛ sɛ ɔyɛ mmoa,gyimi,1
+6006,gyimi pɛ sɛ ɔyɛ mmoa,pɛ,0
+6006,gyimi pɛ sɛ ɔyɛ mmoa,sɛ,0
+6006,gyimi pɛ sɛ ɔyɛ mmoa,ɔyɛ,0
+6006,gyimi pɛ sɛ ɔyɛ mmoa,mmoa,1
+6007,aboa gyimi twɛɛɛɛ,aboa,1
+6007,aboa gyimi twɛɛɛɛ,gyimi,1
+6007,aboa gyimi twɛɛɛɛ,twɛɛɛɛ,1
+6008,kwasia aboa kwasiasɛm gyimi,kwasia,1
+6008,kwasia aboa kwasiasɛm gyimi,aboa,1
+6008,kwasia aboa kwasiasɛm gyimi,kwasiasɛm,1
+6008,kwasia aboa kwasiasɛm gyimi,gyimi,1
+6009,twɛ gyimi trumu,twɛ,1
+6009,twɛ gyimi trumu,gyimi,1
+6009,twɛ gyimi trumu,trumu,1
+6010,aboafunu bɛba sɛ kwasia,aboafunu,1
+6010,aboafunu bɛba sɛ kwasia,bɛba,0
+6010,aboafunu bɛba sɛ kwasia,sɛ,0
+6010,aboafunu bɛba sɛ kwasia,kwasia,1
+6011,gyimii na ɔyɛ aboa,gyimii,1
+6011,gyimii na ɔyɛ aboa,na,0
+6011,gyimii na ɔyɛ aboa,ɔyɛ,0
+6011,gyimii na ɔyɛ aboa,aboa,1
+6012,kwasiaa yɛ tan paa,kwasiaa,1
+6012,kwasiaa yɛ tan paa,yɛ,0
+6012,kwasiaa yɛ tan paa,tan,1
+6012,kwasiaa yɛ tan paa,paa,0
+6013,kraman yɛ mmoa,kraman,1
+6013,kraman yɛ mmoa,yɛ,0
+6013,kraman yɛ mmoa,mmoa,1
+6014,aboa twɛ kwasiasɛm,aboa,1
+6014,aboa twɛ kwasiasɛm,twɛ,1
+6014,aboa twɛ kwasiasɛm,kwasiasɛm,1
+6015,twɛ gyimi kwasia mmoa,twɛ,1
+6015,twɛ gyimi kwasia mmoa,gyimi,1
+6015,twɛ gyimi kwasia mmoa,kwasia,1
+6015,twɛ gyimi kwasia mmoa,mmoa,1
+6016,gyimi bɛka sɛ wo yɛ aboa,gyimi,1
+6016,gyimi bɛka sɛ wo yɛ aboa,bɛka,0
+6016,gyimi bɛka sɛ wo yɛ aboa,sɛ,0
+6016,gyimi bɛka sɛ wo yɛ aboa,wo,0
+6016,gyimi bɛka sɛ wo yɛ aboa,yɛ,0
+6016,gyimi bɛka sɛ wo yɛ aboa,aboa,1
+6017,kwasia trumu fon gyimii,kwasia,1
+6017,kwasia trumu fon gyimii,trumu,1
+6017,kwasia trumu fon gyimii,fon,1
+6017,kwasia trumu fon gyimii,gyimii,1
+6018,aboafunu tan gyimi,aboafunu,1
+6018,aboafunu tan gyimi,tan,1
+6018,aboafunu tan gyimi,gyimi,1
+6019,twɛ ne kwasia gyimi,twɛ,1
+6019,twɛ ne kwasia gyimi,ne,0
+6019,twɛ ne kwasia gyimi,kwasia,1
+6019,twɛ ne kwasia gyimi,gyimi,1
+6020,Girl nu yɛ trumu tanker,girl,0
+6020,Girl nu yɛ trumu tanker,nu,0
+6020,Girl nu yɛ trumu tanker,yɛ,0
+6020,Girl nu yɛ trumu tanker,trumu,1
+6020,Girl nu yɛ trumu tanker,tanker,0
+14000,Woni twasidi,Woni,0
+14000,Woni twasidi,twasidi,1
+14001,Your twasidi wai,Your,0
+14001,Your twasidi wai,twasidi,1
+14001,Your twasidi wai,wai,0
+14002,Fa wɔ twasidi fri ha kɔ,Fa,0
+14002,Fa wɔ twasidi fri ha kɔ,wɔ,0
+14002,Fa wɔ twasidi fri ha kɔ,twasidi,1
+14002,Fa wɔ twasidi fri ha kɔ,fri,0
+14002,Fa wɔ twasidi fri ha kɔ,ha,0
+14002,Fa wɔ twasidi fri ha kɔ,kɔ,0
+14003,Twasidi,Twasidi,1
+14004,Woni tweasidi,Woni,0
+14004,Woni tweasidi,tweasidi,1
+14005,Woni twɛasidi,Woni,0
+14005,Woni twɛasidi,twɛasidi,1
+14006,Your twɛasidi,Your,0
+14006,Your twɛasidi,twɛasidi,1
+14007,Your tweasidi,Your,0
+14007,Your tweasidi,tweasidi,1
+14008,Fa wo twɛasidi fri ha kɔ,Fa,0
+14008,Fa wo twɛasidi fri ha kɔ,wo,0
+14008,Fa wo twɛasidi fri ha kɔ,twɛasidi,1
+14008,Fa wo twɛasidi fri ha kɔ,fri,0
+14008,Fa wo twɛasidi fri ha kɔ,ha,0
+14008,Fa wo twɛasidi fri ha kɔ,kɔ,0
+14009,Fa wo tweasidi fri ha kɔ,Fa,0
+14009,Fa wo tweasidi fri ha kɔ,wo,0
+14009,Fa wo tweasidi fri ha kɔ,tweasidi,1
+14009,Fa wo tweasidi fri ha kɔ,fri,0
+14009,Fa wo tweasidi fri ha kɔ,ha,0
+14009,Fa wo tweasidi fri ha kɔ,kɔ,0
+14010,Wonitweasidi ten times,Wonitweasidi,1
+14010,Wonitweasidi ten times,ten,0
+14010,Wonitweasidi ten times,times,0
+14011,Wonitwɛasidi again,Wonitwɛasidi,1
+14011,Wonitwɛasidi again,again,0
+14012,He is adwaman,He,0
+14012,He is adwaman,is,0
+14012,He is adwaman,adwaman,1
+14013,Dwaman fuor,Dwaman,1
+14013,Dwaman fuor,fuor,0
+14014,Dwaman ni,Dwaman,1
+14014,Dwaman ni,ni,0
+14015,Cbc adwaman dred,Cbc,0
+14015,Cbc adwaman dred,adwaman,1
+14015,Cbc adwaman dred,dred,0
+14016,Cyɛ dwaman paa,Cyɛ,0
+14016,Cyɛ dwaman paa,dwaman,1
+14016,Cyɛ dwaman paa,paa,0
+14017,That girl dier proper adwaman,That,0
+14017,That girl dier proper adwaman,girl,0
+14017,That girl dier proper adwaman,dier,0
+14017,That girl dier proper adwaman,proper,0
+14017,That girl dier proper adwaman,adwaman,1
+14018,It’s not good to be Dwaman,It’s,0
+14018,It’s not good to be Dwaman,not,0
+14018,It’s not good to be Dwaman,good,0
+14018,It’s not good to be Dwaman,to,0
+14018,It’s not good to be Dwaman,be,0
+14018,It’s not good to be Dwaman,Dwaman,1
+14019,He is aguaman,He,0
+14019,He is aguaman,is,0
+14019,He is aguaman,aguaman,1
+14020,aguaman fuor,aguaman,1
+14020,aguaman fuor,fuor,0
+14021,aguaman ni,aguaman,1
+14021,aguaman ni,ni,0
+14022,Cbc aguaman dred,Cbc,0
+14022,Cbc aguaman dred,aguaman,1
+14022,Cbc aguaman dred,dred,0
+14023,Cyɛ aguaman paa,Cyɛ,0
+14023,Cyɛ aguaman paa,aguaman,1
+14023,Cyɛ aguaman paa,paa,0
+14024,That girl dier proper aguaman,That,0
+14024,That girl dier proper aguaman,girl,0
+14024,That girl dier proper aguaman,dier,0
+14024,That girl dier proper aguaman,proper,0
+14024,That girl dier proper aguaman,aguaman,1
+14025,It’s not good to be aguaman,It’s,0
+14025,It’s not good to be aguaman,not,0
+14025,It’s not good to be aguaman,good,0
+14025,It’s not good to be aguaman,to,0
+14025,It’s not good to be aguaman,be,0
+14025,It’s not good to be aguaman,aguaman,1
+14026,wa bɔ dam,wa,0
+14026,wa bɔ dam,bɔ,1
+14026,wa bɔ dam,dam,1
+14027,Bɔ dam fuor,Bɔ,1
+14027,Bɔ dam fuor,dam,1
+14027,Bɔ dam fuor,fuor,0
+14028,Wei wabɔ  dam gyaa no,Wei,0
+14028,Wei wabɔ  dam gyaa no,wabɔ,1
+14028,Wei wabɔ  dam gyaa no,dam,1
+14028,Wei wabɔ  dam gyaa no,gyaa,0
+14028,Wei wabɔ  dam gyaa no,no,0
+14029,bɔdam fuor,bɔdam,1
+14029,bɔdam fuor,fuor,0
+14030,Wabɔ dam Ana?,Wabɔ,1
+14030,Wabɔ dam Ana?,dam,1
+14030,Wabɔ dam Ana?,Ana?,0
+14031,Wo bɔdam o,Wo,0
+14031,Wo bɔdam o,bɔdam,1
+14031,Wo bɔdam o,o,0
+14032,Wabodam,Wabodam,1
+14033,Wa bo dam,Wa,0
+14033,Wa bo dam,bo,1
+14033,Wa bo dam,dam,1
+14034,ɔbodam,ɔbodam,1
+14035,Your Trumu,Your,0
+14035,Your Trumu,Trumu,1
+14036,Leave that Trumu boy,Leave,0
+14036,Leave that Trumu boy,that,0
+14036,Leave that Trumu boy,Trumu,1
+14036,Leave that Trumu boy,boy,0
+14037,Wo papa Trumu,Wo,0
+14037,Wo papa Trumu,papa,0
+14037,Wo papa Trumu,Trumu,1
+14038,ɔpɛ Trumu do do,ɔpɛ,0
+14038,ɔpɛ Trumu do do,Trumu,1
+14038,ɔpɛ Trumu do do,do,0
+14038,ɔpɛ Trumu do do,do,0
+14039,Wo papa kɔte,Wo,0
+14039,Wo papa kɔte,papa,0
+14039,Wo papa kɔte,kɔte,1
+14040,Wo papa kote,Wo,0
+14040,Wo papa kote,papa,0
+14040,Wo papa kote,kote,1
+14041,Ne kote yɛ kɛsɛ,Ne,0
+14041,Ne kote yɛ kɛsɛ,kote,1
+14041,Ne kote yɛ kɛsɛ,yɛ,0
+14041,Ne kote yɛ kɛsɛ,kɛsɛ,0
+14042,Hwɛ ne kɔte ketewa,Hwɛ,0
+14042,Hwɛ ne kɔte ketewa,ne,0
+14042,Hwɛ ne kɔte ketewa,kɔte,1
+14042,Hwɛ ne kɔte ketewa,ketewa,0
+14043,His wife left him because of small kɔte,His,0
+14043,His wife left him because of small kɔte,wife,0
+14043,His wife left him because of small kɔte,left,0
+14043,His wife left him because of small kɔte,him,0
+14043,His wife left him because of small kɔte,because,0
+14043,His wife left him because of small kɔte,of,0
+14043,His wife left him because of small kɔte,small,0
+14043,His wife left him because of small kɔte,kɔte,1
+14044,Saa girl no pɛ kote papa,Saa,0
+14044,Saa girl no pɛ kote papa,girl,0
+14044,Saa girl no pɛ kote papa,no,0
+14044,Saa girl no pɛ kote papa,pɛ,0
+14044,Saa girl no pɛ kote papa,kote,1
+14044,Saa girl no pɛ kote papa,papa,0
+14045,kɔte or kote which is right?,kɔte,1
+14045,kɔte or kote which is right?,or,0
+14045,kɔte or kote which is right?,kote,1
+14045,kɔte or kote which is right?,which,0
+14045,kɔte or kote which is right?,is,0
+14045,kɔte or kote which is right?,right?,0
+14046,Wo ni shoa ana?,Wo,0
+14046,Wo ni shoa ana?,ni,0
+14046,Wo ni shoa ana?,shoa,1
+14046,Wo ni shoa ana?,ana?,0
+14047,Why are you scratching your shoa?,Why,0
+14047,Why are you scratching your shoa?,are,0
+14047,Why are you scratching your shoa?,you,0
+14047,Why are you scratching your shoa?,scratching,0
+14047,Why are you scratching your shoa?,your,0
+14047,Why are you scratching your shoa?,shoa?,1
+14048,She held his shoa tight,She,0
+14048,She held his shoa tight,held,0
+14048,She held his shoa tight,his,0
+14048,She held his shoa tight,shoa,1
+14048,She held his shoa tight,tight,0
+14049,Wo papa shoa wae,Wo,0
+14049,Wo papa shoa wae,papa,0
+14049,Wo papa shoa wae,shoa,1
+14049,Wo papa shoa wae,wae,0
+14050,Girl no yɛ ofui,Girl,0
+14050,Girl no yɛ ofui,no,0
+14050,Girl no yɛ ofui,yɛ,0
+14050,Girl no yɛ ofui,ofui,1
+14051,Ofui,Ofui,1
+14052,Saa ofui ong,Saa,0
+14052,Saa ofui ong,ofui,1
+14052,Saa ofui ong,ong,0
+14053,He’s an ofui person,He’s,0
+14053,He’s an ofui person,an,0
+14053,He’s an ofui person,ofui,1
+14053,He’s an ofui person,person,0
+14054,Leave that ofui,Leave,0
+14054,Leave that ofui,that,0
+14054,Leave that ofui,ofui,1
+14055,That lady is an ashawo,That,0
+14055,That lady is an ashawo,lady,0
+14055,That lady is an ashawo,is,0
+14055,That lady is an ashawo,an,0
+14055,That lady is an ashawo,ashawo,1
+14056,Gyai ashawo life nu,Gyai,0
+14056,Gyai ashawo life nu,ashawo,1
+14056,Gyai ashawo life nu,life,0
+14056,Gyai ashawo life nu,nu,0
+14057,Ashawo dier eno good o,Ashawo,1
+14057,Ashawo dier eno good o,dier,0
+14057,Ashawo dier eno good o,eno,0
+14057,Ashawo dier eno good o,good,0
+14057,Ashawo dier eno good o,o,0
+14058,ɔfrɛ no ashawo,ɔfrɛ,0
+14058,ɔfrɛ no ashawo,no,0
+14058,ɔfrɛ no ashawo,ashawo,1
+9000,Mo nyinaa yɛ kwasiafuor,Mo,0
+9000,Mo nyinaa yɛ kwasiafuor,nyinaa,0
+9000,Mo nyinaa yɛ kwasiafuor,yɛ,0
+9000,Mo nyinaa yɛ kwasiafuor,kwasiafuor,1
+9001,Kwasiafuor no ka asɛm bi,Kwasiafuor,0
+9001,Kwasiafuor no ka asɛm bi,no,0
+9001,Kwasiafuor no ka asɛm bi,ka,0
+9001,Kwasiafuor no ka asɛm bi,asɛm,0
+9001,Kwasiafuor no ka asɛm bi,bi,0
+9002,Ɔse meyɛ kwasiafuor,Ɔse,0
+9002,Ɔse meyɛ kwasiafuor,meyɛ,0
+9002,Ɔse meyɛ kwasiafuor,kwasiafuor,1
+9003,That boy be kwasiafuor,That,0
+9003,That boy be kwasiafuor,boy,0
+9003,That boy be kwasiafuor,be,0
+9003,That boy be kwasiafuor,kwasiafuor,1
+9004,She acts like kwasiafuor,She,0
+9004,She acts like kwasiafuor,acts,0
+9004,She acts like kwasiafuor,like,0
+9004,She acts like kwasiafuor,kwasiafuor,1
+9005,Ɔyɛ gyimifunu paa,Ɔyɛ,0
+9005,Ɔyɛ gyimifunu paa,gyimifunu,1
+9005,Ɔyɛ gyimifunu paa,paa,0
+9006,Gyimifunu no hyɛ abɔnten,Gyimifunu,0
+9006,Gyimifunu no hyɛ abɔnten,no,0
+9006,Gyimifunu no hyɛ abɔnten,hyɛ,0
+9006,Gyimifunu no hyɛ abɔnten,abɔnten,0
+9007,Wo gyimifunu ho yɛ fɛ?,Wo,0
+9007,Wo gyimifunu ho yɛ fɛ?,gyimifunu,1
+9007,Wo gyimifunu ho yɛ fɛ?,ho,0
+9007,Wo gyimifunu ho yɛ fɛ?,yɛ,0
+9007,Wo gyimifunu ho yɛ fɛ?,fɛ?,0
+9008,The man dey behave like gyimifunu,The,0
+9008,The man dey behave like gyimifunu,man,0
+9008,The man dey behave like gyimifunu,dey,0
+9008,The man dey behave like gyimifunu,behave,0
+9008,The man dey behave like gyimifunu,like,0
+9008,The man dey behave like gyimifunu,gyimifunu,1
+9009,Why you dey talk like gyimifunu,Why,0
+9009,Why you dey talk like gyimifunu,you,0
+9009,Why you dey talk like gyimifunu,dey,0
+9009,Why you dey talk like gyimifunu,talk,0
+9009,Why you dey talk like gyimifunu,like,0
+9009,Why you dey talk like gyimifunu,gyimifunu,1
+9010,Ɔyɛ aboafunu kɛse,Ɔyɛ,0
+9010,Ɔyɛ aboafunu kɛse,aboafunu,1
+9010,Ɔyɛ aboafunu kɛse,kɛse,0
+9011,Muntie aboafunu no,Muntie,0
+9011,Muntie aboafunu no,aboafunu,1
+9011,Muntie aboafunu no,no,0
+9012,Aboafunu bi tua me ka,Aboafunu,0
+9012,Aboafunu bi tua me ka,bi,0
+9012,Aboafunu bi tua me ka,tua,0
+9012,Aboafunu bi tua me ka,me,0
+9012,Aboafunu bi tua me ka,ka,0
+9013,That aboafunu guy no try,That,0
+9013,That aboafunu guy no try,aboafunu,1
+9013,That aboafunu guy no try,guy,0
+9013,That aboafunu guy no try,no,0
+9013,That aboafunu guy no try,try,0
+9014,I no like that aboafunu behavior,I,0
+9014,I no like that aboafunu behavior,no,0
+9014,I no like that aboafunu behavior,like,0
+9014,I no like that aboafunu behavior,that,0
+9014,I no like that aboafunu behavior,aboafunu,1
+9014,I no like that aboafunu behavior,behavior,0
+9015,Ɔka kwasiasɛm daa,Ɔka,0
+9015,Ɔka kwasiasɛm daa,kwasiasɛm,1
+9015,Ɔka kwasiasɛm daa,daa,0
+9016,Me ntie kwasiasɛm,Me,0
+9016,Me ntie kwasiasɛm,ntie,0
+9016,Me ntie kwasiasɛm,kwasiasɛm,1
+9017,Ne nsa ka kwasiasɛm,Ne,0
+9017,Ne nsa ka kwasiasɛm,nsa,0
+9017,Ne nsa ka kwasiasɛm,ka,0
+9017,Ne nsa ka kwasiasɛm,kwasiasɛm,1
+9018,He always dey talk kwasiasɛm,He,0
+9018,He always dey talk kwasiasɛm,always,0
+9018,He always dey talk kwasiasɛm,dey,0
+9018,He always dey talk kwasiasɛm,talk,0
+9018,He always dey talk kwasiasɛm,kwasiasɛm,1
+9019,Don't bring that kwasiasɛm here,Don't,0
+9019,Don't bring that kwasiasɛm here,bring,0
+9019,Don't bring that kwasiasɛm here,that,0
+9019,Don't bring that kwasiasɛm here,kwasiasɛm,1
+9019,Don't bring that kwasiasɛm here,here,0
+9020,Mo yɛ gyimifoɔ,Mo,0
+9020,Mo yɛ gyimifoɔ,yɛ,0
+9020,Mo yɛ gyimifoɔ,gyimifoɔ,1
+9021,Gyimifoɔ no te ha,Gyimifoɔ,0
+9021,Gyimifoɔ no te ha,no,0
+9021,Gyimifoɔ no te ha,te,0
+9021,Gyimifoɔ no te ha,ha,0
+9022,Gyimifoɔ bi bisa me nsɛm,Gyimifoɔ,0
+9022,Gyimifoɔ bi bisa me nsɛm,bi,0
+9022,Gyimifoɔ bi bisa me nsɛm,bisa,0
+9022,Gyimifoɔ bi bisa me nsɛm,me,0
+9022,Gyimifoɔ bi bisa me nsɛm,nsɛm,0
+9023,He move like gyimifoɔ,He,0
+9023,He move like gyimifoɔ,move,0
+9023,He move like gyimifoɔ,like,0
+9023,He move like gyimifoɔ,gyimifoɔ,1
+9024,This gyimifoɔ dey worry me,This,0
+9024,This gyimifoɔ dey worry me,gyimifoɔ,1
+9024,This gyimifoɔ dey worry me,dey,0
+9024,This gyimifoɔ dey worry me,worry,0
+9024,This gyimifoɔ dey worry me,me,0
+9025,Ɔka aboasɛm dodo,Ɔka,0
+9025,Ɔka aboasɛm dodo,aboasɛm,1
+9025,Ɔka aboasɛm dodo,dodo,0
+9026,Me werɛ afi aboasɛm no,Me,0
+9026,Me werɛ afi aboasɛm no,werɛ,0
+9026,Me werɛ afi aboasɛm no,afi,0
+9026,Me werɛ afi aboasɛm no,aboasɛm,1
+9026,Me werɛ afi aboasɛm no,no,0
+9027,Wɔka aboasɛm ama no,Wɔka,0
+9027,Wɔka aboasɛm ama no,aboasɛm,1
+9027,Wɔka aboasɛm ama no,ama,0
+9027,Wɔka aboasɛm ama no,no,0
+9028,You dey talk pure aboasɛm,You,0
+9028,You dey talk pure aboasɛm,dey,0
+9028,You dey talk pure aboasɛm,talk,0
+9028,You dey talk pure aboasɛm,pure,0
+9028,You dey talk pure aboasɛm,aboasɛm,1
+9029,Stop that stupid aboasɛm,Stop,0
+9029,Stop that stupid aboasɛm,that,0
+9029,Stop that stupid aboasɛm,stupid,0
+9029,Stop that stupid aboasɛm,aboasɛm,1
+9030,Ɔyɛ kwasiafunu paa,Ɔyɛ,0
+9030,Ɔyɛ kwasiafunu paa,kwasiafunu,1
+9030,Ɔyɛ kwasiafunu paa,paa,0
+9031,Wobɛfrɛ me kwasiafunu?,Wobɛfrɛ,0
+9031,Wobɛfrɛ me kwasiafunu?,me,0
+9031,Wobɛfrɛ me kwasiafunu?,kwasiafunu?,1
+9032,Kwasiafunu no te fie,Kwasiafunu,0
+9032,Kwasiafunu no te fie,no,0
+9032,Kwasiafunu no te fie,te,0
+9032,Kwasiafunu no te fie,fie,0
+9033,He's a real kwasiafunu,He's,0
+9033,He's a real kwasiafunu,a,0
+9033,He's a real kwasiafunu,real,0
+9033,He's a real kwasiafunu,kwasiafunu,1
+9034,Kwasiafunu like that dey bore me,Kwasiafunu,0
+9034,Kwasiafunu like that dey bore me,like,0
+9034,Kwasiafunu like that dey bore me,that,0
+9034,Kwasiafunu like that dey bore me,dey,0
+9034,Kwasiafunu like that dey bore me,bore,0
+9034,Kwasiafunu like that dey bore me,me,0
+9035,Ɔyɛ trumukwasia,Ɔyɛ,0
+9035,Ɔyɛ trumukwasia,trumukwasia,1
+9036,Trumukwasia no kɔɔ sukuu,Trumukwasia,0
+9036,Trumukwasia no kɔɔ sukuu,no,0
+9036,Trumukwasia no kɔɔ sukuu,kɔɔ,0
+9036,Trumukwasia no kɔɔ sukuu,sukuu,0
+9037,Mepɛ trumukwasia biara,Mepɛ,0
+9037,Mepɛ trumukwasia biara,trumukwasia,1
+9037,Mepɛ trumukwasia biara,biara,0
+9038,The trumukwasia just left,The,0
+9038,The trumukwasia just left,trumukwasia,1
+9038,The trumukwasia just left,just,0
+9038,The trumukwasia just left,left,0
+9039,I go beat that trumukwasia,I,0
+9039,I go beat that trumukwasia,go,0
+9039,I go beat that trumukwasia,beat,0
+9039,I go beat that trumukwasia,that,0
+9039,I go beat that trumukwasia,trumukwasia,1
+9040,Ɔwɔ twɛtan,Ɔwɔ,0
+9040,Ɔwɔ twɛtan,twɛtan,1
+9041,Wo ho yɛ twɛtan,Wo,0
+9041,Wo ho yɛ twɛtan,ho,0
+9041,Wo ho yɛ twɛtan,yɛ,0
+9041,Wo ho yɛ twɛtan,twɛtan,1
+9042,Twɛtan no yɛ hu,Twɛtan,0
+9042,Twɛtan no yɛ hu,no,0
+9042,Twɛtan no yɛ hu,yɛ,0
+9042,Twɛtan no yɛ hu,hu,0
+9043,Don't act like twɛtan,Don't,0
+9043,Don't act like twɛtan,act,0
+9043,Don't act like twɛtan,like,0
+9043,Don't act like twɛtan,twɛtan,1
+9044,That girl's mouth be twɛtan,That,0
+9044,That girl's mouth be twɛtan,girl's,0
+9044,That girl's mouth be twɛtan,mouth,0
+9044,That girl's mouth be twɛtan,be,0
+9044,That girl's mouth be twɛtan,twɛtan,1
+12000,gyimiii bi tua me ka,gyimiii,1
+12000,gyimiii bi tua me ka,bi,0
+12000,gyimiii bi tua me ka,tua,0
+12000,gyimiii bi tua me ka,me,0
+12000,gyimiii bi tua me ka,ka,0
+12001,Wɔfrɛ no gyimiii wɔ fie,Wɔfrɛ,0
+12001,Wɔfrɛ no gyimiii wɔ fie,no,0
+12001,Wɔfrɛ no gyimiii wɔ fie,gyimiii,1
+12001,Wɔfrɛ no gyimiii wɔ fie,wɔ,0
+12001,Wɔfrɛ no gyimiii wɔ fie,fie,0
+12002,gyimiii bi tua me ka,gyimiii,1
+12002,gyimiii bi tua me ka,bi,0
+12002,gyimiii bi tua me ka,tua,0
+12002,gyimiii bi tua me ka,me,0
+12002,gyimiii bi tua me ka,ka,0
+12003,That guy be gyimiii,That,0
+12003,That guy be gyimiii,guy,0
+12003,That guy be gyimiii,be,0
+12003,That guy be gyimiii,gyimiii,1
+12004,This gyimiii dey worry me,This,0
+12004,This gyimiii dey worry me,gyimiii,1
+12004,This gyimiii dey worry me,dey,0
+12004,This gyimiii dey worry me,worry,0
+12004,This gyimiii dey worry me,me,0
+12005,Ɔyɛ gyimie paa,Ɔyɛ,0
+12005,Ɔyɛ gyimie paa,gyimie,1
+12005,Ɔyɛ gyimie paa,paa,0
+12006,Ɔyɛ gyimie paa,Ɔyɛ,0
+12006,Ɔyɛ gyimie paa,gyimie,1
+12006,Ɔyɛ gyimie paa,paa,0
+12007,gyimie bi tua me ka,gyimie,1
+12007,gyimie bi tua me ka,bi,0
+12007,gyimie bi tua me ka,tua,0
+12007,gyimie bi tua me ka,me,0
+12007,gyimie bi tua me ka,ka,0
+12008,Why you dey act like gyimie,Why,0
+12008,Why you dey act like gyimie,you,0
+12008,Why you dey act like gyimie,dey,0
+12008,Why you dey act like gyimie,act,0
+12008,Why you dey act like gyimie,like,0
+12008,Why you dey act like gyimie,gyimie,1
+12009,The girl be real gyimie,The,0
+12009,The girl be real gyimie,girl,0
+12009,The girl be real gyimie,be,0
+12009,The girl be real gyimie,real,0
+12009,The girl be real gyimie,gyimie,1
+12010,Wobɛfrɛ no gyimini,Wobɛfrɛ,0
+12010,Wobɛfrɛ no gyimini,no,0
+12010,Wobɛfrɛ no gyimini,gyimini,1
+12011,Wɔfrɛ no gyimini wɔ fie,Wɔfrɛ,0
+12011,Wɔfrɛ no gyimini wɔ fie,no,0
+12011,Wɔfrɛ no gyimini wɔ fie,gyimini,1
+12011,Wɔfrɛ no gyimini wɔ fie,wɔ,0
+12011,Wɔfrɛ no gyimini wɔ fie,fie,0
+12012,Wɔfrɛ no gyimini wɔ fie,Wɔfrɛ,0
+12012,Wɔfrɛ no gyimini wɔ fie,no,0
+12012,Wɔfrɛ no gyimini wɔ fie,gyimini,1
+12012,Wɔfrɛ no gyimini wɔ fie,wɔ,0
+12012,Wɔfrɛ no gyimini wɔ fie,fie,0
+12013,Why you dey act like gyimini,Why,0
+12013,Why you dey act like gyimini,you,0
+12013,Why you dey act like gyimini,dey,0
+12013,Why you dey act like gyimini,act,0
+12013,Why you dey act like gyimini,like,0
+12013,Why you dey act like gyimini,gyimini,1
+12014,Why you dey act like gyimini,Why,0
+12014,Why you dey act like gyimini,you,0
+12014,Why you dey act like gyimini,dey,0
+12014,Why you dey act like gyimini,act,0
+12014,Why you dey act like gyimini,like,0
+12014,Why you dey act like gyimini,gyimini,1
+12015,gyimifuor bi tua me ka,gyimifuor,1
+12015,gyimifuor bi tua me ka,bi,0
+12015,gyimifuor bi tua me ka,tua,0
+12015,gyimifuor bi tua me ka,me,0
+12015,gyimifuor bi tua me ka,ka,0
+12016,Wobɛfrɛ no gyimifuor,Wobɛfrɛ,0
+12016,Wobɛfrɛ no gyimifuor,no,0
+12016,Wobɛfrɛ no gyimifuor,gyimifuor,1
+12017,Wobɛfrɛ no gyimifuor,Wobɛfrɛ,0
+12017,Wobɛfrɛ no gyimifuor,no,0
+12017,Wobɛfrɛ no gyimifuor,gyimifuor,1
+12018,The girl be real gyimifuor,The,0
+12018,The girl be real gyimifuor,girl,0
+12018,The girl be real gyimifuor,be,0
+12018,The girl be real gyimifuor,real,0
+12018,The girl be real gyimifuor,gyimifuor,1
+12019,This gyimifuor dey worry me,This,0
+12019,This gyimifuor dey worry me,gyimifuor,1
+12019,This gyimifuor dey worry me,dey,0
+12019,This gyimifuor dey worry me,worry,0
+12019,This gyimifuor dey worry me,me,0
+12020,gyimifuo no hyɛ abɔnten,gyimifuo,1
+12020,gyimifuo no hyɛ abɔnten,no,0
+12020,gyimifuo no hyɛ abɔnten,hyɛ,0
+12020,gyimifuo no hyɛ abɔnten,abɔnten,0
+12021,gyimifuo bi tua me ka,gyimifuo,1
+12021,gyimifuo bi tua me ka,bi,0
+12021,gyimifuo bi tua me ka,tua,0
+12021,gyimifuo bi tua me ka,me,0
+12021,gyimifuo bi tua me ka,ka,0
+12022,Wobɛfrɛ no gyimifuo,Wobɛfrɛ,0
+12022,Wobɛfrɛ no gyimifuo,no,0
+12022,Wobɛfrɛ no gyimifuo,gyimifuo,1
+12023,He move like gyimifuo,He,0
+12023,He move like gyimifuo,move,0
+12023,He move like gyimifuo,like,0
+12023,He move like gyimifuo,gyimifuo,1
+12024,He move like gyimifuo,He,0
+12024,He move like gyimifuo,move,0
+12024,He move like gyimifuo,like,0
+12024,He move like gyimifuo,gyimifuo,1
+12025,kwasiatan no hyɛ abɔnten,kwasiatan,1
+12025,kwasiatan no hyɛ abɔnten,no,0
+12025,kwasiatan no hyɛ abɔnten,hyɛ,0
+12025,kwasiatan no hyɛ abɔnten,abɔnten,0
+12026,Wobɛfrɛ no kwasiatan,Wobɛfrɛ,0
+12026,Wobɛfrɛ no kwasiatan,no,0
+12026,Wobɛfrɛ no kwasiatan,kwasiatan,1
+12027,kwasiatan no hyɛ abɔnten,kwasiatan,1
+12027,kwasiatan no hyɛ abɔnten,no,0
+12027,kwasiatan no hyɛ abɔnten,hyɛ,0
+12027,kwasiatan no hyɛ abɔnten,abɔnten,0
+12028,He move like kwasiatan,He,0
+12028,He move like kwasiatan,move,0
+12028,He move like kwasiatan,like,0
+12028,He move like kwasiatan,kwasiatan,1
+12029,That guy be kwasiatan,That,0
+12029,That guy be kwasiatan,guy,0
+12029,That guy be kwasiatan,be,0
+12029,That guy be kwasiatan,kwasiatan,1
+12030,Wɔfrɛ no kwasiafuor wɔ fie,Wɔfrɛ,0
+12030,Wɔfrɛ no kwasiafuor wɔ fie,no,0
+12030,Wɔfrɛ no kwasiafuor wɔ fie,kwasiafuor,1
+12030,Wɔfrɛ no kwasiafuor wɔ fie,wɔ,0
+12030,Wɔfrɛ no kwasiafuor wɔ fie,fie,0
+12031,kwasiafuor no hyɛ abɔnten,kwasiafuor,1
+12031,kwasiafuor no hyɛ abɔnten,no,0
+12031,kwasiafuor no hyɛ abɔnten,hyɛ,0
+12031,kwasiafuor no hyɛ abɔnten,abɔnten,0
+12032,Wobɛfrɛ no kwasiafuor,Wobɛfrɛ,0
+12032,Wobɛfrɛ no kwasiafuor,no,0
+12032,Wobɛfrɛ no kwasiafuor,kwasiafuor,1
+12033,That guy be kwasiafuor,That,0
+12033,That guy be kwasiafuor,guy,0
+12033,That guy be kwasiafuor,be,0
+12033,That guy be kwasiafuor,kwasiafuor,1
+12034,Why you dey act like kwasiafuor,Why,0
+12034,Why you dey act like kwasiafuor,you,0
+12034,Why you dey act like kwasiafuor,dey,0
+12034,Why you dey act like kwasiafuor,act,0
+12034,Why you dey act like kwasiafuor,like,0
+12034,Why you dey act like kwasiafuor,kwasiafuor,1
+12035,kwasias3m no hyɛ abɔnten,kwasias3m,1
+12035,kwasias3m no hyɛ abɔnten,no,0
+12035,kwasias3m no hyɛ abɔnten,hyɛ,0
+12035,kwasias3m no hyɛ abɔnten,abɔnten,0
+12036,kwasias3m bi tua me ka,kwasias3m,1
+12036,kwasias3m bi tua me ka,bi,0
+12036,kwasias3m bi tua me ka,tua,0
+12036,kwasias3m bi tua me ka,me,0
+12036,kwasias3m bi tua me ka,ka,0
+12037,kwasias3m no hyɛ abɔnten,kwasias3m,1
+12037,kwasias3m no hyɛ abɔnten,no,0
+12037,kwasias3m no hyɛ abɔnten,hyɛ,0
+12037,kwasias3m no hyɛ abɔnten,abɔnten,0
+12038,The girl be real kwasias3m,The,0
+12038,The girl be real kwasias3m,girl,0
+12038,The girl be real kwasias3m,be,0
+12038,The girl be real kwasias3m,real,0
+12038,The girl be real kwasias3m,kwasias3m,1
+12039,That guy be kwasias3m,That,0
+12039,That guy be kwasias3m,guy,0
+12039,That guy be kwasias3m,be,0
+12039,That guy be kwasias3m,kwasias3m,1
+12040,Wɔfrɛ no kwasiafunu wɔ fie,Wɔfrɛ,0
+12040,Wɔfrɛ no kwasiafunu wɔ fie,no,0
+12040,Wɔfrɛ no kwasiafunu wɔ fie,kwasiafunu,1
+12040,Wɔfrɛ no kwasiafunu wɔ fie,wɔ,0
+12040,Wɔfrɛ no kwasiafunu wɔ fie,fie,0
+12041,Wobɛfrɛ no kwasiafunu,Wobɛfrɛ,0
+12041,Wobɛfrɛ no kwasiafunu,no,0
+12041,Wobɛfrɛ no kwasiafunu,kwasiafunu,1
+12042,Ɔyɛ kwasiafunu paa,Ɔyɛ,0
+12042,Ɔyɛ kwasiafunu paa,kwasiafunu,1
+12042,Ɔyɛ kwasiafunu paa,paa,0
+12043,This kwasiafunu dey worry me,This,0
+12043,This kwasiafunu dey worry me,kwasiafunu,1
+12043,This kwasiafunu dey worry me,dey,0
+12043,This kwasiafunu dey worry me,worry,0
+12043,This kwasiafunu dey worry me,me,0
+12044,This kwasiafunu dey worry me,This,0
+12044,This kwasiafunu dey worry me,kwasiafunu,1
+12044,This kwasiafunu dey worry me,dey,0
+12044,This kwasiafunu dey worry me,worry,0
+12044,This kwasiafunu dey worry me,me,0
+12045,kwasiasɛm bi tua me ka,kwasiasɛm,1
+12045,kwasiasɛm bi tua me ka,bi,0
+12045,kwasiasɛm bi tua me ka,tua,0
+12045,kwasiasɛm bi tua me ka,me,0
+12045,kwasiasɛm bi tua me ka,ka,0
+12046,Ɔyɛ kwasiasɛm paa,Ɔyɛ,0
+12046,Ɔyɛ kwasiasɛm paa,kwasiasɛm,1
+12046,Ɔyɛ kwasiasɛm paa,paa,0
+12047,Wobɛfrɛ no kwasiasɛm,Wobɛfrɛ,0
+12047,Wobɛfrɛ no kwasiasɛm,no,0
+12047,Wobɛfrɛ no kwasiasɛm,kwasiasɛm,1
+12048,Why you dey act like kwasiasɛm,Why,0
+12048,Why you dey act like kwasiasɛm,you,0
+12048,Why you dey act like kwasiasɛm,dey,0
+12048,Why you dey act like kwasiasɛm,act,0
+12048,Why you dey act like kwasiasɛm,like,0
+12048,Why you dey act like kwasiasɛm,kwasiasɛm,1
+12049,Why you dey act like kwasiasɛm,Why,0
+12049,Why you dey act like kwasiasɛm,you,0
+12049,Why you dey act like kwasiasɛm,dey,0
+12049,Why you dey act like kwasiasɛm,act,0
+12049,Why you dey act like kwasiasɛm,like,0
+12049,Why you dey act like kwasiasɛm,kwasiasɛm,1
+12050,aboafunu no hyɛ abɔnten,aboafunu,1
+12050,aboafunu no hyɛ abɔnten,no,0
+12050,aboafunu no hyɛ abɔnten,hyɛ,0
+12050,aboafunu no hyɛ abɔnten,abɔnten,0
+12051,aboafunu no hyɛ abɔnten,aboafunu,1
+12051,aboafunu no hyɛ abɔnten,no,0
+12051,aboafunu no hyɛ abɔnten,hyɛ,0
+12051,aboafunu no hyɛ abɔnten,abɔnten,0
+12052,Ɔyɛ aboafunu paa,Ɔyɛ,0
+12052,Ɔyɛ aboafunu paa,aboafunu,1
+12052,Ɔyɛ aboafunu paa,paa,0
+12053,That guy be aboafunu,That,0
+12053,That guy be aboafunu,guy,0
+12053,That guy be aboafunu,be,0
+12053,That guy be aboafunu,aboafunu,1
+12054,The girl be real aboafunu,The,0
+12054,The girl be real aboafunu,girl,0
+12054,The girl be real aboafunu,be,0
+12054,The girl be real aboafunu,real,0
+12054,The girl be real aboafunu,aboafunu,1
+12055,aboasɛm no hyɛ abɔnten,aboasɛm,1
+12055,aboasɛm no hyɛ abɔnten,no,0
+12055,aboasɛm no hyɛ abɔnten,hyɛ,0
+12055,aboasɛm no hyɛ abɔnten,abɔnten,0
+12056,aboasɛm no hyɛ abɔnten,aboasɛm,1
+12056,aboasɛm no hyɛ abɔnten,no,0
+12056,aboasɛm no hyɛ abɔnten,hyɛ,0
+12056,aboasɛm no hyɛ abɔnten,abɔnten,0
+12057,aboasɛm bi tua me ka,aboasɛm,1
+12057,aboasɛm bi tua me ka,bi,0
+12057,aboasɛm bi tua me ka,tua,0
+12057,aboasɛm bi tua me ka,me,0
+12057,aboasɛm bi tua me ka,ka,0
+12058,Why you dey act like aboasɛm,Why,0
+12058,Why you dey act like aboasɛm,you,0
+12058,Why you dey act like aboasɛm,dey,0
+12058,Why you dey act like aboasɛm,act,0
+12058,Why you dey act like aboasɛm,like,0
+12058,Why you dey act like aboasɛm,aboasɛm,1
+12059,He move like aboasɛm,He,0
+12059,He move like aboasɛm,move,0
+12059,He move like aboasɛm,like,0
+12059,He move like aboasɛm,aboasɛm,1
+12060,Ɔyɛ aboakwasia paa,Ɔyɛ,0
+12060,Ɔyɛ aboakwasia paa,aboakwasia,1
+12060,Ɔyɛ aboakwasia paa,paa,0
+12061,Wɔfrɛ no aboakwasia wɔ fie,Wɔfrɛ,0
+12061,Wɔfrɛ no aboakwasia wɔ fie,no,0
+12061,Wɔfrɛ no aboakwasia wɔ fie,aboakwasia,1
+12061,Wɔfrɛ no aboakwasia wɔ fie,wɔ,0
+12061,Wɔfrɛ no aboakwasia wɔ fie,fie,0
+12062,Ɔyɛ aboakwasia paa,Ɔyɛ,0
+12062,Ɔyɛ aboakwasia paa,aboakwasia,1
+12062,Ɔyɛ aboakwasia paa,paa,0
+12063,He move like aboakwasia,He,0
+12063,He move like aboakwasia,move,0
+12063,He move like aboakwasia,like,0
+12063,He move like aboakwasia,aboakwasia,1
+12064,The girl be real aboakwasia,The,0
+12064,The girl be real aboakwasia,girl,0
+12064,The girl be real aboakwasia,be,0
+12064,The girl be real aboakwasia,real,0
+12064,The girl be real aboakwasia,aboakwasia,1
+12065,Ɔyɛ aboafuor paa,Ɔyɛ,0
+12065,Ɔyɛ aboafuor paa,aboafuor,1
+12065,Ɔyɛ aboafuor paa,paa,0
+12066,aboafuor bi tua me ka,aboafuor,1
+12066,aboafuor bi tua me ka,bi,0
+12066,aboafuor bi tua me ka,tua,0
+12066,aboafuor bi tua me ka,me,0
+12066,aboafuor bi tua me ka,ka,0
+12067,Wobɛfrɛ no aboafuor,Wobɛfrɛ,0
+12067,Wobɛfrɛ no aboafuor,no,0
+12067,Wobɛfrɛ no aboafuor,aboafuor,1
+12068,He move like aboafuor,He,0
+12068,He move like aboafuor,move,0
+12068,He move like aboafuor,like,0
+12068,He move like aboafuor,aboafuor,1
+12069,The girl be real aboafuor,The,0
+12069,The girl be real aboafuor,girl,0
+12069,The girl be real aboafuor,be,0
+12069,The girl be real aboafuor,real,0
+12069,The girl be real aboafuor,aboafuor,1
+12070,aboatan bi tua me ka,aboatan,1
+12070,aboatan bi tua me ka,bi,0
+12070,aboatan bi tua me ka,tua,0
+12070,aboatan bi tua me ka,me,0
+12070,aboatan bi tua me ka,ka,0
+12071,Wobɛfrɛ no aboatan,Wobɛfrɛ,0
+12071,Wobɛfrɛ no aboatan,no,0
+12071,Wobɛfrɛ no aboatan,aboatan,1
+12072,aboatan no hyɛ abɔnten,aboatan,1
+12072,aboatan no hyɛ abɔnten,no,0
+12072,aboatan no hyɛ abɔnten,hyɛ,0
+12072,aboatan no hyɛ abɔnten,abɔnten,0
+12073,The girl be real aboatan,The,0
+12073,The girl be real aboatan,girl,0
+12073,The girl be real aboatan,be,0
+12073,The girl be real aboatan,real,0
+12073,The girl be real aboatan,aboatan,1
+12074,That guy be aboatan,That,0
+12074,That guy be aboatan,guy,0
+12074,That guy be aboatan,be,0
+12074,That guy be aboatan,aboatan,1
+12075,twɛtan no hyɛ abɔnten,twɛtan,1
+12075,twɛtan no hyɛ abɔnten,no,0
+12075,twɛtan no hyɛ abɔnten,hyɛ,0
+12075,twɛtan no hyɛ abɔnten,abɔnten,0
+12076,twɛtan no hyɛ abɔnten,twɛtan,1
+12076,twɛtan no hyɛ abɔnten,no,0
+12076,twɛtan no hyɛ abɔnten,hyɛ,0
+12076,twɛtan no hyɛ abɔnten,abɔnten,0
+12077,Wobɛfrɛ no twɛtan,Wobɛfrɛ,0
+12077,Wobɛfrɛ no twɛtan,no,0
+12077,Wobɛfrɛ no twɛtan,twɛtan,1
+12078,The girl be real twɛtan,The,0
+12078,The girl be real twɛtan,girl,0
+12078,The girl be real twɛtan,be,0
+12078,The girl be real twɛtan,real,0
+12078,The girl be real twɛtan,twɛtan,1
+12079,This twɛtan dey worry me,This,0
+12079,This twɛtan dey worry me,twɛtan,1
+12079,This twɛtan dey worry me,dey,0
+12079,This twɛtan dey worry me,worry,0
+12079,This twɛtan dey worry me,me,0
+12080,Wɔfrɛ no twɛɛɛ wɔ fie,Wɔfrɛ,0
+12080,Wɔfrɛ no twɛɛɛ wɔ fie,no,0
+12080,Wɔfrɛ no twɛɛɛ wɔ fie,twɛɛɛ,1
+12080,Wɔfrɛ no twɛɛɛ wɔ fie,wɔ,0
+12080,Wɔfrɛ no twɛɛɛ wɔ fie,fie,0
+12081,Wɔfrɛ no twɛɛɛ wɔ fie,Wɔfrɛ,0
+12081,Wɔfrɛ no twɛɛɛ wɔ fie,no,0
+12081,Wɔfrɛ no twɛɛɛ wɔ fie,twɛɛɛ,1
+12081,Wɔfrɛ no twɛɛɛ wɔ fie,wɔ,0
+12081,Wɔfrɛ no twɛɛɛ wɔ fie,fie,0
+12082,Wobɛfrɛ no twɛɛɛ,Wobɛfrɛ,0
+12082,Wobɛfrɛ no twɛɛɛ,no,0
+12082,Wobɛfrɛ no twɛɛɛ,twɛɛɛ,1
+12083,This twɛɛɛ dey worry me,This,0
+12083,This twɛɛɛ dey worry me,twɛɛɛ,1
+12083,This twɛɛɛ dey worry me,dey,0
+12083,This twɛɛɛ dey worry me,worry,0
+12083,This twɛɛɛ dey worry me,me,0
+12084,Why you dey act like twɛɛɛ,Why,0
+12084,Why you dey act like twɛɛɛ,you,0
+12084,Why you dey act like twɛɛɛ,dey,0
+12084,Why you dey act like twɛɛɛ,act,0
+12084,Why you dey act like twɛɛɛ,like,0
+12084,Why you dey act like twɛɛɛ,twɛɛɛ,1
+12085,Wɔfrɛ no twɛm wɔ fie,Wɔfrɛ,0
+12085,Wɔfrɛ no twɛm wɔ fie,no,0
+12085,Wɔfrɛ no twɛm wɔ fie,twɛm,1
+12085,Wɔfrɛ no twɛm wɔ fie,wɔ,0
+12085,Wɔfrɛ no twɛm wɔ fie,fie,0
+12086,Wobɛfrɛ no twɛm,Wobɛfrɛ,0
+12086,Wobɛfrɛ no twɛm,no,0
+12086,Wobɛfrɛ no twɛm,twɛm,1
+12087,Ɔyɛ twɛm paa,Ɔyɛ,0
+12087,Ɔyɛ twɛm paa,twɛm,1
+12087,Ɔyɛ twɛm paa,paa,0
+12088,This twɛm dey worry me,This,0
+12088,This twɛm dey worry me,twɛm,1
+12088,This twɛm dey worry me,dey,0
+12088,This twɛm dey worry me,worry,0
+12088,This twɛm dey worry me,me,0
+12089,The girl be real twɛm,The,0
+12089,The girl be real twɛm,girl,0
+12089,The girl be real twɛm,be,0
+12089,The girl be real twɛm,real,0
+12089,The girl be real twɛm,twɛm,1
+12090,twɛm bi tua me ka,twɛm,1
+12090,twɛm bi tua me ka,bi,0
+12090,twɛm bi tua me ka,tua,0
+12090,twɛm bi tua me ka,me,0
+12090,twɛm bi tua me ka,ka,0
+12091,Ɔyɛ twɛm paa,Ɔyɛ,0
+12091,Ɔyɛ twɛm paa,twɛm,1
+12091,Ɔyɛ twɛm paa,paa,0
+12092,Ɔyɛ twɛm paa,Ɔyɛ,0
+12092,Ɔyɛ twɛm paa,twɛm,1
+12092,Ɔyɛ twɛm paa,paa,0
+12093,This twɛm dey worry me,This,0
+12093,This twɛm dey worry me,twɛm,1
+12093,This twɛm dey worry me,dey,0
+12093,This twɛm dey worry me,worry,0
+12093,This twɛm dey worry me,me,0
+12094,This twɛm dey worry me,This,0
+12094,This twɛm dey worry me,twɛm,1
+12094,This twɛm dey worry me,dey,0
+12094,This twɛm dey worry me,worry,0
+12094,This twɛm dey worry me,me,0
+12095,Wobɛfrɛ no trumukwasia,Wobɛfrɛ,0
+12095,Wobɛfrɛ no trumukwasia,no,0
+12095,Wobɛfrɛ no trumukwasia,trumukwasia,1
+12096,trumukwasia no hyɛ abɔnten,trumukwasia,1
+12096,trumukwasia no hyɛ abɔnten,no,0
+12096,trumukwasia no hyɛ abɔnten,hyɛ,0
+12096,trumukwasia no hyɛ abɔnten,abɔnten,0
+12097,trumukwasia bi tua me ka,trumukwasia,1
+12097,trumukwasia bi tua me ka,bi,0
+12097,trumukwasia bi tua me ka,tua,0
+12097,trumukwasia bi tua me ka,me,0
+12097,trumukwasia bi tua me ka,ka,0
+12098,This trumukwasia dey worry me,This,0
+12098,This trumukwasia dey worry me,trumukwasia,1
+12098,This trumukwasia dey worry me,dey,0
+12098,This trumukwasia dey worry me,worry,0
+12098,This trumukwasia dey worry me,me,0
+12099,The girl be real trumukwasia,The,0
+12099,The girl be real trumukwasia,girl,0
+12099,The girl be real trumukwasia,be,0
+12099,The girl be real trumukwasia,real,0
+12099,The girl be real trumukwasia,trumukwasia,1
+12100,trumutan no hyɛ abɔnten,trumutan,1
+12100,trumutan no hyɛ abɔnten,no,0
+12100,trumutan no hyɛ abɔnten,hyɛ,0
+12100,trumutan no hyɛ abɔnten,abɔnten,0
+12101,Ɔyɛ trumutan paa,Ɔyɛ,0
+12101,Ɔyɛ trumutan paa,trumutan,1
+12101,Ɔyɛ trumutan paa,paa,0
+12102,trumutan bi tua me ka,trumutan,1
+12102,trumutan bi tua me ka,bi,0
+12102,trumutan bi tua me ka,tua,0
+12102,trumutan bi tua me ka,me,0
+12102,trumutan bi tua me ka,ka,0
+12103,Why you dey act like trumutan,Why,0
+12103,Why you dey act like trumutan,you,0
+12103,Why you dey act like trumutan,dey,0
+12103,Why you dey act like trumutan,act,0
+12103,Why you dey act like trumutan,like,0
+12103,Why you dey act like trumutan,trumutan,1
+12104,This trumutan dey worry me,This,0
+12104,This trumutan dey worry me,trumutan,1
+12104,This trumutan dey worry me,dey,0
+12104,This trumutan dey worry me,worry,0
+12104,This trumutan dey worry me,me,0
+66000,Mo nyinaa yɛ kwasiafoɔ,Mo,0
+66000,Mo nyinaa yɛ kwasiafoɔ,nyinaa,0
+66000,Mo nyinaa yɛ kwasiafoɔ,yɛ,0
+66000,Mo nyinaa yɛ kwasiafoɔ,kwasiafoɔ,1
+66001,Wɔfrɛ no kwasiafoɔ wɔ fie.,Wɔfrɛ,0
+66001,Wɔfrɛ no kwasiafoɔ wɔ fie.,no,0
+66001,Wɔfrɛ no kwasiafoɔ wɔ fie.,kwasiafoɔ,1
+66001,Wɔfrɛ no kwasiafoɔ wɔ fie.,wɔ,0
+66001,Wɔfrɛ no kwasiafoɔ wɔ fie.,fie.,0
+66002,Those kwasiafuor boys dey disturb.,Those,0
+66002,Those kwasiafuor boys dey disturb.,kwasiafuor,1
+66002,Those kwasiafuor boys dey disturb.,boys,0
+66002,Those kwasiafuor boys dey disturb.,dey,0
+66002,Those kwasiafuor boys dey disturb.,disturb.,0
+66003,You act like kwasiafoɔ every time.,You,0
+66003,You act like kwasiafoɔ every time.,act,0
+66003,You act like kwasiafoɔ every time.,like,0
+66003,You act like kwasiafoɔ every time.,kwasiafoɔ,1
+66003,You act like kwasiafoɔ every time.,every,0
+66003,You act like kwasiafoɔ every time.,time.,0
+66004,Gyimifuor na ɔka saa asɛm no.,Gyimifuor,1
+66004,Gyimifuor na ɔka saa asɛm no.,na,0
+66004,Gyimifuor na ɔka saa asɛm no.,ɔka,0
+66004,Gyimifuor na ɔka saa asɛm no.,saa,0
+66004,Gyimifuor na ɔka saa asɛm no.,asɛm,0
+66004,Gyimifuor na ɔka saa asɛm no.,no.,0
+66005,Mempɛ gymifoɔ wɔ me nkuran mu.,Mempɛ,0
+66005,Mempɛ gymifoɔ wɔ me nkuran mu.,gymifoɔ,1
+66005,Mempɛ gymifoɔ wɔ me nkuran mu.,wɔ,0
+66005,Mempɛ gymifoɔ wɔ me nkuran mu.,me,0
+66005,Mempɛ gymifoɔ wɔ me nkuran mu.,nkuran,0
+66005,Mempɛ gymifoɔ wɔ me nkuran mu.,mu.,0
+66006,He be real gyimifuor guy.,He,0
+66006,He be real gyimifuor guy.,be,0
+66006,He be real gyimifuor guy.,real,0
+66006,He be real gyimifuor guy.,gyimifuor,1
+66006,He be real gyimifuor guy.,guy.,0
+66007,Why you dey behave like gyimifuor,Why,0
+66007,Why you dey behave like gyimifuor,you,0
+66007,Why you dey behave like gyimifuor,dey,0
+66007,Why you dey behave like gyimifuor,behave,0
+66007,Why you dey behave like gyimifuor,like,0
+66007,Why you dey behave like gyimifuor,gyimifuor,1
+66008,Ɔyɛ aboafunu a ɔnsuro nipa.,Ɔyɛ,0
+66008,Ɔyɛ aboafunu a ɔnsuro nipa.,aboafunu,1
+66008,Ɔyɛ aboafunu a ɔnsuro nipa.,a,0
+66008,Ɔyɛ aboafunu a ɔnsuro nipa.,ɔnsuro,0
+66008,Ɔyɛ aboafunu a ɔnsuro nipa.,nipa.,0
+66009,Aboafunu no na ɔbɔ mmɔden paa.,Aboafunu,1
+66009,Aboafunu no na ɔbɔ mmɔden paa.,no,0
+66009,Aboafunu no na ɔbɔ mmɔden paa.,na,0
+66009,Aboafunu no na ɔbɔ mmɔden paa.,ɔbɔ,0
+66009,Aboafunu no na ɔbɔ mmɔden paa.,mmɔden,0
+66009,Aboafunu no na ɔbɔ mmɔden paa.,paa.,0
+66010,That aboafunu girl too stubborn.,That,0
+66010,That aboafunu girl too stubborn.,aboafunu,1
+66010,That aboafunu girl too stubborn.,girl,0
+66010,That aboafunu girl too stubborn.,too,0
+66010,That aboafunu girl too stubborn.,stubborn.,0
+66011,Don't talk like aboafunu to me.,Don't,0
+66011,Don't talk like aboafunu to me.,talk,0
+66011,Don't talk like aboafunu to me.,like,0
+66011,Don't talk like aboafunu to me.,aboafunu,1
+66011,Don't talk like aboafunu to me.,to,0
+66011,Don't talk like aboafunu to me.,me.,0
+66012,Tw3asidi bi ntumi nkyerɛ me kwan.,Tw3asidi,1
+66012,Tw3asidi bi ntumi nkyerɛ me kwan.,bi,0
+66012,Tw3asidi bi ntumi nkyerɛ me kwan.,ntumi,0
+66012,Tw3asidi bi ntumi nkyerɛ me kwan.,nkyerɛ,0
+66012,Tw3asidi bi ntumi nkyerɛ me kwan.,me,0
+66012,Tw3asidi bi ntumi nkyerɛ me kwan.,kwan.,0
+66013,Wɔkae sɛ ɔyɛ tw3asidi,Wɔkae,0
+66013,Wɔkae sɛ ɔyɛ tw3asidi,sɛ,0
+66013,Wɔkae sɛ ɔyɛ tw3asidi,ɔyɛ,0
+66013,Wɔkae sɛ ɔyɛ tw3asidi,tw3asidi,1
+66014,You dey behave like tw3asidi,You,0
+66014,You dey behave like tw3asidi,dey,0
+66014,You dey behave like tw3asidi,behave,0
+66014,You dey behave like tw3asidi,like,0
+66014,You dey behave like tw3asidi,tw3asidi,1
+66015,That boy be proper tw3asidi,That,0
+66015,That boy be proper tw3asidi,boy,0
+66015,That boy be proper tw3asidi,be,0
+66015,That boy be proper tw3asidi,proper,0
+66015,That boy be proper tw3asidi,tw3asidi,1
+66016,Trumubɔfo na ɔtena hɔ no.,Trumubɔfo,1
+66016,Trumubɔfo na ɔtena hɔ no.,na,0
+66016,Trumubɔfo na ɔtena hɔ no.,ɔtena,0
+66016,Trumubɔfo na ɔtena hɔ no.,hɔ,0
+66016,Trumubɔfo na ɔtena hɔ no.,no.,0
+66017,Mma trumubɔfo nkyerɛ wo da.,Mma,0
+66017,Mma trumubɔfo nkyerɛ wo da.,trumubɔfo,1
+66017,Mma trumubɔfo nkyerɛ wo da.,nkyerɛ,0
+66017,Mma trumubɔfo nkyerɛ wo da.,wo,0
+66017,Mma trumubɔfo nkyerɛ wo da.,da.,0
+66018,This trumubɔfo too noisy.,This,0
+66018,This trumubɔfo too noisy.,trumubɔfo,1
+66018,This trumubɔfo too noisy.,too,0
+66018,This trumubɔfo too noisy.,noisy.,0
+66019,They dey call am trumubɔfo for area.,They,0
+66019,They dey call am trumubɔfo for area.,dey,0
+66019,They dey call am trumubɔfo for area.,call,0
+66019,They dey call am trumubɔfo for area.,am,0
+66019,They dey call am trumubɔfo for area.,trumubɔfo,1
+66019,They dey call am trumubɔfo for area.,for,0
+66019,They dey call am trumubɔfo for area.,area.,0
+66020,Kramanfuor no dii nkɔmmɔ.,Kramanfuor,1
+66020,Kramanfuor no dii nkɔmmɔ.,no,0
+66020,Kramanfuor no dii nkɔmmɔ.,dii,0
+66020,Kramanfuor no dii nkɔmmɔ.,nkɔmmɔ.,0
+66021,Ɔbaa no yɛ kramanbafuor,Ɔbaa,0
+66021,Ɔbaa no yɛ kramanbafuor,no,0
+66021,Ɔbaa no yɛ kramanbafuor,yɛ,0
+66021,Ɔbaa no yɛ kramanbafuor,kramanbafuor,1
+66022,Your friend be some kramanfuor,Your,0
+66022,Your friend be some kramanfuor,friend,0
+66022,Your friend be some kramanfuor,be,0
+66022,Your friend be some kramanfuor,some,0
+66022,Your friend be some kramanfuor,kramanfuor,1
+66023,I no like kramanfuor behavior.,I,0
+66023,I no like kramanfuor behavior.,no,0
+66023,I no like kramanfuor behavior.,like,0
+66023,I no like kramanfuor behavior.,kramanfuor,1
+66023,I no like kramanfuor behavior.,behavior.,0
+66024,Wɔn yɛ mmoafuor a wosuro wɔn.,Wɔn,0
+66024,Wɔn yɛ mmoafuor a wosuro wɔn.,yɛ,0
+66024,Wɔn yɛ mmoafuor a wosuro wɔn.,mmoafuor,1
+66024,Wɔn yɛ mmoafuor a wosuro wɔn.,a,0
+66024,Wɔn yɛ mmoafuor a wosuro wɔn.,wosuro,0
+66024,Wɔn yɛ mmoafuor a wosuro wɔn.,wɔn.,0
+66025,Mmoafuor pɛ kasa dodo.,Mmoafuor,1
+66025,Mmoafuor pɛ kasa dodo.,pɛ,0
+66025,Mmoafuor pɛ kasa dodo.,kasa,0
+66025,Mmoafuor pɛ kasa dodo.,dodo.,0
+66026,All these mmoafuor dey shout.,All,0
+66026,All these mmoafuor dey shout.,these,0
+66026,All these mmoafuor dey shout.,mmoafuor,1
+66026,All these mmoafuor dey shout.,dey,0
+66026,All these mmoafuor dey shout.,shout.,0
+66027,Stop moving with mmoafuor like that.,Stop,0
+66027,Stop moving with mmoafuor like that.,moving,0
+66027,Stop moving with mmoafuor like that.,with,0
+66027,Stop moving with mmoafuor like that.,mmoafuor,1
+66027,Stop moving with mmoafuor like that.,like,0
+66027,Stop moving with mmoafuor like that.,that.,0
+66028,Tanfuor na ɔka me ho bɔne.,Tanfuor,1
+66028,Tanfuor na ɔka me ho bɔne.,na,0
+66028,Tanfuor na ɔka me ho bɔne.,ɔka,0
+66028,Tanfuor na ɔka me ho bɔne.,me,0
+66028,Tanfuor na ɔka me ho bɔne.,ho,0
+66028,Tanfuor na ɔka me ho bɔne.,bɔne.,0
+66029,"Ɔyɛ tanfuor nti, mepɛ no.",Ɔyɛ,0
+66029,"Ɔyɛ tanfuor nti, mepɛ no.",tanfuor,1
+66029,"Ɔyɛ tanfuor nti, mepɛ no.","nti,",0
+66029,"Ɔyɛ tanfuor nti, mepɛ no.",mepɛ,0
+66029,"Ɔyɛ tanfuor nti, mepɛ no.",no.,0
+66030,That tanfuor boy dey hate me.,That,0
+66030,That tanfuor boy dey hate me.,tanfuor,1
+66030,That tanfuor boy dey hate me.,boy,0
+66030,That tanfuor boy dey hate me.,dey,0
+66030,That tanfuor boy dey hate me.,hate,0
+66030,That tanfuor boy dey hate me.,me.,0
+66031,You dey talk like some tanfuor,You,0
+66031,You dey talk like some tanfuor,dey,0
+66031,You dey talk like some tanfuor,talk,0
+66031,You dey talk like some tanfuor,like,0
+66031,You dey talk like some tanfuor,some,0
+66031,You dey talk like some tanfuor,tanfuor,1
+66036,Ofuifunu no wɔ asɛm.,Ofuifunu,1
+66036,Ofuifunu no wɔ asɛm.,no,0
+66036,Ofuifunu no wɔ asɛm.,wɔ,0
+66036,Ofuifunu no wɔ asɛm.,asɛm.,0
+66037,Ɔyɛ ofuifunu a ɔyɛ dɛ.,Ɔyɛ,0
+66037,Ɔyɛ ofuifunu a ɔyɛ dɛ.,ofuifunu,1
+66037,Ɔyɛ ofuifunu a ɔyɛ dɛ.,a,0
+66037,Ɔyɛ ofuifunu a ɔyɛ dɛ.,ɔyɛ,0
+66037,Ɔyɛ ofuifunu a ɔyɛ dɛ.,dɛ.,0
+66038,That guy be proper ofuifunu,That,0
+66038,That guy be proper ofuifunu,guy,0
+66038,That guy be proper ofuifunu,be,0
+66038,That guy be proper ofuifunu,proper,0
+66038,That guy be proper ofuifunu,ofuifunu,1
+66039,You talk like ofuifunu always.,You,0
+66039,You talk like ofuifunu always.,talk,0
+66039,You talk like ofuifunu always.,like,0
+66039,You talk like ofuifunu always.,ofuifunu,1
+66039,You talk like ofuifunu always.,always.,0
+66040,Dwamanfuor bi bɛba ha.,Dwamanfuor,1
+66040,Dwamanfuor bi bɛba ha.,bi,0
+66040,Dwamanfuor bi bɛba ha.,bɛba,0
+66040,Dwamanfuor bi bɛba ha.,ha.,0
+66041,Wɔka dwamanfuor no din.,Wɔka,0
+66041,Wɔka dwamanfuor no din.,dwamanfuor,1
+66041,Wɔka dwamanfuor no din.,no,0
+66041,Wɔka dwamanfuor no din.,din.,0
+66042,You dey move like dwamanfuor,You,0
+66042,You dey move like dwamanfuor,dey,0
+66042,You dey move like dwamanfuor,move,0
+66042,You dey move like dwamanfuor,like,0
+66042,You dey move like dwamanfuor,dwamanfuor,1
+66043,This dwamanfuor man too dull.,This,0
+66043,This dwamanfuor man too dull.,dwamanfuor,1
+66043,This dwamanfuor man too dull.,man,0
+66043,This dwamanfuor man too dull.,too,0
+666043,This dwamanfuor man too dull.,dull.,0
+66044,Ɔka aguamansem daa.,Ɔka,0
+66044,Ɔka aguamansem daa.,aguamansem,1
+66044,Ɔka aguamansem daa.,daa.,0
+66045,Aguamansem no yɛ fɔ.,Aguamansem,1
+66045,Aguamansem no yɛ fɔ.,no,0
+66045,Aguamansem no yɛ fɔ.,yɛ,0
+66045,Aguamansem no yɛ fɔ.,fɔ.,0
+66046,Why you dey spread aguamansem?,Why,0
+66046,Why you dey spread aguamansem?,you,0
+66046,Why you dey spread aguamansem?,dey,0
+66046,Why you dey spread aguamansem?,spread,0
+66046,Why you dey spread aguamansem?,aguamansem?,1
+66047,He always talks aguamansem in class.,He,0
+66047,He always talks aguamansem in class.,always,0
+66047,He always talks aguamansem in class.,talks,0
+66047,He always talks aguamansem in class.,aguamansem,1
+66047,He always talks aguamansem in class.,in,0
+66047,He always talks aguamansem in class.,class.,0
+66048,Ɔyɛ bodamfuor a ɔnsuro hwee.,Ɔyɛ,0
+66048,Ɔyɛ bodamfuor a ɔnsuro hwee.,bodamfuor,1
+66048,Ɔyɛ bodamfuor a ɔnsuro hwee.,a,0
+66048,Ɔyɛ bodamfuor a ɔnsuro hwee.,ɔnsuro,0
+66048,Ɔyɛ bodamfuor a ɔnsuro hwee.,hwee.,0
+66049,Bodamfuor no yɛ hu.,Bodamfuor,1
+66049,Bodamfuor no yɛ hu.,no,0
+66049,Bodamfuor no yɛ hu.,yɛ,0
+66049,Bodamfuor no yɛ hu.,hu.,0
+66050,You dey act like bodamfuor,You,0
+66050,You dey act like bodamfuor,dey,0
+66050,You dey act like bodamfuor,act,0
+66050,You dey act like bodamfuor,like,0
+66050,You dey act like bodamfuor,bodamfuor,1
+66051,That guy be total bodamfuor,That,0
+66051,That guy be total bodamfuor,guy,0
+66051,That guy be total bodamfuor,be,0
+66051,That guy be total bodamfuor,total,0
+66051,That guy be total bodamfuor,bodamfuor,1
+66052,Ɔka ashawosem wɔ kurom.,Ɔka,0
+66052,Ɔka ashawosem wɔ kurom.,ashawosem,1
+66052,Ɔka ashawosem wɔ kurom.,wɔ,0
+66052,Ɔka ashawosem wɔ kurom.,kurom.,0
+66053,Ashawosem no nti na wopɛ no.,Ashawosem,1
+66053,Ashawosem no nti na wopɛ no.,no,0
+66053,Ashawosem no nti na wopɛ no.,nti,0
+66053,Ashawosem no nti na wopɛ no.,na,0
+66053,Ashawosem no nti na wopɛ no.,wopɛ,0
+66053,Ashawosem no nti na wopɛ no.,no.,0
+66054,Why you like ashawosem?,Why,0
+66054,Why you like ashawosem?,you,0
+66054,Why you like ashawosem?,like,0
+66054,Why you like ashawosem?,ashawosem?,1
+66055,That girl talk some ashawosem to me.,That,0
+66055,That girl talk some ashawosem to me.,girl,0
+66055,That girl talk some ashawosem to me.,talk,0
+66055,That girl talk some ashawosem to me.,some,0
+66055,That girl talk some ashawosem to me.,ashawosem,1
+66055,That girl talk some ashawosem to me.,to,0
+66055,That girl talk some ashawosem to me.,me.,0
+66056,Bodamfoɔ no yɛ hu.,Bodamfoɔ,1
+66056,Bodamfoɔ no yɛ hu.,no,0
+66056,Bodamfoɔ no yɛ hu.,yɛ,0
+66056,Bodamfoɔ no yɛ hu.,hu.,0
+66057,Bodamfoɔ no yɛ hu.,Bodamfoɔ,1
+66057,Bodamfoɔ no yɛ hu.,no,0
+66057,Bodamfoɔ no yɛ hu.,yɛ,0
+66057,Bodamfoɔ no yɛ hu.,hu.,0
+66058,Bodamfoɔ no yɛ hu.,Bodamfoɔ,1
+66058,Bodamfoɔ no yɛ hu.,no,0
+66058,Bodamfoɔ no yɛ hu.,yɛ,0
+66058,Bodamfoɔ no yɛ hu.,hu.,0
+10000,Me pɛ sɛ me kɔ fie.,Me,0
+10000,Me pɛ sɛ me kɔ fie.,pɛ,0
+10000,Me pɛ sɛ me kɔ fie.,sɛ,0
+10000,Me pɛ sɛ me kɔ fie.,me,0
+10000,Me pɛ sɛ me kɔ fie.,kɔ,0
+10000,Me pɛ sɛ me kɔ fie.,fie.,0
+10001,Ɔbaa no yɛ fɛ paa.,Ɔbaa,0
+10001,Ɔbaa no yɛ fɛ paa.,no,0
+10001,Ɔbaa no yɛ fɛ paa.,yɛ,0
+10001,Ɔbaa no yɛ fɛ paa.,fɛ,0
+10001,Ɔbaa no yɛ fɛ paa.,paa.,0
+10002,Agya no redi nsa.,Agya,0
+10002,Agya no redi nsa.,no,0
+10002,Agya no redi nsa.,redi,0
+10002,Agya no redi nsa.,nsa.,0
+10003,Kofi retoa n'adwuma.,Kofi,0
+10003,Kofi retoa n'adwuma.,retoa,0
+10003,Kofi retoa n'adwuma.,n'adwuma.,0
+10004,Wɔrekɔ asɔre anɔpa yi.,Wɔrekɔ,0
+10004,Wɔrekɔ asɔre anɔpa yi.,asɔre,0
+10004,Wɔrekɔ asɔre anɔpa yi.,anɔpa,0
+10004,Wɔrekɔ asɔre anɔpa yi.,yi.,0
+10005,Woyɛ onipa pa.,Woyɛ,0
+10005,Woyɛ onipa pa.,onipa,0
+10005,Woyɛ onipa pa.,pa.,0
+10006,Ɔkɔɔ sukuu anɔpa no.,Ɔkɔɔ,0
+10006,Ɔkɔɔ sukuu anɔpa no.,sukuu,0
+10006,Ɔkɔɔ sukuu anɔpa no.,anɔpa,0
+10006,Ɔkɔɔ sukuu anɔpa no.,no.,0
+10007,Mema wo akye.,Mema,0
+10007,Mema wo akye.,wo,0
+10007,Mema wo akye.,akye.,0
+10008,Wɔn nyinaa bɛba afahyɛ no.,Wɔn,0
+10008,Wɔn nyinaa bɛba afahyɛ no.,nyinaa,0
+10008,Wɔn nyinaa bɛba afahyɛ no.,bɛba,0
+10008,Wɔn nyinaa bɛba afahyɛ no.,afahyɛ,0
+10008,Wɔn nyinaa bɛba afahyɛ no.,no.,0
+10009,Yɛbɛyɛ adwuma no bio.,Yɛbɛyɛ,0
+10009,Yɛbɛyɛ adwuma no bio.,adwuma,0
+10009,Yɛbɛyɛ adwuma no bio.,no,0
+10009,Yɛbɛyɛ adwuma no bio.,bio.,0
+10010,Ɔyɛ adeɛ a ɛyɛ den.,Ɔyɛ,0
+10010,Ɔyɛ adeɛ a ɛyɛ den.,adeɛ,0
+10010,Ɔyɛ adeɛ a ɛyɛ den.,a,0
+10010,Ɔyɛ adeɛ a ɛyɛ den.,ɛyɛ,0
+10010,Ɔyɛ adeɛ a ɛyɛ den.,den.,0
+10011,M'adamfo no yɛ ɔdɔfo.,M'adamfo,0
+10011,M'adamfo no yɛ ɔdɔfo.,no,0
+10011,M'adamfo no yɛ ɔdɔfo.,yɛ,0
+10011,M'adamfo no yɛ ɔdɔfo.,ɔdɔfo.,0
+10012,Wɔde me kɔɔ kurom.,Wɔde,0
+10012,Wɔde me kɔɔ kurom.,me,0
+10012,Wɔde me kɔɔ kurom.,kɔɔ,0
+10012,Wɔde me kɔɔ kurom.,kurom.,0
+10013,Merebɔ me nan.,Merebɔ,0
+10013,Merebɔ me nan.,me,0
+10013,Merebɔ me nan.,nan.,0
+10014,"Wopɛ anigye a, to dwom.",Wopɛ,0
+10014,"Wopɛ anigye a, to dwom.",anigye,0
+10014,"Wopɛ anigye a, to dwom.","a,",0
+10014,"Wopɛ anigye a, to dwom.",to,0
+10014,"Wopɛ anigye a, to dwom.",dwom.,0
+10015,Ɔyɛ ɔpanyin paa.,Ɔyɛ,0
+10015,Ɔyɛ ɔpanyin paa.,ɔpanyin,0
+10015,Ɔyɛ ɔpanyin paa.,paa.,0
+10016,M’abusuafoɔ no dɔ me.,M’abusuafoɔ,0
+10016,M’abusuafoɔ no dɔ me.,no,0
+10016,M’abusuafoɔ no dɔ me.,dɔ,0
+10016,M’abusuafoɔ no dɔ me.,me.,0
+10017,Me nnamfoɔ no reba.,Me,0
+10017,Me nnamfoɔ no reba.,nnamfoɔ,0
+10017,Me nnamfoɔ no reba.,no,0
+10017,Me nnamfoɔ no reba.,reba.,0
+10018,Ɔwɔ adwempa.,Ɔwɔ,0
+10018,Ɔwɔ adwempa.,adwempa.,0
+10019,Wɔresua adeɛ wɔ fie.,Wɔresua,0
+10019,Wɔresua adeɛ wɔ fie.,adeɛ,0
+10019,Wɔresua adeɛ wɔ fie.,wɔ,0
+10019,Wɔresua adeɛ wɔ fie.,fie.,0
+10020,Me nua no yɛ ɔbenfo.,Me,0
+10020,Me nua no yɛ ɔbenfo.,nua,0
+10020,Me nua no yɛ ɔbenfo.,no,0
+10020,Me nua no yɛ ɔbenfo.,yɛ,0
+10020,Me nua no yɛ ɔbenfo.,ɔbenfo.,0
+10021,Ɔreka nokware.,Ɔreka,0
+10021,Ɔreka nokware.,nokware.,0
+10022,Ɛyɛ me dɛ paa.,Ɛyɛ,0
+10022,Ɛyɛ me dɛ paa.,me,0
+10022,Ɛyɛ me dɛ paa.,dɛ,0
+10022,Ɛyɛ me dɛ paa.,paa.,0
+10023,Ɔpɛ sɛ ɔyɛ ade.,Ɔpɛ,0
+10023,Ɔpɛ sɛ ɔyɛ ade.,sɛ,0
+10023,Ɔpɛ sɛ ɔyɛ ade.,ɔyɛ,0
+10023,Ɔpɛ sɛ ɔyɛ ade.,ade.,0
+10024,Wɔrekɔ da.,Wɔrekɔ,0
+10024,Wɔrekɔ da.,da.,0
+10025,Yɛrebo nkɔmmɔ.,Yɛrebo,0
+10025,Yɛrebo nkɔmmɔ.,nkɔmmɔ.,0
+10026,Wɔresie aduan no.,Wɔresie,0
+10026,Wɔresie aduan no.,aduan,0
+10026,Wɔresie aduan no.,no.,0
+10027,M’ani gye.,M’ani,0
+10027,M’ani gye.,gye.,0
+10028,Wɔde kɔkɔɔ ayɛ adeɛ.,Wɔde,0
+10028,Wɔde kɔkɔɔ ayɛ adeɛ.,kɔkɔɔ,0
+10028,Wɔde kɔkɔɔ ayɛ adeɛ.,ayɛ,0
+10028,Wɔde kɔkɔɔ ayɛ adeɛ.,adeɛ.,0
+10029,Ɔbaa no kɔda.,Ɔbaa,0
+10029,Ɔbaa no kɔda.,no,0
+10029,Ɔbaa no kɔda.,kɔda.,0
+10030,I am going to school today.,I,0
+10030,I am going to school today.,am,0
+10030,I am going to school today.,going,0
+10030,I am going to school today.,to,0
+10030,I am going to school today.,school,0
+10030,I am going to school today.,today.,0
+10031,She loves cooking on weekends.,She,0
+10031,She loves cooking on weekends.,loves,0
+10031,She loves cooking on weekends.,cooking,0
+10031,She loves cooking on weekends.,on,0
+10031,She loves cooking on weekends.,weekends.,0
+10032,He studies computer science.,He,0
+10032,He studies computer science.,studies,0
+10032,He studies computer science.,computer,0
+10032,He studies computer science.,science.,0
+10033,The weather is nice today.,The,0
+10033,The weather is nice today.,weather,0
+10033,The weather is nice today.,is,0
+10033,The weather is nice today.,nice,0
+10033,The weather is nice today.,today.,0
+10034,They traveled last month.,They,0
+10034,They traveled last month.,traveled,0
+10034,They traveled last month.,last,0
+10034,They traveled last month.,month.,0
+10035,My friend is a good person.,My,0
+10035,My friend is a good person.,friend,0
+10035,My friend is a good person.,is,0
+10035,My friend is a good person.,a,0
+10035,My friend is a good person.,good,0
+10035,My friend is a good person.,person.,0
+10036,She sings beautifully.,She,0
+10036,She sings beautifully.,sings,0
+10036,She sings beautifully.,beautifully.,0
+10037,He went home after work.,He,0
+10037,He went home after work.,went,0
+10037,He went home after work.,home,0
+10037,He went home after work.,after,0
+10037,He went home after work.,work.,0
+10038,Children are playing outside.,Children,0
+10038,Children are playing outside.,are,0
+10038,Children are playing outside.,playing,0
+10038,Children are playing outside.,outside.,0
+10039,The teacher is in the classroom.,The,0
+10039,The teacher is in the classroom.,teacher,0
+10039,The teacher is in the classroom.,is,0
+10039,The teacher is in the classroom.,in,0
+10039,The teacher is in the classroom.,the,0
+10039,The teacher is in the classroom.,classroom.,0
+10040,He is reading a novel.,He,0
+10040,He is reading a novel.,is,0
+10040,He is reading a novel.,reading,0
+10040,He is reading a novel.,a,0
+10040,He is reading a novel.,novel.,0
+10041,She works at the hospital.,She,0
+10041,She works at the hospital.,works,0
+10041,She works at the hospital.,at,0
+10041,She works at the hospital.,the,0
+10041,She works at the hospital.,hospital.,0
+10042,The food is delicious.,The,0
+10042,The food is delicious.,food,0
+10042,The food is delicious.,is,0
+10042,The food is delicious.,delicious.,0
+10043,We are going to church.,We,0
+10043,We are going to church.,are,0
+10043,We are going to church.,going,0
+10043,We are going to church.,to,0
+10043,We are going to church.,church.,0
+10044,I love my family.,I,0
+10044,I love my family.,love,0
+10044,I love my family.,my,0
+10044,I love my family.,family.,0
+10045,M'ani gye when you visit.,M'ani,0
+10045,M'ani gye when you visit.,gye,0
+10045,M'ani gye when you visit.,when,0
+10045,M'ani gye when you visit.,you,0
+10045,M'ani gye when you visit.,visit.,0
+10046,"I no go lie, ɛyɛ me dɛ.",I,0
+10046,"I no go lie, ɛyɛ me dɛ.",no,0
+10046,"I no go lie, ɛyɛ me dɛ.",go,0
+10046,"I no go lie, ɛyɛ me dɛ.","lie,",0
+10046,"I no go lie, ɛyɛ me dɛ.",ɛyɛ,0
+10046,"I no go lie, ɛyɛ me dɛ.",me,0
+10046,"I no go lie, ɛyɛ me dɛ.",dɛ.,0
+10047,Wo ho yɛ nice paa.,Wo,0
+10047,Wo ho yɛ nice paa.,ho,0
+10047,Wo ho yɛ nice paa.,yɛ,0
+10047,Wo ho yɛ nice paa.,nice,0
+10047,Wo ho yɛ nice paa.,paa.,0
+10048,"This boy diɛ, ɔyɛ sharp.",This,0
+10048,"This boy diɛ, ɔyɛ sharp.",boy,0
+10048,"This boy diɛ, ɔyɛ sharp.","diɛ,",0
+10048,"This boy diɛ, ɔyɛ sharp.",ɔyɛ,0
+10048,"This boy diɛ, ɔyɛ sharp.",sharp.,0
+10049,"I'm tired, mepɛ rest.",I'm,0
+10049,"I'm tired, mepɛ rest.","tired,",0
+10049,"I'm tired, mepɛ rest.",mepɛ,0
+10049,"I'm tired, mepɛ rest.",rest.,0
+10050,She dey go fie.,She,0
+10050,She dey go fie.,dey,0
+10050,She dey go fie.,go,0
+10050,She dey go fie.,fie.,0
+10051,They go come ɛnnɛ anɔpa.,They,0
+10051,They go come ɛnnɛ anɔpa.,go,0
+10051,They go come ɛnnɛ anɔpa.,come,0
+10051,They go come ɛnnɛ anɔpa.,ɛnnɛ,0
+10051,They go come ɛnnɛ anɔpa.,anɔpa.,0
+10052,Ɔyɛ smart pass me.,Ɔyɛ,0
+10052,Ɔyɛ smart pass me.,smart,0
+10052,Ɔyɛ smart pass me.,pass,0
+10052,Ɔyɛ smart pass me.,me.,0
+10053,Your brother yɛ fine guy.,Your,0
+10053,Your brother yɛ fine guy.,brother,0
+10053,Your brother yɛ fine guy.,yɛ,0
+10053,Your brother yɛ fine guy.,fine,0
+10053,Your brother yɛ fine guy.,guy.,0
+10054,Ɛnyɛ me na mekae no.,Ɛnyɛ,0
+10054,Ɛnyɛ me na mekae no.,me,0
+10054,Ɛnyɛ me na mekae no.,na,0
+10054,Ɛnyɛ me na mekae no.,mekae,0
+10054,Ɛnyɛ me na mekae no.,no.,0
+10055,Me I'm hungry paa.,Me,0
+10055,Me I'm hungry paa.,I'm,0
+10055,Me I'm hungry paa.,hungry,0
+10055,Me I'm hungry paa.,paa.,0
+10056,Yɛ bɛ go market after school.,Yɛ,0
+10056,Yɛ bɛ go market after school.,bɛ,0
+10056,Yɛ bɛ go market after school.,go,0
+10056,Yɛ bɛ go market after school.,market,0
+10056,Yɛ bɛ go market after school.,after,0
+10056,Yɛ bɛ go market after school.,school.,0
+10057,He like to eat banku.,He,0
+10057,He like to eat banku.,like,0
+10057,He like to eat banku.,to,0
+10057,He like to eat banku.,eat,0
+10057,He like to eat banku.,banku.,0
+10058,Wo sister yɛ kind.,Wo,0
+10058,Wo sister yɛ kind.,sister,0
+10058,Wo sister yɛ kind.,yɛ,0
+10058,Wo sister yɛ kind.,kind.,0
+10059,We dey enjoy the movie.,We,0
+10059,We dey enjoy the movie.,dey,0
+10059,We dey enjoy the movie.,enjoy,0
+10059,We dey enjoy the movie.,the,0
+10059,We dey enjoy the movie.,movie.,0
+10060,Wobɛka truth no anaa?,Wobɛka,0
+10060,Wobɛka truth no anaa?,truth,0
+10060,Wobɛka truth no anaa?,no,0
+10060,Wobɛka truth no anaa?,anaa?,0
+10061,I dey miss me grandma.,I,0
+10061,I dey miss me grandma.,dey,0
+10061,I dey miss me grandma.,miss,0
+10061,I dey miss me grandma.,me,0
+10061,I dey miss me grandma.,grandma.,0
+10062,Ɔde phone no ama me.,Ɔde,0
+10062,Ɔde phone no ama me.,phone,0
+10062,Ɔde phone no ama me.,no,0
+10062,Ɔde phone no ama me.,ama,0
+10062,Ɔde phone no ama me.,me.,0
+10063,We for do our homework.,We,0
+10063,We for do our homework.,for,0
+10063,We for do our homework.,do,0
+10063,We for do our homework.,our,0
+10063,We for do our homework.,homework.,0
+10064,Me pɛ ice cream after class.,Me,0
+10064,Me pɛ ice cream after class.,pɛ,0
+10064,Me pɛ ice cream after class.,ice,0
+10064,Me pɛ ice cream after class.,cream,0
+10064,Me pɛ ice cream after class.,after,0
+10064,Me pɛ ice cream after class.,class.,0
+10065,The light no aba.,The,0
+10065,The light no aba.,light,0
+10065,The light no aba.,no,0
+10065,The light no aba.,aba.,0
+10066,She no dey talk.,She,0
+10066,She no dey talk.,no,0
+10066,She no dey talk.,dey,0
+10066,She no dey talk.,talk.,0
+10067,Why na ɔyɛ sad?,Why,0
+10067,Why na ɔyɛ sad?,na,0
+10067,Why na ɔyɛ sad?,ɔyɛ,0
+10067,Why na ɔyɛ sad?,sad?,0
+10068,"No rush, yɛbɛyɛ no.",No,0
+10068,"No rush, yɛbɛyɛ no.","rush,",0
+10068,"No rush, yɛbɛyɛ no.",yɛbɛyɛ,0
+10068,"No rush, yɛbɛyɛ no.",no.,0
+10069,You go come later?,You,0
+10069,You go come later?,go,0
+10069,You go come later?,come,0
+10069,You go come later?,later?,0
+10070,Meda wo ase for everything.,Meda,0
+10070,Meda wo ase for everything.,wo,0
+10070,Meda wo ase for everything.,ase,0
+10070,Meda wo ase for everything.,for,0
+10070,Meda wo ase for everything.,everything.,0
+10071,Ɔpɛ sɛ ɔkɔ work.,Ɔpɛ,0
+10071,Ɔpɛ sɛ ɔkɔ work.,sɛ,0
+10071,Ɔpɛ sɛ ɔkɔ work.,ɔkɔ,0
+10071,Ɔpɛ sɛ ɔkɔ work.,work.,0
+10072,I just saw ɔpanyin bi.,I,0
+10072,I just saw ɔpanyin bi.,just,0
+10072,I just saw ɔpanyin bi.,saw,0
+10072,I just saw ɔpanyin bi.,ɔpanyin,0
+10072,I just saw ɔpanyin bi.,bi.,0
+10073,They dey house now.,They,0
+10073,They dey house now.,dey,0
+10073,They dey house now.,house,0
+10073,They dey house now.,now.,0
+10074,Me friend no dey town.,Me,0
+10074,Me friend no dey town.,friend,0
+10074,Me friend no dey town.,no,0
+10074,Me friend no dey town.,dey,0
+10074,Me friend no dey town.,town.,0
+9000,twerɛ no yɛ dɛ,twerɛ,0
+9000,twerɛ no yɛ dɛ,no,0
+9000,twerɛ no yɛ dɛ,yɛ,0
+9000,twerɛ no yɛ dɛ,dɛ,0
+9001,I saw twerɛ in the market,I,0
+9001,I saw twerɛ in the market,saw,0
+9001,I saw twerɛ in the market,twerɛ,0
+9001,I saw twerɛ in the market,in,0
+9001,I saw twerɛ in the market,the,0
+9001,I saw twerɛ in the market,market,0
+9002,twerɛ wɔ fie,twerɛ,0
+9002,twerɛ wɔ fie,wɔ,0
+9002,twerɛ wɔ fie,fie,0
+9003,abɛfoɔ no yɛ dɛ,abɛfoɔ,0
+9003,abɛfoɔ no yɛ dɛ,no,0
+9003,abɛfoɔ no yɛ dɛ,yɛ,0
+9003,abɛfoɔ no yɛ dɛ,dɛ,0
+9004,I saw abɛfoɔ in the market,I,0
+9004,I saw abɛfoɔ in the market,saw,0
+9004,I saw abɛfoɔ in the market,abɛfoɔ,0
+9004,I saw abɛfoɔ in the market,in,0
+9004,I saw abɛfoɔ in the market,the,0
+9004,I saw abɛfoɔ in the market,market,0
+9005,kwadwo no yɛ dɛ,kwadwo,0
+9005,kwadwo no yɛ dɛ,no,0
+9005,kwadwo no yɛ dɛ,yɛ,0
+9005,kwadwo no yɛ dɛ,dɛ,0
+9006,I saw kwadwo in the market,I,0
+9006,I saw kwadwo in the market,saw,0
+9006,I saw kwadwo in the market,kwadwo,0
+9006,I saw kwadwo in the market,in,0
+9006,I saw kwadwo in the market,the,0
+9006,I saw kwadwo in the market,market,0
+9007,kwasiada no yɛ dɛ,kwasiada,0
+9007,kwasiada no yɛ dɛ,no,0
+9007,kwasiada no yɛ dɛ,yɛ,0
+9007,kwasiada no yɛ dɛ,dɛ,0
+9008,I saw kwasiada in the market,I,0
+9008,I saw kwasiada in the market,saw,0
+9008,I saw kwasiada in the market,kwasiada,0
+9008,I saw kwasiada in the market,in,0
+9008,I saw kwasiada in the market,the,0
+9008,I saw kwasiada in the market,market,0
+9009,kwasiada wɔ fie,kwasiada,0
+9009,kwasiada wɔ fie,wɔ,0
+9009,kwasiada wɔ fie,fie,0
+9010,abɔfra no yɛ dɛ,abɔfra,0
+9010,abɔfra no yɛ dɛ,no,0
+9010,abɔfra no yɛ dɛ,yɛ,0
+9010,abɔfra no yɛ dɛ,dɛ,0
+9011,I saw abɔfra in the market,I,0
+9011,I saw abɔfra in the market,saw,0
+9011,I saw abɔfra in the market,abɔfra,0
+9011,I saw abɔfra in the market,in,0
+9011,I saw abɔfra in the market,the,0
+9011,I saw abɔfra in the market,market,0
+9012,abɔfra wɔ fie,abɔfra,0
+9012,abɔfra wɔ fie,wɔ,0
+9012,abɔfra wɔ fie,fie,0
+9013,twere no yɛ dɛ,twere,0
+9013,twere no yɛ dɛ,no,0
+9013,twere no yɛ dɛ,yɛ,0
+9013,twere no yɛ dɛ,dɛ,0
+9014,I saw twere in the market,I,0
+9014,I saw twere in the market,saw,0
+9014,I saw twere in the market,twere,0
+9014,I saw twere in the market,in,0
+9014,I saw twere in the market,the,0
+9014,I saw twere in the market,market,0
+9015,trɛw no yɛ dɛ,trɛw,1
+9015,trɛw no yɛ dɛ,no,0
+9015,trɛw no yɛ dɛ,yɛ,0
+9015,trɛw no yɛ dɛ,dɛ,0
+9016,I saw trɛw in the market,I,0
+9016,I saw trɛw in the market,saw,0
+9016,I saw trɛw in the market,trɛw,0
+9016,I saw trɛw in the market,in,0
+9016,I saw trɛw in the market,the,0
+9016,I saw trɛw in the market,market,0
+9017,kotodwe no yɛ dɛ,kotodwe,0
+9017,kotodwe no yɛ dɛ,no,0
+9017,kotodwe no yɛ dɛ,yɛ,0
+9017,kotodwe no yɛ dɛ,dɛ,0
+9018,I saw kotodwe in the market,I,0
+9018,I saw kotodwe in the market,saw,0
+9018,I saw kotodwe in the market,kotodwe,0
+9018,I saw kotodwe in the market,in,0
+9018,I saw kotodwe in the market,the,0
+9018,I saw kotodwe in the market,market,0
+9019,aboɔden no yɛ dɛ,aboɔden,0
+9019,aboɔden no yɛ dɛ,no,0
+9019,aboɔden no yɛ dɛ,yɛ,0
+9019,aboɔden no yɛ dɛ,dɛ,0
+9020,I saw aboɔden in the market,I,0
+9020,I saw aboɔden in the market,saw,0
+9020,I saw aboɔden in the market,aboɔden,0
+9020,I saw aboɔden in the market,in,0
+9020,I saw aboɔden in the market,the,0
+9020,I saw aboɔden in the market,market,0
+9021,trɛ no yɛ dɛ,trɛ,0
+9021,trɛ no yɛ dɛ,no,0
+9021,trɛ no yɛ dɛ,yɛ,0
+9021,trɛ no yɛ dɛ,dɛ,0
+9022,I saw trɛ in the market,I,0
+9022,I saw trɛ in the market,saw,0
+9022,I saw trɛ in the market,trɛ,0
+9022,I saw trɛ in the market,in,0
+9022,I saw trɛ in the market,the,0
+9022,I saw trɛ in the market,market,0
+9023,trɛ wɔ fie,trɛ,1
+9023,trɛ wɔ fie,wɔ,0
+9023,trɛ wɔ fie,fie,0
+9024,twa no yɛ dɛ,twa,1
+9024,twa no yɛ dɛ,no,0
+9024,twa no yɛ dɛ,yɛ,0
+9024,twa no yɛ dɛ,dɛ,0
+9025,I saw twa in the market,I,0
+9025,I saw twa in the market,saw,0
+9025,I saw twa in the market,twa,0
+9025,I saw twa in the market,in,0
+9025,I saw twa in the market,the,0
+9025,I saw twa in the market,market,0
+9026,twa wɔ fie,twa,0
+9026,twa wɔ fie,wɔ,0
+9026,twa wɔ fie,fie,0
+9027,kotodweɛ no yɛ dɛ,kotodweɛ,0
+9027,kotodweɛ no yɛ dɛ,no,0
+9027,kotodweɛ no yɛ dɛ,yɛ,0
+9027,kotodweɛ no yɛ dɛ,dɛ,0
+9028,I saw kotodweɛ in the market,I,0
+9028,I saw kotodweɛ in the market,saw,0
+9028,I saw kotodweɛ in the market,kotodweɛ,0
+9028,I saw kotodweɛ in the market,in,0
+9028,I saw kotodweɛ in the market,the,0
+9028,I saw kotodweɛ in the market,market,0
+9029,kotodweɛ wɔ fie,kotodweɛ,0
+9029,kotodweɛ wɔ fie,wɔ,0
+9029,kotodweɛ wɔ fie,fie,0
+9030,trɛkyɛ no yɛ dɛ,trɛkyɛ,0
+9030,trɛkyɛ no yɛ dɛ,no,0
+9030,trɛkyɛ no yɛ dɛ,yɛ,0
+9030,trɛkyɛ no yɛ dɛ,dɛ,0
+9031,I saw trɛkyɛ in the market,I,0
+9031,I saw trɛkyɛ in the market,saw,0
+9031,I saw trɛkyɛ in the market,trɛkyɛ,0
+9031,I saw trɛkyɛ in the market,in,0
+9031,I saw trɛkyɛ in the market,the,0
+9031,I saw trɛkyɛ in the market,market,0
+9032,trɛkyɛ wɔ fie,trɛkyɛ,0
+9032,trɛkyɛ wɔ fie,wɔ,0
+9032,trɛkyɛ wɔ fie,fie,0
+9033,twɛn no yɛ dɛ,twɛn,0
+9033,twɛn no yɛ dɛ,no,0
+9033,twɛn no yɛ dɛ,yɛ,0
+9033,twɛn no yɛ dɛ,dɛ,0
+9034,I saw twɛn in the market,I,0
+9034,I saw twɛn in the market,saw,0
+9034,I saw twɛn in the market,twɛn,0
+9034,I saw twɛn in the market,in,0
+9034,I saw twɛn in the market,the,0
+9034,I saw twɛn in the market,market,0
+9035,twa me ho no yɛ dɛ,twa,0
+9035,twa me ho no yɛ dɛ,me,0
+9035,twa me ho no yɛ dɛ,ho,0
+9035,twa me ho no yɛ dɛ,no,0
+9035,twa me ho no yɛ dɛ,yɛ,0
+9035,twa me ho no yɛ dɛ,dɛ,0
+9036,I saw twa me ho in the market,I,0
+9036,I saw twa me ho in the market,saw,0
+9036,I saw twa me ho in the market,twa,0
+9036,I saw twa me ho in the market,me,0
+9036,I saw twa me ho in the market,ho,0
+9036,I saw twa me ho in the market,in,0
+9036,I saw twa me ho in the market,the,0
+9036,I saw twa me ho in the market,market,0
+9037,aboa den no yɛ dɛ,aboa,0
+9037,aboa den no yɛ dɛ,den,0
+9037,aboa den no yɛ dɛ,no,0
+9037,aboa den no yɛ dɛ,yɛ,0
+9037,aboa den no yɛ dɛ,dɛ,0
+9038,I saw aboa den in the market,I,0
+9038,I saw aboa den in the market,saw,0
+9038,I saw aboa den in the market,aboa,0
+9038,I saw aboa den in the market,den,0
+9038,I saw aboa den in the market,in,0
+9038,I saw aboa den in the market,the,0
+9038,I saw aboa den in the market,market,0
+9039,aboa no yɛ dɛ,aboa,0
+9039,aboa no yɛ dɛ,no,0
+9039,aboa no yɛ dɛ,yɛ,0
+9039,aboa no yɛ dɛ,dɛ,0
+9040,I saw aboa in the market,I,0
+9040,I saw aboa in the market,saw,0
+9040,I saw aboa in the market,aboa,0
+9040,I saw aboa in the market,in,0
+9040,I saw aboa in the market,the,0
+9040,I saw aboa in the market,market,0
+9041,aboa wɔ fie,aboa,0
+9041,aboa wɔ fie,wɔ,0
+9041,aboa wɔ fie,fie,0
+9042,kɔtɔ no yɛ dɛ,kɔtɔ,0
+9042,kɔtɔ no yɛ dɛ,no,0
+9042,kɔtɔ no yɛ dɛ,yɛ,0
+9042,kɔtɔ no yɛ dɛ,dɛ,0
+9043,I saw kɔtɔ in the market,I,0
+9043,I saw kɔtɔ in the market,saw,0
+9043,I saw kɔtɔ in the market,kɔtɔ,0
+9043,I saw kɔtɔ in the market,in,0
+9043,I saw kɔtɔ in the market,the,0
+9043,I saw kɔtɔ in the market,market,0
+9044,twɛn me no yɛ dɛ,twɛn,0
+9044,twɛn me no yɛ dɛ,me,0
+9044,twɛn me no yɛ dɛ,no,0
+9044,twɛn me no yɛ dɛ,yɛ,0
+9044,twɛn me no yɛ dɛ,dɛ,0
+9045,I saw twɛn me in the market,I,0
+9045,I saw twɛn me in the market,saw,0
+9045,I saw twɛn me in the market,twɛn,0
+9045,I saw twɛn me in the market,me,0
+9045,I saw twɛn me in the market,in,0
+9045,I saw twɛn me in the market,the,0
+9045,I saw twɛn me in the market,market,0
+9046,trɔtrɔ no yɛ dɛ,trɔtrɔ,0
+9046,trɔtrɔ no yɛ dɛ,no,0
+9046,trɔtrɔ no yɛ dɛ,yɛ,0
+9046,trɔtrɔ no yɛ dɛ,dɛ,0
+9047,I saw trɔtrɔ in the market,I,0
+9047,I saw trɔtrɔ in the market,saw,0
+9047,I saw trɔtrɔ in the market,trɔtrɔ,0
+9047,I saw trɔtrɔ in the market,in,0
+9047,I saw trɔtrɔ in the market,the,0
+9047,I saw trɔtrɔ in the market,market,0
+9048,twɛn car no no yɛ dɛ,twɛn,0
+9048,twɛn car no no yɛ dɛ,car,0
+9048,twɛn car no no yɛ dɛ,no,0
+9048,twɛn car no no yɛ dɛ,no,0
+9048,twɛn car no no yɛ dɛ,yɛ,0
+9048,twɛn car no no yɛ dɛ,dɛ,0
+9049,I saw twɛn car no in the market,I,0
+9049,I saw twɛn car no in the market,saw,0
+9049,I saw twɛn car no in the market,twɛn,0
+9049,I saw twɛn car no in the market,car,0
+9049,I saw twɛn car no in the market,no,0
+9049,I saw twɛn car no in the market,in,0
+9049,I saw twɛn car no in the market,the,0
+9049,I saw twɛn car no in the market,market,0
+9050,abo no yɛ dɛ,abo,0
+9050,abo no yɛ dɛ,no,0
+9050,abo no yɛ dɛ,yɛ,0
+9050,abo no yɛ dɛ,dɛ,0
+9051,I saw abo in the market,I,0
+9051,I saw abo in the market,saw,0
+9051,I saw abo in the market,abo,0
+9051,I saw abo in the market,in,0
+9051,I saw abo in the market,the,0
+9051,I saw abo in the market,market,0
+9052,aboa no yɛ fɛ no yɛ dɛ,aboa,0
+9052,aboa no yɛ fɛ no yɛ dɛ,no,0
+9052,aboa no yɛ fɛ no yɛ dɛ,yɛ,0
+9052,aboa no yɛ fɛ no yɛ dɛ,fɛ,0
+9052,aboa no yɛ fɛ no yɛ dɛ,no,0
+9052,aboa no yɛ fɛ no yɛ dɛ,yɛ,0
+9052,aboa no yɛ fɛ no yɛ dɛ,dɛ,0
+9053,I saw aboa no yɛ fɛ in the market,I,0
+9053,I saw aboa no yɛ fɛ in the market,saw,0
+9053,I saw aboa no yɛ fɛ in the market,aboa,0
+9053,I saw aboa no yɛ fɛ in the market,no,0
+9053,I saw aboa no yɛ fɛ in the market,yɛ,0
+9053,I saw aboa no yɛ fɛ in the market,fɛ,0
+9053,I saw aboa no yɛ fɛ in the market,in,0
+9053,I saw aboa no yɛ fɛ in the market,the,0
+9053,I saw aboa no yɛ fɛ in the market,market,0
+9054,aboa no yɛ fɛ wɔ fie,aboa,0
+9054,aboa no yɛ fɛ wɔ fie,no,0
+9054,aboa no yɛ fɛ wɔ fie,yɛ,0
+9054,aboa no yɛ fɛ wɔ fie,fɛ,0
+9054,aboa no yɛ fɛ wɔ fie,wɔ,0
+9054,aboa no yɛ fɛ wɔ fie,fie,0
+9055,abɔnten no yɛ dɛ,abɔnten,0
+9055,abɔnten no yɛ dɛ,no,0
+9055,abɔnten no yɛ dɛ,yɛ,0
+9055,abɔnten no yɛ dɛ,dɛ,0
+9056,I saw abɔnten in the market,I,0
+9056,I saw abɔnten in the market,saw,0
+9056,I saw abɔnten in the market,abɔnten,0
+9056,I saw abɔnten in the market,in,0
+9056,I saw abɔnten in the market,the,0
+9056,I saw abɔnten in the market,market,0
+9057,abɔso no yɛ dɛ,abɔso,0
+9057,abɔso no yɛ dɛ,no,0
+9057,abɔso no yɛ dɛ,yɛ,0
+9057,abɔso no yɛ dɛ,dɛ,0
+9058,I saw abɔso in the market,I,0
+9058,I saw abɔso in the market,saw,0
+9058,I saw abɔso in the market,abɔso,0
+9058,I saw abɔso in the market,in,0
+9058,I saw abɔso in the market,the,0
+9058,I saw abɔso in the market,market,0
+9059,twɛda no yɛ dɛ,twɛda,0
+9059,twɛda no yɛ dɛ,no,0
+9059,twɛda no yɛ dɛ,yɛ,0
+9059,twɛda no yɛ dɛ,dɛ,0
+9060,I saw twɛda in the market,I,0
+9060,I saw twɛda in the market,saw,0
+9060,I saw twɛda in the market,twɛda,0
+9060,I saw twɛda in the market,in,0
+9060,I saw twɛda in the market,the,0
+9060,I saw twɛda in the market,market,0
+9061,twɛda wɔ fie,twɛda,0
+9061,twɛda wɔ fie,wɔ,0
+9061,twɛda wɔ fie,fie,0
+9062,twɛn bus no no yɛ dɛ,twɛn,0
+9062,twɛn bus no no yɛ dɛ,bus,0
+9062,twɛn bus no no yɛ dɛ,no,0
+9062,twɛn bus no no yɛ dɛ,no,0
+9062,twɛn bus no no yɛ dɛ,yɛ,0
+9062,twɛn bus no no yɛ dɛ,dɛ,0
+9063,I saw twɛn bus no in the market,I,0
+9063,I saw twɛn bus no in the market,saw,0
+9063,I saw twɛn bus no in the market,twɛn,0
+9063,I saw twɛn bus no in the market,bus,0
+9063,I saw twɛn bus no in the market,no,0
+9063,I saw twɛn bus no in the market,in,0
+9063,I saw twɛn bus no in the market,the,0
+9063,I saw twɛn bus no in the market,market,0
+9064,abɔwɔ no yɛ dɛ,abɔwɔ,0
+9064,abɔwɔ no yɛ dɛ,no,0
+9064,abɔwɔ no yɛ dɛ,yɛ,0
+9064,abɔwɔ no yɛ dɛ,dɛ,0
+9065,I saw abɔwɔ in the market,I,0
+9065,I saw abɔwɔ in the market,saw,0
+9065,I saw abɔwɔ in the market,abɔwɔ,0
+9065,I saw abɔwɔ in the market,in,0
+9065,I saw abɔwɔ in the market,the,0
+9065,I saw abɔwɔ in the market,market,0
+9066,twita no yɛ dɛ,twita,0
+9066,twita no yɛ dɛ,no,0
+9066,twita no yɛ dɛ,yɛ,0
+9066,twita no yɛ dɛ,dɛ,0
+9067,I saw twita in the market,I,0
+9067,I saw twita in the market,saw,0
+9067,I saw twita in the market,twita,0
+9067,I saw twita in the market,in,0
+9067,I saw twita in the market,the,0
+9067,I saw twita in the market,market,0
+9068,twita wɔ fie,twita,0
+9068,twita wɔ fie,wɔ,0
+9068,twita wɔ fie,fie,0
+9069,twiriw no yɛ dɛ,twiriw,0
+9069,twiriw no yɛ dɛ,no,0
+9069,twiriw no yɛ dɛ,yɛ,0
+9069,twiriw no yɛ dɛ,dɛ,0
+9070,I saw twiriw in the market,I,0
+9070,I saw twiriw in the market,saw,0
+9070,I saw twiriw in the market,twiriw,0
+9070,I saw twiriw in the market,in,0
+9070,I saw twiriw in the market,the,0
+9070,I saw twiriw in the market,market,0
+9071,abofoo no yɛ dɛ,abofoo,0
+9071,abofoo no yɛ dɛ,no,0
+9071,abofoo no yɛ dɛ,yɛ,0
+9071,abofoo no yɛ dɛ,dɛ,0
+9072,I saw abofoo in the market,I,0
+9072,I saw abofoo in the market,saw,0
+9072,I saw abofoo in the market,abofoo,0
+9072,I saw abofoo in the market,in,0
+9072,I saw abofoo in the market,the,0
+9072,I saw abofoo in the market,market,0
+9073,Ne kɔte yɛ ketewa,Ne,0
+9073,Ne kɔte yɛ ketewa,kɔte,1
+9073,Ne kɔte yɛ ketewa,yɛ,0
+9073,Ne kɔte yɛ ketewa,ketewa,0
+9074,Hwɛ ne kɔte,Hwɛ,0
+9074,Hwɛ ne kɔte,ne,0
+9074,Hwɛ ne kɔte,kɔte,1
+9075,kɔte yɛ aboa,kɔte,1
+9075,kɔte yɛ aboa,yɛ,0
+9075,kɔte yɛ aboa,aboa,1
+9076,kɔte ne shoa,kɔte,1
+9076,kɔte ne shoa,ne,0
+9076,kɔte ne shoa,shoa,1
+9077,akwasiada yɛ asɔre da,akwasiada,0
+9077,akwasiada yɛ asɔre da,yɛ,0
+9077,akwasiada yɛ asɔre da,asɔre,0
+9077,akwasiada yɛ asɔre da,da,0
+9078,kɔte ne hwoa,kɔte,1
+9078,kɔte ne hwoa,ne,0
+9078,kɔte ne hwoa,hwoa,1
+9079,twɛ ne hwoa,twɛ,1
+9079,twɛ ne hwoa,ne,0
+9079,twɛ ne hwoa,hwoa,1
+9078,yɛ twe car,yɛ,0
+9078,yɛ twe car,twe,0
+9078,yɛ twe car,car,0
+9078,yɛ twe moto,yɛ,0
+9078,yɛ twe moto,twe,0
+9078,yɛ twe moto,moto,0
+9079,Wobɛfrɛ no gyimifoɔ,Wobɛfrɛ,0
+9079,Wobɛfrɛ no gyimifoɔ,no,0
+9079,Wobɛfrɛ no gyimifoɔ,gyimifoɔ,1
+9080,kɔte boy nie,kɔte ,1
+9080,kɔte boy nie,boy ,0
+9080,kɔte boy nie,nie ,0
+9081,kɔte twitwi boy,kɔte ,1
+9081,kɔte twitwi boy,twitwi ,0
+9081,kɔte twitwi boy,boy,0
+9082,k)te boy nie,kɔte ,1
+9082,k)te boy nie,boy ,0
+9082,k)te boy nie,nie ,0
+9083,k)te twitwi boy,kɔte ,1
+9083,k)te twitwi boy,twitwi ,0
+9083,k)te twitwi boy,boy,0
+
+
+

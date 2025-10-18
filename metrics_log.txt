@@ -1,0 +1,84 @@
+=== Evaluation Results ===
+Accuracy: 0.9882
+Precision: 0.9813
+Recall: 0.9866
+F1 Score: 0.9839
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0     0.9922    0.9891    0.9907       643
+           1     0.9813    0.9866    0.9839       372
+
+    accuracy                         0.9882      1015
+   macro avg     0.9867    0.9878    0.9873      1015
+weighted avg     0.9882    0.9882    0.9882      1015
+
+Confusion Matrix:
+[[636   7]
+ [  5 367]]
+========================================
+
+=== Evaluation Results ===
+Accuracy: 0.9793
+Precision: 0.9488
+Recall: 0.9973
+F1 Score: 0.9725
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0     0.9984    0.9689    0.9834       643
+           1     0.9488    0.9973    0.9725       372
+
+    accuracy                         0.9793      1015
+   macro avg     0.9736    0.9831    0.9780      1015
+weighted avg     0.9802    0.9793    0.9794      1015
+
+Confusion Matrix:
+[[623  20]
+ [  1 371]]
+========================================
+
+=== Evaluation Results ===
+Accuracy: 0.9823
+Precision: 0.9585
+Recall: 0.9946
+F1 Score: 0.9763
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0     0.9968    0.9751    0.9858       643
+           1     0.9585    0.9946    0.9763       372
+
+    accuracy                         0.9823      1015
+   macro avg     0.9777    0.9849    0.9811      1015
+weighted avg     0.9828    0.9823    0.9823      1015
+
+Confusion Matrix:
+[[627  16]
+ [  2 370]]
+========================================
+
+=== Evaluation Results ===
+Accuracy: 0.9882
+Precision: 0.9762
+Recall: 0.9919
+F1 Score: 0.9840
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0     0.9953    0.9860    0.9906       643
+           1     0.9762    0.9919    0.9840       372
+
+    accuracy                         0.9882      1015
+   macro avg     0.9857    0.9890    0.9873      1015
+weighted avg     0.9883    0.9882    0.9882      1015
+
+Confusion Matrix:
+[[634   9]
+ [  3 369]]
+========================================
+

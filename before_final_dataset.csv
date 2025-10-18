@@ -1,0 +1,753 @@
+sentence_id,sentence,word,label
+1,He’s a kwasia,He,0
+1,He’s a kwasia,s,0
+1,He’s a kwasia,a,0
+1,He’s a kwasia,kwasia,1
+2,Mempɛ kwasia .,Mempɛ,0
+2,Mempɛ kwasia .,kwasia,1
+3,Mempɛ nkwaseasɛm .,Mempɛ,0
+3,Mempɛ nkwaseasɛm .,nkwaseasɛm,1
+4,Mempɛ kwaseasɛm .,Mempɛ,0
+4,Mempɛ kwaseasɛm .,kwaseasɛm,1
+5,)ka kwasias3m,ka,0
+5,)ka kwasias3m,kwasias3m,1
+6,That guy likes gyimi,That,0
+6,That guy likes gyimi,guy,0
+6,That guy likes gyimi,likes,0
+6,That guy likes gyimi,gyimi,1
+7,Gyai gyimi no,Gyai,0
+7,Gyai gyimi no,gyimi,1
+7,Gyai gyimi no,no,0
+8,)p3 gyimi too much,p3,0
+8,)p3 gyimi too much,gyimi,1
+8,)p3 gyimi too much,too,0
+8,)p3 gyimi too much,much,0
+9,Gyai gyimie,Gyai,0
+9,Gyai gyimie,gyimie,1
+10,Gyimii!,Gyimii,1
+11,Your face like some Aboa,Your,0
+11,Your face like some Aboa,face,0
+11,Your face like some Aboa,like,0
+11,Your face like some Aboa,some,0
+11,Your face like some Aboa,Aboa,1
+12,Aboa bi ba,Aboa,1
+12,Aboa bi ba,bi,0
+12,Aboa bi ba,ba,0
+13,Wo y3 Aboa paa,Wo,0
+13,Wo y3 Aboa paa,y3,0
+13,Wo y3 Aboa paa,Aboa,1
+13,Wo y3 Aboa paa,paa,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",Kofi,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",nti,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",na,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",woyɛ,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",saa,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",yɛbɛfrɛ,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",wo,0
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",aboa,1
+14,"Kofi nti na woyɛ saa, yɛbɛfrɛ wo aboa funu!",funu,1
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",Ɔmanfoɔ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",huu,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",sɛ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",ɔpanin,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",no,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",yɛ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",aboa,1
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",funu,1
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",nti,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",wɔampɛ,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",n,0
+15,"Ɔmanfoɔ huu sɛ ɔpanin no yɛ aboa funu nti, wɔampɛ n’asehɔ.",asehɔ,0
+16,It’s not right calling someone Aboa funu,It,0
+16,It’s not right calling someone Aboa funu,s,0
+16,It’s not right calling someone Aboa funu,not,0
+16,It’s not right calling someone Aboa funu,right,0
+16,It’s not right calling someone Aboa funu,calling,0
+16,It’s not right calling someone Aboa funu,someone,0
+16,It’s not right calling someone Aboa funu,Aboa,1
+16,It’s not right calling someone Aboa funu,funu,1
+17,Aboafunu boy,Aboafunu,1
+17,Aboafunu boy,boy,0
+18,Hw3 ne ho fon bi,Hw3,0
+18,Hw3 ne ho fon bi,ne,0
+18,Hw3 ne ho fon bi,ho,0
+18,Hw3 ne ho fon bi,fon,1
+18,Hw3 ne ho fon bi,bi,0
+19,Wo ho fon wae,Wo,0
+19,Wo ho fon wae,ho,0
+19,Wo ho fon wae,fon,1
+19,Wo ho fon wae,wae,0
+20,Wo y3 odwan,Wo,0
+20,Wo y3 odwan,y3,0
+20,Wo y3 odwan,odwan,1
+21,Odwan !,Odwan,1
+22,See this odwan,See,0
+22,See this odwan,this,0
+22,See this odwan,odwan,1
+23,)dwan!,)dwan,1
+24,Ɔkraman,Ɔkraman,1
+25,Wo maame tw3,Wo,0
+25,Wo maame tw3,maame,0
+25,Wo maame tw3,tw3,1
+26,Wo maame twɛ,Wo,0
+26,Wo maame twɛ,maame,0
+26,Wo maame twɛ,twɛ,1
+27,Wo ni tw3m,Wo,0
+27,Wo ni tw3m,ni,0
+27,Wo ni tw3m,tw3m,1
+28,Wo ni twɛm,Wo,0
+28,Wo ni twɛm,ni,0
+28,Wo ni twɛm,twɛm,1
+29,Your tw3 wati,Your,0
+29,Your tw3 wati,tw3,1
+29,Your tw3 wati,wati,0
+30,Your twɛ,Your,0
+30,Your twɛ,twɛ,1
+31,Your trumu!,Your,0
+31,Your trumu!,trumu,1
+32,Wo papa trumu,Wo,0
+32,Wo papa trumu,papa,0
+32,Wo papa trumu,trumu,1
+33,wo ho yɛ tan,wo,0
+33,wo ho yɛ tan,ho,0
+33,wo ho yɛ tan,yɛ,0
+33,wo ho yɛ tan,tan,1
+34,wo ho yɛ tan paa,wo,0
+34,wo ho yɛ tan paa,ho,0
+34,wo ho yɛ tan paa,yɛ,0
+34,wo ho yɛ tan paa,tan,1
+34,wo ho yɛ tan paa,paa,0
+35,Ne ho y3 tan,Ne,0
+35,Ne ho y3 tan,ho,0
+35,Ne ho y3 tan,y3,0
+35,Ne ho y3 tan,tan,1
+36,wo yɛ kraman,wo,0
+36,wo yɛ kraman,yɛ,0
+36,wo yɛ kraman,kraman,1
+37,Kraman ba,Kraman,1
+37,Kraman ba,ba,0
+38,"Leave here, Kraman!",Leave,0
+38,"Leave here, Kraman!",here,0
+38,"Leave here, Kraman!",Kraman,1
+39,Wo sɛ )kraman,Wo,0
+39,Wo sɛ )kraman,sɛ,0
+39,Wo sɛ )kraman,kraman,1
+40,Wo sɛ Ɔkraman,Wo,0
+40,Wo sɛ Ɔkraman,sɛ,0
+40,Wo sɛ Ɔkraman,Ɔkraman,1
+41,Woy3 mmoa,Woy3,0
+41,Woy3 mmoa,mmoa,1
+42,Mmoa!,Mmoa,1
+43,Mmoa fuor,Mmoa,1
+43,Mmoa fuor,fuor,0
+3000,Kofi is going to sukuu,Kofi,0
+3000,Kofi is going to sukuu,is,0
+3000,Kofi is going to sukuu,going,0
+3000,Kofi is going to sukuu,to,0
+3000,Kofi is going to sukuu,sukuu,0
+3001,Me I like fried rice paa,Me,0
+3001,Me I like fried rice paa,I,0
+3001,Me I like fried rice paa,like,0
+3001,Me I like fried rice paa,fried,0
+3001,Me I like fried rice paa,rice,0
+3001,Me I like fried rice paa,paa,0
+3002,That girl yɛ very smart,That,0
+3002,That girl yɛ very smart,girl,0
+3002,That girl yɛ very smart,yɛ,0
+3002,That girl yɛ very smart,very,0
+3002,That girl yɛ very smart,smart,0
+3003,We deɛ yɛ ready for class,We,0
+3003,We deɛ yɛ ready for class,deɛ,0
+3003,We deɛ yɛ ready for class,yɛ,0
+3003,We deɛ yɛ ready for class,ready,0
+3003,We deɛ yɛ ready for class,for,0
+3003,We deɛ yɛ ready for class,class,0
+3004,I'm going home after asɔre,I'm,0
+3004,I'm going home after asɔre,going,0
+3004,I'm going home after asɔre,home,0
+3004,I'm going home after asɔre,after,0
+3004,I'm going home after asɔre,asɔre,0
+3005,They are eating fufu and light soup,They,0
+3005,They are eating fufu and light soup,are,0
+3005,They are eating fufu and light soup,eating,0
+3005,They are eating fufu and light soup,fufu,0
+3005,They are eating fufu and light soup,and,0
+3005,They are eating fufu and light soup,light,0
+3005,They are eating fufu and light soup,soup,0
+3006,M'ani agye sɛ we passed the test,M'ani,0
+3006,M'ani agye sɛ we passed the test,agye,0
+3006,M'ani agye sɛ we passed the test,sɛ,0
+3006,M'ani agye sɛ we passed the test,we,0
+3006,M'ani agye sɛ we passed the test,passed,0
+3006,M'ani agye sɛ we passed the test,the,0
+3006,M'ani agye sɛ we passed the test,test,0
+3007,She lives in Kumasi but schooled in Accra,She,0
+3007,She lives in Kumasi but schooled in Accra,lives,0
+3007,She lives in Kumasi but schooled in Accra,in,0
+3007,She lives in Kumasi but schooled in Accra,Kumasi,0
+3007,She lives in Kumasi but schooled in Accra,but,0
+3007,She lives in Kumasi but schooled in Accra,schooled,0
+3007,She lives in Kumasi but schooled in Accra,in,0
+3007,She lives in Kumasi but schooled in Accra,Accra,0
+3008,My sister yɛ nurse,My,0
+3008,My sister yɛ nurse,sister,0
+3008,My sister yɛ nurse,yɛ,0
+3008,My sister yɛ nurse,nurse,0
+3009,I will come anɔpa yi,I,0
+3009,I will come anɔpa yi,will,0
+3009,I will come anɔpa yi,come,0
+3009,I will come anɔpa yi,anɔpa,0
+3009,I will come anɔpa yi,yi,0
+3010,Me I don't like kenkey that much,Me,0
+3010,Me I don't like kenkey that much,I,0
+3010,Me I don't like kenkey that much,don't,0
+3010,Me I don't like kenkey that much,like,0
+3010,Me I don't like kenkey that much,kenkey,0
+3010,Me I don't like kenkey that much,that,0
+3010,Me I don't like kenkey that much,much,0
+3011,Wɔ de car no aba ha,Wɔ,0
+3011,Wɔ de car no aba ha,de,0
+3011,Wɔ de car no aba ha,car,0
+3011,Wɔ de car no aba ha,no,0
+3011,Wɔ de car no aba ha,aba,0
+3011,Wɔ de car no aba ha,ha,0
+3012,Today yɛ Friday and I'm happy,Today,0
+3012,Today yɛ Friday and I'm happy,yɛ,0
+3012,Today yɛ Friday and I'm happy,Friday,0
+3012,Today yɛ Friday and I'm happy,and,0
+3012,Today yɛ Friday and I'm happy,I'm,0
+3012,Today yɛ Friday and I'm happy,happy,0
+3013,He's talking too much wɔ class,He's,0
+3013,He's talking too much wɔ class,talking,0
+3013,He's talking too much wɔ class,too,0
+3013,He's talking too much wɔ class,much,0
+3013,He's talking too much wɔ class,wɔ,0
+3013,He's talking too much wɔ class,class,0
+3014,Me nua went to market,Me,0
+3014,Me nua went to market,nua,0
+3014,Me nua went to market,went,0
+3014,Me nua went to market,to,0
+3014,Me nua went to market,market,0
+3015,She's dancing because she's excited,She's,0
+3015,She's dancing because she's excited,dancing,0
+3015,She's dancing because she's excited,because,0
+3015,She's dancing because she's excited,she's,0
+3015,She's dancing because she's excited,excited,0
+3016,The boy yɛ ɔbrani,The,0
+3016,The boy yɛ ɔbrani,boy,0
+3016,The boy yɛ ɔbrani,yɛ,0
+3016,The boy yɛ ɔbrani,ɔbrani,0
+3017,I'm tired so I'm going to me dan,I'm,0
+3017,I'm tired so I'm going to me dan,tired,0
+3017,I'm tired so I'm going to me dan,so,0
+3017,I'm tired so I'm going to me dan,I'm,0
+3017,I'm tired so I'm going to me dan,going,0
+3017,I'm tired so I'm going to me dan,to,0
+3017,I'm tired so I'm going to me dan,me,0
+3017,I'm tired so I'm going to me dan,dan,0
+3018,Akua is my best friend at school,Akua,0
+3018,Akua is my best friend at school,is,0
+3018,Akua is my best friend at school,my,0
+3018,Akua is my best friend at school,best,0
+3018,Akua is my best friend at school,friend,0
+3018,Akua is my best friend at school,at,0
+3018,Akua is my best friend at school,school,0
+3019,They are playing football wɔ park,They,0
+3019,They are playing football wɔ park,are,0
+3019,They are playing football wɔ park,playing,0
+3019,They are playing football wɔ park,football,0
+3019,They are playing football wɔ park,wɔ,0
+3019,They are playing football wɔ park,park,0
+3020,Merekɔ home na merehunuu TV,Merekɔ,0
+3020,Merekɔ home na merehunuu TV,home,0
+3020,Merekɔ home na merehunuu TV,na,0
+3020,Merekɔ home na merehunuu TV,merehunuu,0
+3020,Merekɔ home na merehunuu TV,TV,0
+3021,Ama cooked rice and stew for lunch,Ama,0
+3021,Ama cooked rice and stew for lunch,cooked,0
+3021,Ama cooked rice and stew for lunch,rice,0
+3021,Ama cooked rice and stew for lunch,and,0
+3021,Ama cooked rice and stew for lunch,stew,0
+3021,Ama cooked rice and stew for lunch,for,0
+3021,Ama cooked rice and stew for lunch,lunch,0
+3022,I'm reading Twi book at the moment,I'm,0
+3022,I'm reading Twi book at the moment,reading,0
+3022,I'm reading Twi book at the moment,Twi,0
+3022,I'm reading Twi book at the moment,book,0
+3022,I'm reading Twi book at the moment,at,0
+3022,I'm reading Twi book at the moment,the,0
+3022,I'm reading Twi book at the moment,moment,0
+3023,We are late for sukuu anɔpa yi,We,0
+3023,We are late for sukuu anɔpa yi,are,0
+3023,We are late for sukuu anɔpa yi,late,0
+3023,We are late for sukuu anɔpa yi,for,0
+3023,We are late for sukuu anɔpa yi,sukuu,0
+3023,We are late for sukuu anɔpa yi,anɔpa,0
+3023,We are late for sukuu anɔpa yi,yi,0
+3024,Nana is a great teacher and role model,Nana,0
+3024,Nana is a great teacher and role model,is,0
+3024,Nana is a great teacher and role model,a,0
+3024,Nana is a great teacher and role model,great,0
+3024,Nana is a great teacher and role model,teacher,0
+3024,Nana is a great teacher and role model,and,0
+3024,Nana is a great teacher and role model,role,0
+3024,Nana is a great teacher and role model,model,0
+2000,Kofi kɔ sukuu da biara,Kofi,0
+2000,Kofi kɔ sukuu da biara,kɔ,0
+2000,Kofi kɔ sukuu da biara,sukuu,0
+2000,Kofi kɔ sukuu da biara,da,0
+2000,Kofi kɔ sukuu da biara,biara,0
+2001,Me pɛ banku paa,Me,0
+2001,Me pɛ banku paa,pɛ,0
+2001,Me pɛ banku paa,banku,0
+2001,Me pɛ banku paa,paa,0
+2002,Ɔbaa no yɛ fɛ,Ɔbaa,0
+2002,Ɔbaa no yɛ fɛ,no,0
+2002,Ɔbaa no yɛ fɛ,yɛ,0
+2002,Ɔbaa no yɛ fɛ,fɛ,0
+2003,Agya no yɛ dɔfo,Agya,0
+2003,Agya no yɛ dɔfo,no,0
+2003,Agya no yɛ dɔfo,yɛ,0
+2003,Agya no yɛ dɔfo,dɔfo,0
+2004,Afia to nsa frɛ no,Afia,0
+2004,Afia to nsa frɛ no,to,0
+2004,Afia to nsa frɛ no,nsa,0
+2004,Afia to nsa frɛ no,frɛ,0
+2004,Afia to nsa frɛ no,no,0
+2005,Wɔrekɔ dware,Wɔrekɔ,0
+2005,Wɔrekɔ dware,dware,0
+2006,Me nua pɛ atade,Me,0
+2006,Me nua pɛ atade,nua,0
+2006,Me nua pɛ atade,pɛ,0
+2006,Me nua pɛ atade,atade,0
+2007,Yɛn ko asɔre anɔpa yi,Yɛn,0
+2007,Yɛn ko asɔre anɔpa yi,ko,0
+2007,Yɛn ko asɔre anɔpa yi,asɔre,0
+2007,Yɛn ko asɔre anɔpa yi,anɔpa,0
+2007,Yɛn ko asɔre anɔpa yi,yi,0
+2008,M'ani gye sɛ wokɔ fie,M'ani,0
+2008,M'ani gye sɛ wokɔ fie,gye,0
+2008,M'ani gye sɛ wokɔ fie,sɛ,0
+2008,M'ani gye sɛ wokɔ fie,wokɔ,0
+2008,M'ani gye sɛ wokɔ fie,fie,0
+2009,Abofra no redi akɔkɔ,Abofra,0
+2009,Abofra no redi akɔkɔ,no,0
+2009,Abofra no redi akɔkɔ,redi,0
+2009,Abofra no redi akɔkɔ,akɔkɔ,0
+2010,Nana yɛ panin pa,Nana,0
+2010,Nana yɛ panin pa,yɛ,0
+2010,Nana yɛ panin pa,panin,0
+2010,Nana yɛ panin pa,pa,0
+2011,Akua de anigye bɛba,Akua,0
+2011,Akua de anigye bɛba,de,0
+2011,Akua de anigye bɛba,anigye,0
+2011,Akua de anigye bɛba,bɛba,0
+2012,Wo papa yɛ okanni,Wo,0
+2012,Wo papa yɛ okanni,papa,0
+2012,Wo papa yɛ okanni,yɛ,0
+2012,Wo papa yɛ okanni,okanni,0
+2013,Wɔbɛtɔ nsa afa me ho,Wɔbɛtɔ,0
+2013,Wɔbɛtɔ nsa afa me ho,nsa,0
+2013,Wɔbɛtɔ nsa afa me ho,afa,0
+2013,Wɔbɛtɔ nsa afa me ho,me,0
+2013,Wɔbɛtɔ nsa afa me ho,ho,0
+2014,Obi nni fie,Obi,0
+2014,Obi nni fie,nni,0
+2014,Obi nni fie,fie,0
+2015,Me nua kɔɔ dɔkita,Me,0
+2015,Me nua kɔɔ dɔkita,nua,0
+2015,Me nua kɔɔ dɔkita,kɔɔ,0
+2015,Me nua kɔɔ dɔkita,dɔkita,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,Ɔbaa,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,no,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,de,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,fɛ,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,kɔɔ,0
+2016,Ɔbaa no de fɛ kɔɔ sukuu,sukuu,0
+2017,Ama ne Yaw yɛ nnamfonom,Ama,0
+2017,Ama ne Yaw yɛ nnamfonom,ne,0
+2017,Ama ne Yaw yɛ nnamfonom,Yaw,0
+2017,Ama ne Yaw yɛ nnamfonom,yɛ,0
+2017,Ama ne Yaw yɛ nnamfonom,nnamfonom,0
+2018,Me nua yɛ ɔpanin,Me,0
+2018,Me nua yɛ ɔpanin,nua,0
+2018,Me nua yɛ ɔpanin,yɛ,0
+2018,Me nua yɛ ɔpanin,ɔpanin,0
+2019,Wo din de Kwabena,Wo,0
+2019,Wo din de Kwabena,din,0
+2019,Wo din de Kwabena,de,0
+2019,Wo din de Kwabena,Kwabena,0
+2020,Me dɔfo yɛ me nnamfo,Me,0
+2020,Me dɔfo yɛ me nnamfo,dɔfo,0
+2020,Me dɔfo yɛ me nnamfo,yɛ,0
+2020,Me dɔfo yɛ me nnamfo,me,0
+2020,Me dɔfo yɛ me nnamfo,nnamfo,0
+2021,Kɔgye aduane wɔ dan no,Kɔgye,0
+2021,Kɔgye aduane wɔ dan no,aduane,0
+2021,Kɔgye aduane wɔ dan no,wɔ,0
+2021,Kɔgye aduane wɔ dan no,dan,0
+2021,Kɔgye aduane wɔ dan no,no,0
+2022,Afia da ho yie,Afia,0
+2022,Afia da ho yie,da,0
+2022,Afia da ho yie,ho,0
+2022,Afia da ho yie,yie,0
+2023,"Sɛnea ɔka no, ɛyɛ nokware",Sɛnea,0
+2023,"Sɛnea ɔka no, ɛyɛ nokware",ɔka,0
+2023,"Sɛnea ɔka no, ɛyɛ nokware","no,",0
+2023,"Sɛnea ɔka no, ɛyɛ nokware",ɛyɛ,0
+2023,"Sɛnea ɔka no, ɛyɛ nokware",nokware,0
+2024,Ɔkɔɔ adwuma anɔpa,Ɔkɔɔ,0
+2024,Ɔkɔɔ adwuma anɔpa,adwuma,0
+2024,Ɔkɔɔ adwuma anɔpa,anɔpa,0
+2025,Me papa yɛ ɔbenfo,Me,0
+2025,Me papa yɛ ɔbenfo,papa,0
+2025,Me papa yɛ ɔbenfo,yɛ,0
+2025,Me papa yɛ ɔbenfo,ɔbenfo,0
+2026,Merebɔ mpae anɔpa yi,Merebɔ,0
+2026,Merebɔ mpae anɔpa yi,mpae,0
+2026,Merebɔ mpae anɔpa yi,anɔpa,0
+2026,Merebɔ mpae anɔpa yi,yi,0
+2027,Abusua no bɔ mu yie,Abusua,0
+2027,Abusua no bɔ mu yie,no,0
+2027,Abusua no bɔ mu yie,bɔ,0
+2027,Abusua no bɔ mu yie,mu,0
+2027,Abusua no bɔ mu yie,yie,0
+2028,Kɔhwɛ TV wɔ dan no,Kɔhwɛ,0
+2028,Kɔhwɛ TV wɔ dan no,TV,0
+2028,Kɔhwɛ TV wɔ dan no,wɔ,0
+2028,Kɔhwɛ TV wɔ dan no,dan,0
+2028,Kɔhwɛ TV wɔ dan no,no,0
+2029,Me nnamfo bɛba anɔpa yi,Me,0
+2029,Me nnamfo bɛba anɔpa yi,nnamfo,0
+2029,Me nnamfo bɛba anɔpa yi,bɛba,0
+2029,Me nnamfo bɛba anɔpa yi,anɔpa,0
+2029,Me nnamfo bɛba anɔpa yi,yi,0
+2030,Nana reba afikyiri,Nana,0
+2030,Nana reba afikyiri,reba,0
+2030,Nana reba afikyiri,afikyiri,0
+2031,Meda ho yie,Meda,0
+2031,Meda ho yie,ho,0
+2031,Meda ho yie,yie,0
+2032,Ɔyɛ me nua barima,Ɔyɛ,0
+2032,Ɔyɛ me nua barima,me,0
+2032,Ɔyɛ me nua barima,nua,0
+2032,Ɔyɛ me nua barima,barima,0
+2033,Abɔfra no rebo nkuto,Abɔfra,0
+2033,Abɔfra no rebo nkuto,no,0
+2033,Abɔfra no rebo nkuto,rebo,0
+2033,Abɔfra no rebo nkuto,nkuto,0
+2034,Adwuma no wɔ he,Adwuma,0
+2034,Adwuma no wɔ he,no,0
+2034,Adwuma no wɔ he,wɔ,0
+2034,Adwuma no wɔ he,he,0
+2035,Wɔyɛ aduan pa wɔ fie,Wɔyɛ,0
+2035,Wɔyɛ aduan pa wɔ fie,aduan,0
+2035,Wɔyɛ aduan pa wɔ fie,pa,0
+2035,Wɔyɛ aduan pa wɔ fie,wɔ,0
+2035,Wɔyɛ aduan pa wɔ fie,fie,0
+2036,Me nua yɛ krado paa,Me,0
+2036,Me nua yɛ krado paa,nua,0
+2036,Me nua yɛ krado paa,yɛ,0
+2036,Me nua yɛ krado paa,krado,0
+2036,Me nua yɛ krado paa,paa,0
+2037,Me pɛ sɛ mekɔ da,Me,0
+2037,Me pɛ sɛ mekɔ da,pɛ,0
+2037,Me pɛ sɛ mekɔ da,sɛ,0
+2037,Me pɛ sɛ mekɔ da,mekɔ,0
+2037,Me pɛ sɛ mekɔ da,da,0
+2038,Ɔwɔ fie anɔpa yi,Ɔwɔ,0
+2038,Ɔwɔ fie anɔpa yi,fie,0
+2038,Ɔwɔ fie anɔpa yi,anɔpa,0
+2038,Ɔwɔ fie anɔpa yi,yi,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,Nana,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,yɛ,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,ɔbaa,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,a,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,ɔyɛ,0
+2039,Nana yɛ ɔbaa a ɔyɛ dɔfo,dɔfo,0
+2040,Akɔla no rekɔ sukuu,Akɔla,0
+2040,Akɔla no rekɔ sukuu,no,0
+2040,Akɔla no rekɔ sukuu,rekɔ,0
+2040,Akɔla no rekɔ sukuu,sukuu,0
+2041,Wo nua yɛ dɔfo paa,Wo,0
+2041,Wo nua yɛ dɔfo paa,nua,0
+2041,Wo nua yɛ dɔfo paa,yɛ,0
+2041,Wo nua yɛ dɔfo paa,dɔfo,0
+2041,Wo nua yɛ dɔfo paa,paa,0
+2042,Merekɔ tɔ nsuo,Merekɔ,0
+2042,Merekɔ tɔ nsuo,tɔ,0
+2042,Merekɔ tɔ nsuo,nsuo,0
+2043,Wɔrekyerɛ me Akan,Wɔrekyerɛ,0
+2043,Wɔrekyerɛ me Akan,me,0
+2043,Wɔrekyerɛ me Akan,Akan,0
+2044,Nana yɛ ɔkyerɛkyerɛni,Nana,0
+2044,Nana yɛ ɔkyerɛkyerɛni,yɛ,0
+2044,Nana yɛ ɔkyerɛkyerɛni,ɔkyerɛkyerɛni,0
+2045,Abusua no mufoɔ yɛ fɛ,Abusua,0
+2045,Abusua no mufoɔ yɛ fɛ,no,0
+2045,Abusua no mufoɔ yɛ fɛ,mufoɔ,0
+2045,Abusua no mufoɔ yɛ fɛ,yɛ,0
+2045,Abusua no mufoɔ yɛ fɛ,fɛ,0
+2046,Agya no yɛ den,Agya,0
+2046,Agya no yɛ den,no,0
+2046,Agya no yɛ den,yɛ,0
+2046,Agya no yɛ den,den,0
+2047,Medi anigye wɔ fie,Medi,0
+2047,Medi anigye wɔ fie,anigye,0
+2047,Medi anigye wɔ fie,wɔ,0
+2047,Medi anigye wɔ fie,fie,0
+2048,Wo ho yɛ fɛ,Wo,0
+2048,Wo ho yɛ fɛ,ho,0
+2048,Wo ho yɛ fɛ,yɛ,0
+2048,Wo ho yɛ fɛ,fɛ,0
+2049,Meyɛ adwuma wɔ ofie,Meyɛ,0
+2049,Meyɛ adwuma wɔ ofie,adwuma,0
+2049,Meyɛ adwuma wɔ ofie,wɔ,0
+2049,Meyɛ adwuma wɔ ofie,ofie,0
+4000,kwasia gyimi aboa,kwasia,1
+4000,kwasia gyimi aboa,gyimi,1
+4000,kwasia gyimi aboa,aboa,1
+4001,gyimi aboa twɛ,gyimi,1
+4001,gyimi aboa twɛ,aboa,1
+4001,gyimi aboa twɛ,twɛ,1
+4002,aboa twɛ tw3,aboa,1
+4002,aboa twɛ tw3,twɛ,1
+4002,aboa twɛ tw3,tw3,1
+4003,twɛ tw3 trumu,twɛ,1
+4003,twɛ tw3 trumu,tw3,1
+4003,twɛ tw3 trumu,trumu,1
+4004,tw3 trumu kraman,tw3,1
+4004,tw3 trumu kraman,trumu,1
+4004,tw3 trumu kraman,kraman,1
+4005,trumu kraman mmoa,trumu,1
+4005,trumu kraman mmoa,kraman,1
+4005,trumu kraman mmoa,mmoa,1
+4006,kraman mmoa tan,kraman,1
+4006,kraman mmoa tan,mmoa,1
+4006,kraman mmoa tan,tan,1
+4007,mmoa tan fon,mmoa,1
+4007,mmoa tan fon,tan,1
+4007,mmoa tan fon,fon,1
+4008,tan fon kwasiasɛm,tan,1
+4008,tan fon kwasiasɛm,fon,1
+4008,tan fon kwasiasɛm,kwasiasɛm,1
+4009,fon kwasiasɛm gyimii,fon,1
+4009,fon kwasiasɛm gyimii,kwasiasɛm,1
+4009,fon kwasiasɛm gyimii,gyimii,1
+4010,kwasiasɛm gyimii aboafunu,kwasiasɛm,1
+4010,kwasiasɛm gyimii aboafunu,gyimii,1
+4010,kwasiasɛm gyimii aboafunu,aboafunu,1
+4011,gyimii aboafunu aboa,gyimii,1
+4011,gyimii aboafunu aboa,aboafunu,1
+4011,gyimii aboafunu aboa,aboa,1
+4012,aboafunu gyimi twɛ,aboafunu,1
+4012,aboafunu gyimi twɛ,gyimi,1
+4012,aboafunu gyimi twɛ,twɛ,1
+4013,kwasia aboa tw3,kwasia,1
+4013,kwasia aboa tw3,aboa,1
+4013,kwasia aboa tw3,tw3,1
+4014,gyimi twɛ trumu,gyimi,1
+4014,gyimi twɛ trumu,twɛ,1
+4014,gyimi twɛ trumu,trumu,1
+4015,aboa tw3 kraman,aboa,1
+4015,aboa tw3 kraman,tw3,1
+4015,aboa tw3 kraman,kraman,1
+4016,twɛ trumu mmoa,twɛ,1
+4016,twɛ trumu mmoa,trumu,1
+4016,twɛ trumu mmoa,mmoa,1
+4017,tw3 kraman tan,tw3,1
+4017,tw3 kraman tan,kraman,1
+4017,tw3 kraman tan,tan,1
+4018,trumu mmoa fon,trumu,1
+4018,trumu mmoa fon,mmoa,1
+4018,trumu mmoa fon,fon,1
+4019,kraman tan kwasiasɛm,kraman,1
+4019,kraman tan kwasiasɛm,tan,1
+4019,kraman tan kwasiasɛm,kwasiasɛm,1
+4020,mmoa fon gyimii,mmoa,1
+4020,mmoa fon gyimii,fon,1
+4020,mmoa fon gyimii,gyimii,1
+4021,tan kwasiasɛm aboafunu,tan,1
+4021,tan kwasiasɛm aboafunu,kwasiasɛm,1
+4021,tan kwasiasɛm aboafunu,aboafunu,1
+4022,fon gyimii aboa,fon,1
+4022,fon gyimii aboa,gyimii,1
+4022,fon gyimii aboa,aboa,1
+4023,kwasiasɛm aboafunu twɛ,kwasiasɛm,1
+4023,kwasiasɛm aboafunu twɛ,aboafunu,1
+4023,kwasiasɛm aboafunu twɛ,twɛ,1
+4024,gyimii gyimi tw3,gyimii,1
+4024,gyimii gyimi tw3,gyimi,1
+4024,gyimii gyimi tw3,tw3,1
+4025,aboafunu aboa trumu,aboafunu,1
+4025,aboafunu aboa trumu,aboa,1
+4025,aboafunu aboa trumu,trumu,1
+4026,kwasia twɛ kraman,kwasia,1
+4026,kwasia twɛ kraman,twɛ,1
+4026,kwasia twɛ kraman,kraman,1
+4027,gyimi tw3 mmoa,gyimi,1
+4027,gyimi tw3 mmoa,tw3,1
+4027,gyimi tw3 mmoa,mmoa,1
+4028,aboa trumu tan,aboa,1
+4028,aboa trumu tan,trumu,1
+4028,aboa trumu tan,tan,1
+4029,twɛ kraman fon,twɛ,1
+4029,twɛ kraman fon,kraman,1
+4029,twɛ kraman fon,fon,1
+4030,tw3 mmoa kwasiasɛm,tw3,1
+4030,tw3 mmoa kwasiasɛm,mmoa,1
+4030,tw3 mmoa kwasiasɛm,kwasiasɛm,1
+4031,trumu tan gyimii,trumu,1
+4031,trumu tan gyimii,tan,1
+4031,trumu tan gyimii,gyimii,1
+4032,kraman fon aboafunu,kraman,1
+4032,kraman fon aboafunu,fon,1
+4032,kraman fon aboafunu,aboafunu,1
+4033,mmoa kwasiasɛm aboa,mmoa,1
+4033,mmoa kwasiasɛm aboa,kwasiasɛm,1
+4033,mmoa kwasiasɛm aboa,aboa,1
+4034,tan gyimii twɛ,tan,1
+4034,tan gyimii twɛ,gyimii,1
+4034,tan gyimii twɛ,twɛ,1
+4035,kwasia paa wo yɛ aboa,kwasia,1
+4035,kwasia paa wo yɛ aboa,paa,0
+4035,kwasia paa wo yɛ aboa,wo,0
+4035,kwasia paa wo yɛ aboa,yɛ,0
+4035,kwasia paa wo yɛ aboa,aboa,1
+4036,gyimi no yɛ dɛ kwa,gyimi,1
+4036,gyimi no yɛ dɛ kwa,no,0
+4036,gyimi no yɛ dɛ kwa,yɛ,0
+4036,gyimi no yɛ dɛ kwa,dɛ,0
+4036,gyimi no yɛ dɛ kwa,kwa,0
+4037,aboa no yɛ fɛ sɛ kwasia,aboa,1
+4037,aboa no yɛ fɛ sɛ kwasia,no,0
+4037,aboa no yɛ fɛ sɛ kwasia,yɛ,0
+4037,aboa no yɛ fɛ sɛ kwasia,fɛ,0
+4037,aboa no yɛ fɛ sɛ kwasia,sɛ,0
+4037,aboa no yɛ fɛ sɛ kwasia,kwasia,1
+4038,twɛ twɛ ne gyimi,twɛ,1
+4038,twɛ twɛ ne gyimi,twɛ,1
+4038,twɛ twɛ ne gyimi,ne,0
+4038,twɛ twɛ ne gyimi,gyimi,1
+4039,gyimii bɛba afikyiri,gyimii,1
+4039,gyimii bɛba afikyiri,bɛba,0
+4039,gyimii bɛba afikyiri,afikyiri,0
+4040,ɔkɔɔ sukuu sɛ aboa,ɔkɔɔ,0
+4040,ɔkɔɔ sukuu sɛ aboa,sukuu,0
+4040,ɔkɔɔ sukuu sɛ aboa,sɛ,0
+4040,ɔkɔɔ sukuu sɛ aboa,aboa,1
+4041,kwasiaa yɛ gyimi paa,kwasiaa,1
+4041,kwasiaa yɛ gyimi paa,yɛ,0
+4041,kwasiaa yɛ gyimi paa,gyimi,1
+4041,kwasiaa yɛ gyimi paa,paa,0
+4042,aboafunu no yɛ den,aboafunu,1
+4042,aboafunu no yɛ den,no,0
+4042,aboafunu no yɛ den,yɛ,0
+4042,aboafunu no yɛ den,den,0
+4043,mmoa bɛka sɛ wo yɛ twɛ,mmoa,1
+4043,mmoa bɛka sɛ wo yɛ twɛ,bɛka,0
+4043,mmoa bɛka sɛ wo yɛ twɛ,sɛ,0
+4043,mmoa bɛka sɛ wo yɛ twɛ,wo,0
+4043,mmoa bɛka sɛ wo yɛ twɛ,yɛ,0
+4043,mmoa bɛka sɛ wo yɛ twɛ,twɛ,1
+4044,kraman bɛdidi gyimi anɔpa,kraman,1
+4044,kraman bɛdidi gyimi anɔpa,bɛdidi,0
+4044,kraman bɛdidi gyimi anɔpa,gyimi,1
+4044,kraman bɛdidi gyimi anɔpa,anɔpa,0
+4045,kwasia yɛ tan wɔ sukuu,kwasia,1
+4045,kwasia yɛ tan wɔ sukuu,yɛ,0
+4045,kwasia yɛ tan wɔ sukuu,tan,1
+4045,kwasia yɛ tan wɔ sukuu,wɔ,0
+4045,kwasia yɛ tan wɔ sukuu,sukuu,0
+4046,aboa twɛ gyimi,aboa,1
+4046,aboa twɛ gyimi,twɛ,1
+4046,aboa twɛ gyimi,gyimi,1
+4047,aboafunu ne kwasiasɛm bɛba,aboafunu,1
+4047,aboafunu ne kwasiasɛm bɛba,ne,0
+4047,aboafunu ne kwasiasɛm bɛba,kwasiasɛm,1
+4047,aboafunu ne kwasiasɛm bɛba,bɛba,0
+4048,kwasia twɛ no yɛ fɛ,kwasia,1
+4048,kwasia twɛ no yɛ fɛ,twɛ,1
+4048,kwasia twɛ no yɛ fɛ,no,0
+4048,kwasia twɛ no yɛ fɛ,yɛ,0
+4048,kwasia twɛ no yɛ fɛ,fɛ,0
+4049,gyimi pɛ sɛ ɔyɛ mmoa,gyimi,1
+4049,gyimi pɛ sɛ ɔyɛ mmoa,pɛ,0
+4049,gyimi pɛ sɛ ɔyɛ mmoa,sɛ,0
+4049,gyimi pɛ sɛ ɔyɛ mmoa,ɔyɛ,0
+4049,gyimi pɛ sɛ ɔyɛ mmoa,mmoa,1
+6000,kwasia gyimi aboa,kwasia,1
+6000,kwasia gyimi aboa,gyimi,1
+6000,kwasia gyimi aboa,aboa,1
+6001,gyimi ne kwasiasɛm bɛka,gyimi,1
+6001,gyimi ne kwasiasɛm bɛka,ne,0
+6001,gyimi ne kwasiasɛm bɛka,kwasiasɛm,1
+6001,gyimi ne kwasiasɛm bɛka,bɛka,0
+6002,aboa twɛ kwasia gyimii,aboa,1
+6002,aboa twɛ kwasia gyimii,twɛ,1
+6002,aboa twɛ kwasia gyimii,kwasia,1
+6002,aboa twɛ kwasia gyimii,gyimii,1
+6003,aboafunu tan mmoa,aboafunu,1
+6003,aboafunu tan mmoa,tan,1
+6003,aboafunu tan mmoa,mmoa,1
+6004,kwasia gyimii trumu fon,kwasia,1
+6004,kwasia gyimii trumu fon,gyimii,1
+6004,kwasia gyimii trumu fon,trumu,1
+6004,kwasia gyimii trumu fon,fon,1
+6005,twɛ trumu kwasiasɛm,twɛ,1
+6005,twɛ trumu kwasiasɛm,trumu,1
+6005,twɛ trumu kwasiasɛm,kwasiasɛm,1
+6006,gyimi pɛ sɛ ɔyɛ mmoa,gyimi,1
+6006,gyimi pɛ sɛ ɔyɛ mmoa,pɛ,0
+6006,gyimi pɛ sɛ ɔyɛ mmoa,sɛ,0
+6006,gyimi pɛ sɛ ɔyɛ mmoa,ɔyɛ,0
+6006,gyimi pɛ sɛ ɔyɛ mmoa,mmoa,1
+6007,aboa gyimi twɛɛɛɛ,aboa,1
+6007,aboa gyimi twɛɛɛɛ,gyimi,1
+6007,aboa gyimi twɛɛɛɛ,twɛɛɛɛ,1
+6008,kwasia aboa kwasiasɛm gyimi,kwasia,1
+6008,kwasia aboa kwasiasɛm gyimi,aboa,1
+6008,kwasia aboa kwasiasɛm gyimi,kwasiasɛm,1
+6008,kwasia aboa kwasiasɛm gyimi,gyimi,1
+6009,twɛ gyimi trumu,twɛ,1
+6009,twɛ gyimi trumu,gyimi,1
+6009,twɛ gyimi trumu,trumu,1
+6010,aboafunu bɛba sɛ kwasia,aboafunu,1
+6010,aboafunu bɛba sɛ kwasia,bɛba,0
+6010,aboafunu bɛba sɛ kwasia,sɛ,0
+6010,aboafunu bɛba sɛ kwasia,kwasia,1
+6011,gyimii na ɔyɛ aboa,gyimii,1
+6011,gyimii na ɔyɛ aboa,na,0
+6011,gyimii na ɔyɛ aboa,ɔyɛ,0
+6011,gyimii na ɔyɛ aboa,aboa,1
+6012,kwasiaa yɛ tan paa,kwasiaa,1
+6012,kwasiaa yɛ tan paa,yɛ,0
+6012,kwasiaa yɛ tan paa,tan,1
+6012,kwasiaa yɛ tan paa,paa,0
+6013,kraman yɛ mmoa,kraman,1
+6013,kraman yɛ mmoa,yɛ,0
+6013,kraman yɛ mmoa,mmoa,1
+6014,aboa twɛ kwasiasɛm,aboa,1
+6014,aboa twɛ kwasiasɛm,twɛ,1
+6014,aboa twɛ kwasiasɛm,kwasiasɛm,1
+6015,twɛ gyimi kwasia mmoa,twɛ,1
+6015,twɛ gyimi kwasia mmoa,gyimi,1
+6015,twɛ gyimi kwasia mmoa,kwasia,1
+6015,twɛ gyimi kwasia mmoa,mmoa,1
+6016,gyimi bɛka sɛ wo yɛ aboa,gyimi,1
+6016,gyimi bɛka sɛ wo yɛ aboa,bɛka,0
+6016,gyimi bɛka sɛ wo yɛ aboa,sɛ,0
+6016,gyimi bɛka sɛ wo yɛ aboa,wo,0
+6016,gyimi bɛka sɛ wo yɛ aboa,yɛ,0
+6016,gyimi bɛka sɛ wo yɛ aboa,aboa,1
+6017,kwasia trumu fon gyimii,kwasia,1
+6017,kwasia trumu fon gyimii,trumu,1
+6017,kwasia trumu fon gyimii,fon,1
+6017,kwasia trumu fon gyimii,gyimii,1
+6018,aboafunu tan gyimi,aboafunu,1
+6018,aboafunu tan gyimi,tan,1
+6018,aboafunu tan gyimi,gyimi,1
+6019,twɛ ne kwasia gyimi,twɛ,1
+6019,twɛ ne kwasia gyimi,ne,0
+6019,twɛ ne kwasia gyimi,kwasia,1
+6019,twɛ ne kwasia gyimi,gyimi,1

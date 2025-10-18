@@ -1,0 +1,20 @@
+
+Evaluation Metrics at 20250907_132348:
+Accuracy: 0.8727
+F1 Score: 0.8462
+
+Confusion Matrix:
+[[115  21]
+ [  7  77]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.94      0.85      0.89       136
+           1       0.79      0.92      0.85        84
+
+    accuracy                           0.87       220
+   macro avg       0.86      0.88      0.87       220
+weighted avg       0.88      0.87      0.87       220
+
+==================================================
